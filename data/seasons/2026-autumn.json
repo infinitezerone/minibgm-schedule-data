@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-11-30T15:03:26.822Z",
+  "generatedAt": "2026-11-30T23:05:06.403Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -89,9 +89,10 @@
         "剧情",
         "悬疑",
         "女主",
-        "侦探",
-        "生存",
         "历史",
+        "侦探",
+        "男主",
+        "生存",
         "青年向"
       ],
       "sites": [],
@@ -930,8 +931,8 @@
         "旅行",
         "男主",
         "荒野",
-        "青年向",
-        "肉体恐怖"
+        "肉体恐怖",
+        "青年向"
       ],
       "sites": [
         {
@@ -5906,13 +5907,13 @@
       "titleCn": "大理寺日志 第三季",
       "countryOfOrigin": "CN",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168085-hPOOODUADp7D.png",
       "airDate": "2026-10-15",
       "ratingScore": 6.8,
       "popularity": 294,
-      "totalEpisodes": 0,
+      "totalEpisodes": 16,
       "genres": [
         "动作",
         "冒险",
@@ -6138,26 +6139,26 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 5.8,
-      "popularity": 202,
+      "popularity": 204,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "镇魂街",
-        "战斗",
         "漫改",
-        "TV",
         "国漫",
-        "艾尔平方",
-        "奇幻",
-        "热血",
+        "战斗",
+        "TV",
         "国产动画",
-        "有妖气",
         "WEB",
+        "有妖气",
+        "奇幻",
         "表番",
+        "国创",
         "未定档",
-        "国创"
+        "热血",
+        "艾尔平方"
       ],
       "sites": [],
       "episodes": []
@@ -6337,29 +6338,29 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_h3q23.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 10,
-      "popularity": 137,
+      "popularity": 138,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
       ],
       "tags": [
+        "网文改",
         "道诡异仙",
         "小说改",
-        "网文改",
-        "WEB",
         "国创",
+        "WEB",
         "黑岩网络",
         "国产动画",
         "TV",
-        "玄幻",
-        "异世界",
-        "3D",
-        "国漫",
+        "未定档",
         "悬疑",
         "精神病",
-        "未定档",
         "企鹅影视",
-        "狐尾的笔"
+        "国漫",
+        "狐尾的笔",
+        "3D",
+        "玄幻",
+        "异世界"
       ],
       "sites": [],
       "episodes": []
@@ -6430,7 +6431,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_69U5T.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 0,
-      "popularity": 103,
+      "popularity": 104,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -6438,11 +6439,11 @@
       "tags": [
         "奇幻",
         "未上映",
-        "小说改",
         "WEB",
-        "末世",
         "科幻",
+        "小说改",
         "3D",
+        "末世",
         "异能"
       ],
       "sites": [],
@@ -6660,6 +6661,32 @@
     },
     {
       "anilistId": null,
+      "bgmId": 562144,
+      "title": "三体短篇集：平行之境",
+      "titleCn": "三体短篇集：平行之境",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
+      "airDate": "2026-12-23",
+      "ratingScore": 0,
+      "popularity": 20,
+      "totalEpisodes": 6,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "科幻",
+        "小说改",
+        "短片",
+        "WEB"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 673860,
       "title": "凹凸世界·新生 第二篇章 重负赛场",
       "titleCn": "凹凸世界·新生 重负赛场篇",
@@ -6670,17 +6697,17 @@
       "coverUrl": null,
       "airDate": "2026-12-25",
       "ratingScore": 5,
-      "popularity": 19,
+      "popularity": 20,
       "totalEpisodes": 4,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "国创",
-        "2026年11月",
-        "战斗",
         "3D",
-        "WEB"
+        "战斗",
+        "国创",
+        "WEB",
+        "2026年11月"
       ],
       "sites": [],
       "episodes": []
@@ -6697,7 +6724,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/83/75/705980_zVjkX.jpg",
       "airDate": "2026-10-01",
       "ratingScore": 7.2,
-      "popularity": 19,
+      "popularity": 20,
       "totalEpisodes": 52,
       "genres": [
         "国产动画"
@@ -6741,53 +6768,51 @@
     },
     {
       "anilistId": null,
-      "bgmId": 562144,
-      "title": "三体短篇集：平行之境",
-      "titleCn": "三体短篇集：平行之境",
+      "bgmId": 625517,
+      "title": "新大头儿子和小头爸爸之天眼系列：失控的第七天",
+      "titleCn": "新大头儿子和小头爸爸之天眼系列：失控的第七天",
       "countryOfOrigin": "CN",
-      "format": "WEB",
+      "format": "剧场版",
       "status": "",
       "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
-      "airDate": "2026-12-23",
-      "ratingScore": 0,
-      "popularity": 18,
-      "totalEpisodes": 6,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/17/c9/625517_EOEKN.jpg",
+      "airDate": "2026-10-01",
+      "ratingScore": 2,
+      "popularity": 8,
+      "totalEpisodes": 1,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "科幻",
-        "小说改",
-        "短片",
-        "WEB"
+        "剧场版",
+        "央视动漫",
+        "答辩",
+        "抄袭",
+        "动画片"
       ],
       "sites": [],
       "episodes": []
     },
     {
       "anilistId": null,
-      "bgmId": 710874,
-      "title": "宝可梦动画图鉴 第六季 云岫寻踪",
-      "titleCn": "宝可梦动画图鉴 第六季 云岫寻踪",
+      "bgmId": 583008,
+      "title": "三星堆：未来往事",
+      "titleCn": "三星堆：未来往事",
       "countryOfOrigin": "CN",
-      "format": "WEB",
+      "format": "剧场版",
       "status": "",
       "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/75/89/710874_99X5Q.jpg",
-      "airDate": "2026-10-12",
-      "ratingScore": 5.3,
-      "popularity": 18,
-      "totalEpisodes": 10,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e5/23/583008_yYZIG.jpg",
+      "airDate": "2026-10-23",
+      "ratingScore": 0,
+      "popularity": 7,
+      "totalEpisodes": 1,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "2026",
-        "WEB",
-        "2026年10月",
-        "宝可梦",
-        "短片"
+        "动画片",
+        "剧场版"
       ],
       "sites": [],
       "episodes": []
@@ -6804,7 +6829,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/8d/53/620676_gx6Dx.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6,
-      "popularity": 6,
+      "popularity": 7,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -6830,7 +6855,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/e3/60/564202_X8Xrq.jpg",
       "airDate": "2026-12-30",
       "ratingScore": 0,
-      "popularity": 5,
+      "popularity": 6,
       "totalEpisodes": 15,
       "genres": [
         "国产动画"
@@ -6841,35 +6866,6 @@
         "WEB",
         "武侠",
         "动画片"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 708225,
-      "title": "小猪佩奇·完美假期",
-      "titleCn": "小猪佩奇·完美假期",
-      "countryOfOrigin": "CN",
-      "format": "剧场版",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/c0/79/708225_Y86R8.jpg",
-      "airDate": "2026-10-01",
-      "ratingScore": 0,
-      "popularity": 3,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "日常",
-        "英国",
-        "子供向",
-        "原创",
-        "喜剧",
-        "剧场版",
-        "萌系"
       ],
       "sites": [],
       "episodes": []
