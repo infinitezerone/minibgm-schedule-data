@@ -2,9 +2,9 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2025,
   "season": "summer",
-  "generatedAt": "2026-11-29T18:26:31.956Z",
-  "total": 148,
-  "mappedTotal": 148,
+  "generatedAt": "2026-11-30T03:07:01.582Z",
+  "total": 137,
+  "mappedTotal": 137,
   "items": [
     {
       "anilistId": 178025,
@@ -7619,55 +7619,6 @@
       "episodes": []
     },
     {
-      "anilistId": null,
-      "bgmId": 440095,
-      "title": "浪浪山小妖怪",
-      "titleCn": "浪浪山小妖怪",
-      "countryOfOrigin": "CN",
-      "format": "剧场版",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/93/79/440095_HJh7H.jpg",
-      "airDate": "2025-08-02",
-      "ratingScore": 7.1,
-      "popularity": 3902,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "剧场版",
-        "原创",
-        "2025",
-        "奇幻",
-        "上海美术电影制片厂",
-        "喜剧",
-        "搞笑",
-        "剧情",
-        "动画电影",
-        "战斗",
-        "上海美术电影制片厂有限公司",
-        "於水",
-        "国漫",
-        "西游记",
-        "电影",
-        "2025年",
-        "国产动画",
-        "冒险",
-        "2025年8月",
-        "热血",
-        "上美",
-        "治愈",
-        "2020s",
-        "中国动画",
-        "国创",
-        "西游",
-        "2025年7月"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": 166215,
       "bgmId": 441670,
       "title": "うたごえはミルフィーユ",
@@ -8645,127 +8596,6 @@
       "episodes": []
     },
     {
-      "anilistId": 165530,
-      "bgmId": 434807,
-      "title": "魔法公主的小烦恼",
-      "titleCn": "魔法公主的小烦恼",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/c3/7b/434807_9kVom.jpg",
-      "airDate": "2025-09-28",
-      "ratingScore": 6.4,
-      "popularity": 939,
-      "totalEpisodes": 16,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "漫画改",
-        "2025年10月",
-        "奇幻",
-        "2025",
-        "彩色铅笔动画",
-        "韩国",
-        "恋爱",
-        "WEB",
-        "女性向",
-        "漫改",
-        "少女",
-        "TV",
-        "少女向",
-        "异世界",
-        "国产动画",
-        "张盈盈",
-        "萝莉",
-        "彩色铅笔",
-        "魔法",
-        "日常",
-        "木村良平",
-        "2025年",
-        "諸星すみれ",
-        "张雯",
-        "穿越",
-        "国漫",
-        "战斗"
-      ],
-      "sites": [
-        {
-          "site": "nicovideo",
-          "id": "aruhime-anime",
-          "begin": "",
-          "broadcast": ""
-        },
-        {
-          "site": "unext",
-          "id": "SID0234928",
-          "begin": "2025-09-28T16:00:00.000Z",
-          "broadcast": "R/2025-09-28T16:00:00.000Z/P7D"
-        },
-        {
-          "site": "abema",
-          "id": "25-300",
-          "begin": "",
-          "broadcast": ""
-        },
-        {
-          "site": "danime",
-          "id": "28278",
-          "begin": "2025-09-28T16:00:00.000Z",
-          "broadcast": "R/2025-09-28T16:00:00.000Z/P7D"
-        },
-        {
-          "site": "prime",
-          "id": "B0FT73GL7R",
-          "begin": "",
-          "broadcast": ""
-        },
-        {
-          "site": "muse_hk",
-          "id": "PLuxqoToY7UcjPNZ7iq2w1ak6c7nB5KEtF",
-          "begin": "2025-09-28T16:00:06.000Z",
-          "broadcast": "R/2025-09-28T16:00:06.000Z/P7D"
-        },
-        {
-          "site": "gamer_hk",
-          "id": "147102",
-          "begin": "2025-09-28T16:00:00.000Z",
-          "broadcast": "R/2025-09-28T16:00:00.000Z/P7D"
-        },
-        {
-          "site": "gamer",
-          "id": "147102",
-          "begin": "2025-09-28T16:00:00.000Z",
-          "broadcast": "R/2025-09-28T16:00:00.000Z/P7D"
-        },
-        {
-          "site": "muse_tw",
-          "id": "PL12UaAf_xzfrkFp59HdaWT-EEWAmY2394",
-          "begin": "2025-09-28T16:00:06.000Z",
-          "broadcast": "R/2025-09-28T16:00:06.000Z/P7D",
-          "comment": "中文配音: PL12UaAf_xzfqOOS2-XQgyz1JkcvBdbVh-"
-        },
-        {
-          "site": "bangumi_moe",
-          "id": "68e3e203aaf82561f9a74e1c"
-        },
-        {
-          "site": "tmdb",
-          "id": "tv/262453"
-        },
-        {
-          "site": "mal",
-          "id": "57353"
-        },
-        {
-          "site": "anidb",
-          "id": "19583"
-        }
-      ],
-      "episodes": []
-    },
-    {
       "anilistId": 185537,
       "bgmId": 528635,
       "title": "映画クレヨンしんちゃん 超華麗！灼熱のカスカベダンサーズ",
@@ -9119,98 +8949,6 @@
       "episodes": []
     },
     {
-      "anilistId": null,
-      "bgmId": 448677,
-      "title": "非人哉 第三季",
-      "titleCn": "非人哉 第三季",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/58/8b/448677_y60E6.jpg",
-      "airDate": "2025-07-22",
-      "ratingScore": 6.8,
-      "popularity": 486,
-      "totalEpisodes": 12,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "日常",
-        "泡面番",
-        "漫画改",
-        "2025",
-        "搞笑",
-        "WEB",
-        "分子互动",
-        "奇幻",
-        "TV",
-        "漫改",
-        "治愈",
-        "未定档",
-        "2025年7月",
-        "10探店白居易主题餐厅，离谱长龙（乱花渐欲迷人眼，能吃的是特",
-        "9九月幻想流感星君女性向邂逅（妖性化戴口罩（面包虫成精，硬核",
-        "12泡面泡不开的烦恼（千百年来最完美的泡面（心想事成地藏从感",
-        "12:00",
-        "11搞这么多优惠难怪你不赚（瓦陶陶吃播吸引客人（瓦姐黑暗料理",
-        "国创",
-        "2D",
-        "周二",
-        "喜剧",
-        "8+",
-        "非人哉"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 516423,
-      "title": "云深不知梦",
-      "titleCn": "云深不知梦",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/4c/99/516423_6qG6C.jpg",
-      "airDate": "2025-07-05",
-      "ratingScore": 5.9,
-      "popularity": 481,
-      "totalEpisodes": 26,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "玄幻",
-        "国漫",
-        "战斗",
-        "原创",
-        "大女主",
-        "2025",
-        "3D",
-        "TV",
-        "复仇",
-        "2025年7月",
-        "WEB",
-        "伊恩动漫",
-        "爽漫",
-        "优酷",
-        "10:00",
-        "7月",
-        "云深不知梦",
-        "7",
-        "2025补",
-        "周六",
-        "TV动画",
-        "3分",
-        "剧情烂",
-        "youku"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": 184756,
       "bgmId": 525084,
       "title": "KING OF PRISM-Your Endless Call-み～んなきらめけ！プリズム☆ツアーズ",
@@ -9376,100 +9114,6 @@
         "动作",
         "冒险",
         "科幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 432932,
-      "title": "谷围南亭",
-      "titleCn": "谷围南亭",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/cd/f1/432932_tFsI8.jpg",
-      "airDate": "2025-09-30",
-      "ratingScore": 6.4,
-      "popularity": 346,
-      "totalEpisodes": 16,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "悬疑",
-        "奇幻",
-        "漫画改",
-        "国漫",
-        "喜剧",
-        "WEB",
-        "2025",
-        "BL",
-        "国产动画",
-        "两点十分",
-        "TV",
-        "2025年10月",
-        "漫改",
-        "2025年9月",
-        "两点十分动漫",
-        "2D",
-        "国产或合作动画",
-        "大陆",
-        "墨飞",
-        "历史",
-        "5",
-        "腾讯视频",
-        "厕纸",
-        "恋爱",
-        "杨勇",
-        "2020s",
-        "7"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 432776,
-      "title": "枕刀歌3：孤城闭雪",
-      "titleCn": "枕刀歌3：孤城闭雪",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/df/ac/432776_K1M48.jpg",
-      "airDate": "2025-09-19",
-      "ratingScore": 7.8,
-      "popularity": 343,
-      "totalEpisodes": 14,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "武侠",
-        "原创",
-        "战斗",
-        "2025",
-        "更三动画",
-        "TV",
-        "三渲二",
-        "WEB",
-        "国漫",
-        "中国动画",
-        "3D",
-        "2025年10月",
-        "江湖家国",
-        "E",
-        "9",
-        "未确定",
-        "快意恩仇",
-        "刀剑",
-        "枕刀歌",
-        "2025年",
-        "好看",
-        "三三而川",
-        "35岁"
       ],
       "sites": [],
       "episodes": []
@@ -9644,48 +9288,6 @@
       "episodes": []
     },
     {
-      "anilistId": null,
-      "bgmId": 458937,
-      "title": "神墓 年番",
-      "titleCn": "神墓 年番",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/bd/6b/458937_YveKp.jpg",
-      "airDate": "2025-08-08",
-      "ratingScore": 6,
-      "popularity": 256,
-      "totalEpisodes": 52,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "小说改",
-        "WEB",
-        "玄幻",
-        "2025",
-        "网文改",
-        "伊恩动漫",
-        "3D",
-        "TV",
-        "万维猫",
-        "厕纸",
-        "万维猫动画",
-        "2025年8月",
-        "Youtube",
-        "异世界",
-        "|",
-        "2025年7月",
-        "2025年",
-        "7",
-        "IYF"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": 166422,
       "bgmId": 449361,
       "title": "双生武魂",
@@ -9762,48 +9364,6 @@
         "动作",
         "冒险",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 423976,
-      "title": "苍兰诀2",
-      "titleCn": "苍兰诀 第二季",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/83/17/423976_9OEsn.jpg",
-      "airDate": "2025-07-18",
-      "ratingScore": 4.8,
-      "popularity": 200,
-      "totalEpisodes": 26,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "恋爱",
-        "国漫",
-        "2025年7月",
-        "搞笑",
-        "TV",
-        "WEB",
-        "网文改",
-        "小说改",
-        "战斗",
-        "2025",
-        "5",
-        "表番",
-        "2D",
-        "洛水花原",
-        "国产动画",
-        "玄幻",
-        "苍兰诀",
-        "2026补",
-        "情感戏莫名其妙，后期很暴雷，",
-        "轻小说改"
       ],
       "sites": [],
       "episodes": []
@@ -10448,41 +10008,6 @@
       "episodes": []
     },
     {
-      "anilistId": null,
-      "bgmId": 434954,
-      "title": "大唐乘风录",
-      "titleCn": "大唐乘风录",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/71/34/434954_WKG5U.jpg",
-      "airDate": "2025-09-25",
-      "ratingScore": 5.4,
-      "popularity": 43,
-      "totalEpisodes": 26,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "武侠",
-        "网文改",
-        "国漫",
-        "2025",
-        "3D",
-        "小说改",
-        "2025年9月",
-        "WEB",
-        "TV",
-        "搞笑",
-        "糖彩文化",
-        "2026",
-        "君艺心"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": 196250,
       "bgmId": 545938,
       "title": "喜羊羊与灰太狼之狂野新宇宙",
@@ -10508,42 +10033,6 @@
       "episodes": []
     },
     {
-      "anilistId": null,
-      "bgmId": 463365,
-      "title": "神在囧途",
-      "titleCn": "神在囧途",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/3b/11/463365_98AQ8.jpg",
-      "airDate": "2025-09-29",
-      "ratingScore": 5.8,
-      "popularity": 40,
-      "totalEpisodes": 40,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "战斗",
-        "索以文化",
-        "玄幻",
-        "装逼",
-        "3D",
-        "爽",
-        "2025年9月",
-        "小说改",
-        "2025",
-        "网文改",
-        "龙傲天",
-        "戏柳先生",
-        "索以",
-        "WEB"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": 213640,
       "bgmId": 555629,
       "title": "喜羊羊与灰太狼之异国破晓",
@@ -10564,30 +10053,6 @@
       "tags": [
         "动作",
         "搞笑"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 506109,
-      "title": "勇者動畫系列 第二季",
-      "titleCn": "勇者动画系列 第二季",
-      "countryOfOrigin": "CN",
-      "format": "TV",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/f6/68/506109_0ax00.jpg",
-      "airDate": "2025-08-23",
-      "ratingScore": 7,
-      "popularity": 11,
-      "totalEpisodes": 6,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "台湾",
-        "TV"
       ],
       "sites": [],
       "episodes": []
