@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-01T10:21:31.262Z",
+  "generatedAt": "2026-12-01T22:20:28.090Z",
   "window": {
-    "from": 1794305996,
-    "to": 1801304396
+    "from": 1794349130,
+    "to": 1801347530
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
       "airDate": "1996-01-08",
       "ratingScore": 8.2,
-      "popularity": 81982,
+      "popularity": 82007,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -200,7 +200,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
       "airDate": "1992-04-13",
       "ratingScore": 7.8,
-      "popularity": 20545,
+      "popularity": 20552,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -374,7 +374,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg",
       "airDate": "1969-10-05",
       "ratingScore": 5.7,
-      "popularity": 2584,
+      "popularity": 2585,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -492,7 +492,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
       "airDate": "2005-04-15",
       "ratingScore": 7.8,
-      "popularity": 8178,
+      "popularity": 8180,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -629,7 +629,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
       "airDate": "2019-05-04",
       "ratingScore": 7.9,
-      "popularity": 14947,
+      "popularity": 14951,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -722,7 +722,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
       "airDate": "2026-10-07",
       "ratingScore": 7.1,
-      "popularity": 28000,
+      "popularity": 28037,
       "totalEpisodes": 13,
       "genres": [
         "搞笑",
@@ -1462,8 +1462,8 @@
         "搞笑滑稽",
         "男主",
         "校园",
-        "地下城",
         "天使",
+        "地下城",
         "精灵"
       ],
       "sites": [
@@ -2334,10 +2334,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 5,
-          "t": 1794329100
-        },
-        {
           "n": 6,
           "t": 1794933900
         },
@@ -2645,6 +2641,10 @@
         {
           "n": 17,
           "t": 1800705600
+        },
+        {
+          "n": 18,
+          "t": 1801310400
         }
       ]
     },
@@ -3539,10 +3539,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 6,
-          "t": 1794321000
-        },
-        {
           "n": 7,
           "t": 1794925800
         },
@@ -3832,10 +3828,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 6,
-          "t": 1794319200
-        },
-        {
           "n": 7,
           "t": 1794924000
         },
@@ -3942,10 +3934,10 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "傲娇",
         "三角恋",
-        "男主",
-        "校园"
+        "傲娇",
+        "校园",
+        "男主"
       ],
       "sites": [],
       "isAdult": false,
@@ -5064,10 +5056,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 5,
-          "t": 1794319200
-        },
-        {
           "n": 6,
           "t": 1794924000
         },
@@ -5751,10 +5739,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 6,
-          "t": 1794319200
-        },
-        {
           "n": 7,
           "t": 1794924000
         },
@@ -5802,9 +5786,9 @@
         "搞笑",
         "奇幻",
         "恋爱",
-        "女主",
         "异世界",
-        "转生"
+        "转生",
+        "女主"
       ],
       "sites": [
         {
@@ -6781,8 +6765,8 @@
         "冒险",
         "科幻",
         "异世界",
-        "男主",
-        "少年向"
+        "少年向",
+        "男主"
       ],
       "sites": [
         {
@@ -6972,6 +6956,10 @@
         {
           "n": 42,
           "t": 1800741600
+        },
+        {
+          "n": 43,
+          "t": 1801346400
         }
       ]
     },
@@ -8362,10 +8350,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 6,
-          "t": 1794313500
-        },
-        {
           "n": 7,
           "t": 1794918300
         },
@@ -8568,8 +8552,8 @@
       "tags": [
         "动作",
         "搞笑",
-        "男主",
         "少年向",
+        "男主",
         "黑手党",
         "群像"
       ],
@@ -8733,10 +8717,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 6,
-          "t": 1794322800
-        },
         {
           "n": 7,
           "t": 1794927600
@@ -8932,10 +8912,6 @@
       "startYear": 2026,
       "startMonth": 7,
       "episodes": [
-        {
-          "n": 19,
-          "t": 1794328500
-        },
         {
           "n": 20,
           "t": 1794933300
@@ -9783,10 +9759,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 6,
-          "t": 1794315600
-        },
-        {
           "n": 7,
           "t": 1794920400
         },
@@ -10053,13 +10025,13 @@
         "搞笑",
         "恋爱",
         "武术格斗",
-        "搞笑滑稽",
         "傲娇",
         "男主",
+        "搞笑滑稽",
         "三角恋",
         "少年向",
-        "校园",
-        "同居"
+        "同居",
+        "校园"
       ],
       "sites": [
         {
@@ -10220,6 +10192,10 @@
         {
           "n": 3,
           "t": 1800719760
+        },
+        {
+          "n": 4,
+          "t": 1801324560
         }
       ]
     },
@@ -10348,6 +10324,10 @@
         {
           "n": 3,
           "t": 1800720000
+        },
+        {
+          "n": 4,
+          "t": 1801324800
         }
       ]
     },
@@ -10373,9 +10353,9 @@
         "动作",
         "搞笑",
         "奇幻",
-        "女主",
         "虚拟世界",
         "旅行",
+        "女主",
         "恶搞/梗番"
       ],
       "sites": [
@@ -11361,6 +11341,10 @@
         {
           "n": 3,
           "t": 1800714600
+        },
+        {
+          "n": 4,
+          "t": 1801319400
         }
       ]
     },
@@ -11627,6 +11611,10 @@
         {
           "n": 17,
           "t": 1800741600
+        },
+        {
+          "n": 18,
+          "t": 1801346400
         }
       ]
     },
@@ -11669,6 +11657,10 @@
         {
           "n": 3,
           "t": 1800714600
+        },
+        {
+          "n": 4,
+          "t": 1801319400
         }
       ]
     },
@@ -12069,6 +12061,10 @@
         {
           "n": 3,
           "t": 1800723600
+        },
+        {
+          "n": 4,
+          "t": 1801328400
         }
       ]
     },
@@ -12359,8 +12355,8 @@
       "tags": [
         "搞笑",
         "日常",
-        "女主",
         "兽耳",
+        "女主",
         "偶像",
         "美食料理"
       ],
@@ -13838,6 +13834,10 @@
         {
           "n": 3,
           "t": 1800741600
+        },
+        {
+          "n": 4,
+          "t": 1801346400
         }
       ]
     },
