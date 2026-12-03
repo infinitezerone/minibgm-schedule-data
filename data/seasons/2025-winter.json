@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2025,
   "season": "winter",
-  "generatedAt": "2026-12-03T12:13:16.736Z",
+  "generatedAt": "2026-12-03T21:19:12.886Z",
   "total": 134,
   "mappedTotal": 134,
   "items": [
@@ -8335,29 +8335,6 @@
     },
     {
       "anilistId": null,
-      "bgmId": 452822,
-      "title": "金刚特龙战队",
-      "titleCn": "金刚特龙战队",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/ff/4a/452822_V2lg7.jpg",
-      "airDate": "2025-01-15",
-      "ratingScore": 0,
-      "popularity": 6,
-      "totalEpisodes": 13,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "WEB"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
       "bgmId": 499548,
       "title": "小小守艺人",
       "titleCn": "小小守艺人",
@@ -8368,14 +8345,14 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/01/a3/499548_S1O63.jpg",
       "airDate": "2025-01-20",
       "ratingScore": 0,
-      "popularity": 6,
+      "popularity": 7,
       "totalEpisodes": 0,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "TV",
-        "动画片"
+        "动画片",
+        "TV"
       ],
       "sites": [],
       "episodes": []
@@ -8392,8 +8369,31 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/03/f2/444279_162C1.jpg",
       "airDate": "2025-01-13",
       "ratingScore": 10,
-      "popularity": 5,
+      "popularity": 6,
       "totalEpisodes": 26,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "WEB"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 452822,
+      "title": "金刚特龙战队",
+      "titleCn": "金刚特龙战队",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/ff/4a/452822_V2lg7.jpg",
+      "airDate": "2025-01-15",
+      "ratingScore": 0,
+      "popularity": 6,
+      "totalEpisodes": 13,
       "genres": [
         "国产动画"
       ],

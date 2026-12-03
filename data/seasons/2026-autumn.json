@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-03T12:16:24.584Z",
+  "generatedAt": "2026-12-03T21:22:17.463Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -1217,7 +1217,7 @@
       "airDate": "2026-10-08",
       "ratingScore": 7,
       "popularity": 38205,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "冒险",
@@ -6085,7 +6085,7 @@
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "OVA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "isAdult": true,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png",
       "airDate": "2026-12-04",
@@ -6140,7 +6140,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 5.8,
-      "popularity": 205,
+      "popularity": 206,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -6151,15 +6151,16 @@
         "国漫",
         "战斗",
         "TV",
-        "国产动画",
-        "WEB",
-        "有妖气",
         "奇幻",
+        "漫画改",
+        "国产动画",
+        "艾尔平方",
+        "WEB",
         "表番",
-        "国创",
+        "有妖气",
         "未定档",
         "热血",
-        "艾尔平方"
+        "国创"
       ],
       "sites": [],
       "episodes": []
