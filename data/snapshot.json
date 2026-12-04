@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-04T10:55:09.854Z",
+  "generatedAt": "2026-12-04T18:34:50.189Z",
   "window": {
-    "from": 1794567192,
-    "to": 1801565592
+    "from": 1794594765,
+    "to": 1801593165
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
       "airDate": "1996-01-08",
       "ratingScore": 8.2,
-      "popularity": 82040,
+      "popularity": 82064,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -200,7 +200,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
       "airDate": "1992-04-13",
       "ratingScore": 7.8,
-      "popularity": 20560,
+      "popularity": 20565,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -374,7 +374,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg",
       "airDate": "1969-10-05",
       "ratingScore": 5.7,
-      "popularity": 2586,
+      "popularity": 2587,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -496,7 +496,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
       "airDate": "2005-04-15",
       "ratingScore": 7.8,
-      "popularity": 8185,
+      "popularity": 8183,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -633,7 +633,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
       "airDate": "2019-05-04",
       "ratingScore": 7.9,
-      "popularity": 14955,
+      "popularity": 14962,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -2058,10 +2058,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 7,
-          "t": 1794586980
-        },
-        {
           "n": 8,
           "t": 1795191780
         },
@@ -3469,10 +3465,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 6,
-          "t": 1794576600
-        },
-        {
           "n": 7,
           "t": 1795181400
         },
@@ -3761,6 +3753,10 @@
         {
           "n": 17,
           "t": 1800973800
+        },
+        {
+          "n": 18,
+          "t": 1801578600
         }
       ]
     },
@@ -4118,8 +4114,8 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "傲娇",
         "三角恋",
+        "傲娇",
         "校园",
         "男主"
       ],
@@ -4143,6 +4139,10 @@
         {
           "n": 4,
           "t": 1800975600
+        },
+        {
+          "n": 5,
+          "t": 1801580400
         }
       ]
     },
@@ -4170,8 +4170,8 @@
         "运动",
         "男主",
         "青春成长",
-        "治愈",
         "校园",
+        "治愈",
         "篮球",
         "女主"
       ],
@@ -4303,8 +4303,8 @@
         "日常",
         "社团活动",
         "搞笑滑稽",
-        "男主",
         "校园",
+        "男主",
         "女主",
         "群像",
         "少年向"
@@ -4438,8 +4438,8 @@
         "足球",
         "青年向",
         "男主",
-        "青春成长",
-        "群像"
+        "群像",
+        "青春成长"
       ],
       "sites": [
         {
@@ -4588,6 +4588,60 @@
         {
           "n": 18,
           "t": 1801382400
+        }
+      ]
+    },
+    {
+      "anilistId": 194030,
+      "bgmId": 561171,
+      "title": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+      "titleCn": "通过扭蛋增加同伴 建立最强美少女军团",
+      "countryOfOrigin": "JP",
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg",
+      "airDate": "2027-01-01",
+      "ratingScore": 0,
+      "popularity": 3622,
+      "totalEpisodes": 0,
+      "genres": [
+        "动作",
+        "冒险",
+        "搞笑",
+        "限制级",
+        "奇幻",
+        "恋爱"
+      ],
+      "tags": [
+        "动作",
+        "冒险",
+        "搞笑",
+        "限制级",
+        "奇幻",
+        "恋爱",
+        "异世界",
+        "少年向"
+      ],
+      "sites": [],
+      "isAdult": false,
+      "startYear": 2027,
+      "startMonth": 1,
+      "episodes": [
+        {
+          "n": 1,
+          "t": 1799324700
+        },
+        {
+          "n": 2,
+          "t": 1799929500
+        },
+        {
+          "n": 3,
+          "t": 1800534300
+        },
+        {
+          "n": 4,
+          "t": 1801139100
         }
       ]
     },
@@ -4782,10 +4836,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 7,
-          "t": 1794578400
-        },
         {
           "n": 8,
           "t": 1795183200
@@ -6058,9 +6108,9 @@
         "搞笑",
         "奇幻",
         "恋爱",
-        "转生",
+        "女主",
         "异世界",
-        "女主"
+        "转生"
       ],
       "sites": [
         {
@@ -6404,8 +6454,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "转生",
-        "精灵"
+        "精灵",
+        "转生"
       ],
       "sites": [],
       "isAdult": false,
@@ -6508,13 +6558,13 @@
         "少儿向",
         "侦探",
         "时间回溯",
-        "都市奇幻",
         "魔女",
+        "都市奇幻",
         "百合",
-        "反英雄",
         "校园",
-        "警察",
-        "弓道"
+        "反英雄",
+        "弓道",
+        "警察"
       ],
       "sites": [
         {
@@ -6726,10 +6776,6 @@
       "startYear": 2026,
       "startMonth": 11,
       "episodes": [
-        {
-          "n": 3,
-          "t": 1794571200
-        },
         {
           "n": 4,
           "t": 1795176000
@@ -6992,10 +7038,6 @@
       "startYear": 2026,
       "startMonth": 7,
       "episodes": [
-        {
-          "n": 19,
-          "t": 1794582000
-        },
         {
           "n": 20,
           "t": 1795186800
@@ -7503,10 +7545,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 7,
-          "t": 1794580200
-        },
         {
           "n": 8,
           "t": 1795185000
@@ -8039,10 +8077,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 6,
-          "t": 1794580200
-        },
         {
           "n": 7,
           "t": 1795185000
@@ -8717,6 +8751,10 @@
         {
           "n": 17,
           "t": 1800966300
+        },
+        {
+          "n": 18,
+          "t": 1801571100
         }
       ]
     },
@@ -8877,10 +8915,10 @@
       "tags": [
         "动作",
         "搞笑",
-        "少年向",
-        "男主",
         "黑手党",
-        "群像"
+        "群像",
+        "男主",
+        "少年向"
       ],
       "sites": [],
       "isAdult": false,
@@ -8983,11 +9021,12 @@
         "日常",
         "搞笑滑稽",
         "拟似家庭",
-        "男主",
         "都市奇幻",
+        "男主",
         "恶搞/梗番",
-        "少年向",
-        "剑术"
+        "不良少年",
+        "剑术",
+        "少年向"
       ],
       "sites": [
         {
@@ -9745,8 +9784,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "转生",
-        "异世界"
+        "异世界",
+        "转生"
       ],
       "sites": [],
       "isAdult": false,
@@ -12073,8 +12112,8 @@
         "心理",
         "科幻",
         "惊悚",
-        "青年向",
         "反乌托邦",
+        "青年向",
         "末日废土",
         "肉体恐怖",
         "猎奇/血腥",
@@ -12342,6 +12381,10 @@
         {
           "n": 4,
           "t": 1800972000
+        },
+        {
+          "n": 5,
+          "t": 1801576800
         }
       ]
     },
@@ -13334,10 +13377,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 7,
-          "t": 1794572700
-        },
-        {
           "n": 8,
           "t": 1795177500
         },
@@ -13519,6 +13558,58 @@
         {
           "n": 10,
           "t": 1798030440
+        }
+      ]
+    },
+    {
+      "anilistId": 217433,
+      "bgmId": 708167,
+      "title": "メラ×デス 死神と僕の異常な恋",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217433-FMRlzJZ64Yzw.jpg",
+      "airDate": "2027-01-01",
+      "ratingScore": 0,
+      "popularity": 972,
+      "totalEpisodes": 0,
+      "genres": [
+        "动作",
+        "奇幻",
+        "恋爱",
+        "科幻"
+      ],
+      "tags": [
+        "动作",
+        "奇幻",
+        "恋爱",
+        "科幻"
+      ],
+      "sites": [],
+      "isAdult": false,
+      "startYear": 2027,
+      "startMonth": 1,
+      "episodes": [
+        {
+          "n": 1,
+          "t": 1799154000
+        },
+        {
+          "n": 2,
+          "t": 1799758800
+        },
+        {
+          "n": 3,
+          "t": 1800363600
+        },
+        {
+          "n": 4,
+          "t": 1800968400
+        },
+        {
+          "n": 5,
+          "t": 1801573200
         }
       ]
     },

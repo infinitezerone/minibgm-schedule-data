@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-04T10:58:43.302Z",
+  "generatedAt": "2026-12-04T18:38:40.234Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -6328,20 +6328,21 @@
         "道诡异仙",
         "小说改",
         "网文改",
-        "国创",
         "WEB",
-        "黑岩网络",
+        "国创",
+        "玄幻",
         "国产动画",
         "TV",
+        "黑岩网络",
         "狐尾的笔",
-        "玄幻",
-        "悬疑",
-        "3D",
-        "企鹅影视",
-        "异世界",
         "国漫",
+        "异世界",
+        "3D",
         "精神病",
-        "未定档"
+        "企鹅影视",
+        "未定档",
+        "悬疑",
+        "2027年1月"
       ],
       "sites": [],
       "episodes": []
@@ -6435,20 +6436,20 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_69U5T.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 0,
-      "popularity": 105,
+      "popularity": 106,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "奇幻",
-        "未上映",
-        "WEB",
-        "科幻",
-        "小说改",
-        "3D",
+        "异能",
         "末世",
-        "异能"
+        "小说改",
+        "WEB",
+        "未上映",
+        "科幻",
+        "3D"
       ],
       "sites": [],
       "episodes": []
@@ -6639,6 +6640,32 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 562144,
+      "title": "三体短篇集：平行之境",
+      "titleCn": "三体短篇集：平行之境",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
+      "airDate": "2026-12-23",
+      "ratingScore": 0,
+      "popularity": 24,
+      "totalEpisodes": 6,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "科幻",
+        "小说改",
+        "短片",
+        "WEB"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 218942,
       "bgmId": 704737,
       "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
@@ -6659,32 +6686,6 @@
       "tags": [
         "奇幻",
         "日常"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 562144,
-      "title": "三体短篇集：平行之境",
-      "titleCn": "三体短篇集：平行之境",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
-      "airDate": "2026-12-23",
-      "ratingScore": 0,
-      "popularity": 23,
-      "totalEpisodes": 6,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "科幻",
-        "小说改",
-        "WEB",
-        "短片"
       ],
       "sites": [],
       "episodes": []
@@ -6796,6 +6797,33 @@
     },
     {
       "anilistId": null,
+      "bgmId": 564202,
+      "title": "闽都侠仙传之靖姑",
+      "titleCn": "闽都侠仙传之靖姑",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e3/60/564202_X8Xrq.jpg",
+      "airDate": "2026-12-30",
+      "ratingScore": 0,
+      "popularity": 7,
+      "totalEpisodes": 15,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "动画片",
+        "WEB",
+        "绘乡（宁德）影业有限公司",
+        "福建",
+        "武侠"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 583008,
       "title": "三星堆：未来往事",
       "titleCn": "三星堆：未来往事",
@@ -6840,33 +6868,6 @@
         "战斗",
         "喜剧",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 564202,
-      "title": "闽都侠仙传之靖姑",
-      "titleCn": "闽都侠仙传之靖姑",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e3/60/564202_X8Xrq.jpg",
-      "airDate": "2026-12-30",
-      "ratingScore": 0,
-      "popularity": 6,
-      "totalEpisodes": 15,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "绘乡（宁德）影业有限公司",
-        "福建",
-        "WEB",
-        "武侠",
-        "动画片"
       ],
       "sites": [],
       "episodes": []
