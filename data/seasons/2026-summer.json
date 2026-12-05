@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "summer",
-  "generatedAt": "2026-12-05T13:05:35.326Z",
+  "generatedAt": "2026-12-05T18:35:29.355Z",
   "total": 148,
   "mappedTotal": 148,
   "items": [
@@ -3238,10 +3238,9 @@
         "青春成长",
         "转生",
         "悲剧",
-        "百合",
         "魔女",
         "拟似家庭",
-        "拳击"
+        "百合"
       ],
       "sites": [
         {
@@ -8003,7 +8002,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7b/6e/492481_JWdNk.jpg",
       "airDate": "2026-07-18",
       "ratingScore": 7.1,
-      "popularity": 1289,
+      "popularity": 1291,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -8024,18 +8023,18 @@
         "动画片",
         "东方梦工厂",
         "3D",
-        "电影",
         "2026年",
+        "电影",
         "2026年7月",
         "玄幻",
         "小说改",
         "国产动画",
-        "8",
-        "国产动画电影",
-        "中国动画",
         "8分",
+        "中国动画",
         "剧情",
-        "十星"
+        "国产动画电影",
+        "8",
+        "轻BL"
       ],
       "sites": [],
       "episodes": []
@@ -9718,30 +9717,6 @@
       "episodes": []
     },
     {
-      "anilistId": 213097,
-      "bgmId": 659686,
-      "title": "トミカとトム シーズン2",
-      "titleCn": null,
-      "countryOfOrigin": "JP",
-      "format": "TV_SHORT",
-      "status": "FINISHED",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213097-gyDmsm7qyRYV.png",
-      "airDate": "2026-07-05",
-      "ratingScore": 4.9,
-      "popularity": 73,
-      "totalEpisodes": 13,
-      "genres": [
-        "日常"
-      ],
-      "tags": [
-        "日常",
-        "少儿向"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 425543,
       "title": "去你的岛",
@@ -9753,7 +9728,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/07/aa/425543_68654.jpg",
       "airDate": "2026-08-07",
       "ratingScore": 5.8,
-      "popularity": 73,
+      "popularity": 74,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -9780,6 +9755,30 @@
         "华语",
         "轻小说改",
         "高7"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 213097,
+      "bgmId": 659686,
+      "title": "トミカとトム シーズン2",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "TV_SHORT",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213097-gyDmsm7qyRYV.png",
+      "airDate": "2026-07-05",
+      "ratingScore": 4.9,
+      "popularity": 73,
+      "totalEpisodes": 13,
+      "genres": [
+        "日常"
+      ],
+      "tags": [
+        "日常",
+        "少儿向"
       ],
       "sites": [],
       "episodes": []

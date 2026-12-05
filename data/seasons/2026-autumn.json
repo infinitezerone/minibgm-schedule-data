@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-05T13:06:01.898Z",
+  "generatedAt": "2026-12-05T18:35:54.432Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -6262,6 +6262,47 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507527,
+      "title": "火旺",
+      "titleCn": "火旺",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
+      "airDate": "2026-12-05",
+      "ratingScore": 7.6,
+      "popularity": 179,
+      "totalEpisodes": 18,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "道诡异仙",
+        "小说改",
+        "玄幻",
+        "WEB",
+        "国创",
+        "国产动画",
+        "黑岩网络",
+        "2027年1月",
+        "TV",
+        "悬疑",
+        "狐尾的笔",
+        "异世界",
+        "3D",
+        "国漫",
+        "企鹅影视",
+        "精神病",
+        "克苏鲁",
+        "未定档"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 214593,
       "bgmId": 688204,
       "title": "ゆうさんち！from 遊ハち",
@@ -6305,47 +6346,6 @@
       ],
       "tags": [
         "里番"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507527,
-      "title": "火旺",
-      "titleCn": "火旺",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_15F1J.jpg",
-      "airDate": "2026-12-05",
-      "ratingScore": 10,
-      "popularity": 157,
-      "totalEpisodes": 18,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "道诡异仙",
-        "网文改",
-        "小说改",
-        "玄幻",
-        "国创",
-        "WEB",
-        "黑岩网络",
-        "国产动画",
-        "TV",
-        "2027年1月",
-        "悬疑",
-        "狐尾的笔",
-        "异世界",
-        "企鹅影视",
-        "3D",
-        "未定档",
-        "克苏鲁",
-        "国漫",
-        "精神病"
       ],
       "sites": [],
       "episodes": []
@@ -6695,6 +6695,32 @@
     },
     {
       "anilistId": null,
+      "bgmId": 705980,
+      "title": "熊出没之神奇宝物2",
+      "titleCn": "熊出没之神奇宝物 第二季",
+      "countryOfOrigin": "CN",
+      "format": "TV",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/83/75/705980_zVjkX.jpg",
+      "airDate": "2026-10-01",
+      "ratingScore": 7.2,
+      "popularity": 21,
+      "totalEpisodes": 52,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "子供向",
+        "原创",
+        "奇幻",
+        "TV"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 673860,
       "title": "凹凸世界·新生 第二篇章 重负赛场",
       "titleCn": "凹凸世界·新生 重负赛场篇",
@@ -6716,32 +6742,6 @@
         "国创",
         "WEB",
         "2026年11月"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 705980,
-      "title": "熊出没之神奇宝物2",
-      "titleCn": "熊出没之神奇宝物 第二季",
-      "countryOfOrigin": "CN",
-      "format": "TV",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/83/75/705980_zVjkX.jpg",
-      "airDate": "2026-10-01",
-      "ratingScore": 7.2,
-      "popularity": 20,
-      "totalEpisodes": 52,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "子供向",
-        "原创",
-        "奇幻",
-        "TV"
       ],
       "sites": [],
       "episodes": []
