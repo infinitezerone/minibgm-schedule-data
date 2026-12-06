@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-05T18:35:54.432Z",
+  "generatedAt": "2026-12-06T03:01:40.819Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -114,14 +114,10 @@
       "totalEpisodes": 0,
       "genres": [
         "动作",
-        "冒险",
-        "搞笑",
         "奇幻"
       ],
       "tags": [
         "动作",
-        "冒险",
-        "搞笑",
         "奇幻",
         "男主",
         "战争",
@@ -6273,7 +6269,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 7.6,
-      "popularity": 179,
+      "popularity": 180,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6283,21 +6279,22 @@
         "道诡异仙",
         "小说改",
         "玄幻",
-        "WEB",
         "国创",
+        "WEB",
+        "2027年1月",
         "国产动画",
         "黑岩网络",
-        "2027年1月",
         "TV",
-        "悬疑",
         "狐尾的笔",
+        "悬疑",
         "异世界",
         "3D",
         "国漫",
         "企鹅影视",
-        "精神病",
         "克苏鲁",
-        "未定档"
+        "精神病",
+        "未定档",
+        "2027"
       ],
       "sites": [],
       "episodes": []
@@ -6695,6 +6692,33 @@
     },
     {
       "anilistId": null,
+      "bgmId": 673860,
+      "title": "凹凸世界·新生 第二篇章 重负赛场",
+      "titleCn": "凹凸世界·新生 重负赛场篇",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": null,
+      "airDate": "2026-12-25",
+      "ratingScore": 5,
+      "popularity": 21,
+      "totalEpisodes": 4,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "2026年11月",
+        "3D",
+        "WEB",
+        "战斗",
+        "国创"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 705980,
       "title": "熊出没之神奇宝物2",
       "titleCn": "熊出没之神奇宝物 第二季",
@@ -6715,33 +6739,6 @@
         "原创",
         "奇幻",
         "TV"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 673860,
-      "title": "凹凸世界·新生 第二篇章 重负赛场",
-      "titleCn": "凹凸世界·新生 重负赛场篇",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": null,
-      "airDate": "2026-12-25",
-      "ratingScore": 5,
-      "popularity": 20,
-      "totalEpisodes": 4,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "3D",
-        "战斗",
-        "国创",
-        "WEB",
-        "2026年11月"
       ],
       "sites": [],
       "episodes": []
