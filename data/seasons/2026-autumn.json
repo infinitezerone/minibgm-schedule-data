@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-06T18:28:42.637Z",
+  "generatedAt": "2026-12-07T03:03:09.435Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -996,8 +996,8 @@
         "末日废土",
         "肉体恐怖",
         "猎奇/血腥",
-        "都市奇幻",
         "悲剧",
+        "都市奇幻",
         "赛博朋克"
       ],
       "sites": [
@@ -4065,7 +4065,7 @@
       "countryOfOrigin": "JP",
       "format": "TV_SHORT",
       "status": "FINISHED",
-      "isAdult": false,
+      "isAdult": true,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206774-gXVdrySlLY6y.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 5.3,
@@ -4081,7 +4081,8 @@
         "恋爱",
         "超自然",
         "男主",
-        "校园"
+        "校园",
+        "里番"
       ],
       "sites": [],
       "episodes": []
@@ -4407,7 +4408,7 @@
       "airDate": "2026-10-05",
       "ratingScore": 6.4,
       "popularity": 8199,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "奇幻",
@@ -4553,13 +4554,13 @@
       "titleCn": "不擅交际的未亡人雪女与诅咒戒指",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": true,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212667-8g5ktyrx34Yl.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 6.8,
       "popularity": 7266,
-      "totalEpisodes": 0,
+      "totalEpisodes": 8,
       "genres": [
         "里番",
         "超自然"
@@ -5671,8 +5672,8 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "女主",
-        "历史"
+        "历史",
+        "女主"
       ],
       "sites": [],
       "episodes": []
@@ -6141,33 +6142,34 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
-      "ratingScore": 6.8,
-      "popularity": 215,
+      "ratingScore": 6.5,
+      "popularity": 219,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "网文改",
-        "道诡异仙",
         "小说改",
+        "道诡异仙",
         "玄幻",
-        "2027年1月",
-        "国创",
         "WEB",
+        "国创",
+        "2027年1月",
         "黑岩网络",
         "国产动画",
         "TV",
         "悬疑",
         "狐尾的笔",
         "异世界",
-        "企鹅影视",
-        "3D",
-        "2027",
         "国漫",
         "克苏鲁",
+        "2025年12月",
         "六",
-        "未定档"
+        "2027",
+        "未定档",
+        "企鹅影视",
+        "3D"
       ],
       "sites": [],
       "episodes": []
@@ -6500,8 +6502,8 @@
       ],
       "tags": [
         "日常",
-        "少儿向",
-        "校园"
+        "校园",
+        "少儿向"
       ],
       "sites": [],
       "episodes": []

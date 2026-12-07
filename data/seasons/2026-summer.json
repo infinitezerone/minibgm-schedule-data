@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "summer",
-  "generatedAt": "2026-12-06T18:28:17.465Z",
+  "generatedAt": "2026-12-07T03:02:45.198Z",
   "total": 148,
   "mappedTotal": 148,
   "items": [
@@ -4064,8 +4064,8 @@
         "奇幻",
         "拟似家庭",
         "治愈",
-        "荒野",
         "家庭",
+        "荒野",
         "群像"
       ],
       "sites": [
@@ -8002,7 +8002,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7b/6e/492481_JWdNk.jpg",
       "airDate": "2026-07-18",
       "ratingScore": 7.1,
-      "popularity": 1293,
+      "popularity": 1295,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -9395,21 +9395,21 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/9b/2a/507530_yWUYo.jpg",
       "airDate": "2026-09-03",
       "ratingScore": 5.7,
-      "popularity": 169,
+      "popularity": 170,
       "totalEpisodes": 24,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "奇幻",
         "小说改",
+        "奇幻",
         "国漫",
         "2026年9月",
         "3D",
         "战斗",
-        "网文改",
         "2026",
         "WEB",
+        "网文改",
         "幻维数码",
         "平板观看",
         "四",
@@ -9717,6 +9717,49 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 425543,
+      "title": "去你的岛",
+      "titleCn": "去你的岛",
+      "countryOfOrigin": "CN",
+      "format": "剧场版",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/07/aa/425543_68654.jpg",
+      "airDate": "2026-08-07",
+      "ratingScore": 5.8,
+      "popularity": 74,
+      "totalEpisodes": 1,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "剧场版",
+        "小说改",
+        "恋爱",
+        "2026",
+        "奇幻",
+        "动画电影",
+        "电影",
+        "国漫",
+        "中国动画",
+        "爱情",
+        "国产动画",
+        "国动",
+        "结局改好能给7.5，主要结局问题太大了，选择了最区的打法",
+        "周浩然",
+        "光线动画",
+        "7",
+        "现代国产动画剧场版",
+        "国产动画电影",
+        "华语",
+        "轻小说改",
+        "高7"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 213097,
       "bgmId": 659686,
       "title": "トミカとトム シーズン2",
@@ -9736,49 +9779,6 @@
       "tags": [
         "日常",
         "少儿向"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 425543,
-      "title": "去你的岛",
-      "titleCn": "去你的岛",
-      "countryOfOrigin": "CN",
-      "format": "剧场版",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/07/aa/425543_68654.jpg",
-      "airDate": "2026-08-07",
-      "ratingScore": 5.8,
-      "popularity": 73,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "剧场版",
-        "小说改",
-        "恋爱",
-        "2026",
-        "奇幻",
-        "动画电影",
-        "电影",
-        "爱情",
-        "国产动画",
-        "中国动画",
-        "国动",
-        "国漫",
-        "结局改好能给7.5，主要结局问题太大了，选择了最区的打法",
-        "周浩然",
-        "光线动画",
-        "7",
-        "现代国产动画剧场版",
-        "国产动画电影",
-        "华语",
-        "轻小说改",
-        "高7"
       ],
       "sites": [],
       "episodes": []
