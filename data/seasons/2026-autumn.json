@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-07T14:53:40.971Z",
+  "generatedAt": "2026-12-07T23:33:12.788Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -6105,6 +6105,49 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507527,
+      "title": "火旺",
+      "titleCn": "火旺",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
+      "airDate": "2026-12-05",
+      "ratingScore": 6.3,
+      "popularity": 238,
+      "totalEpisodes": 18,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "道诡异仙",
+        "小说改",
+        "玄幻",
+        "国创",
+        "WEB",
+        "2027年1月",
+        "TV",
+        "悬疑",
+        "黑岩网络",
+        "国产动画",
+        "异世界",
+        "国漫",
+        "狐尾的笔",
+        "企鹅影视",
+        "3D",
+        "2027",
+        "2025年12月",
+        "克苏鲁",
+        "六",
+        "未定档"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 216620,
       "bgmId": 507530,
       "title": "灵境行者",
@@ -6127,49 +6170,6 @@
         "动作",
         "冒险",
         "超自然"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507527,
-      "title": "火旺",
-      "titleCn": "火旺",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
-      "airDate": "2026-12-05",
-      "ratingScore": 6.3,
-      "popularity": 229,
-      "totalEpisodes": 18,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "网文改",
-        "道诡异仙",
-        "小说改",
-        "玄幻",
-        "国创",
-        "WEB",
-        "2027年1月",
-        "黑岩网络",
-        "国产动画",
-        "TV",
-        "悬疑",
-        "狐尾的笔",
-        "异世界",
-        "国漫",
-        "企鹅影视",
-        "3D",
-        "2027",
-        "2025年12月",
-        "克苏鲁",
-        "六",
-        "未定档"
       ],
       "sites": [],
       "episodes": []
@@ -6495,16 +6495,16 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_eCFp6.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6,
-      "popularity": 72,
+      "popularity": 73,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "2026",
+        "WEB",
         "国漫",
         "小说改",
-        "WEB",
         "玄幻",
         "战斗",
         "3D"
