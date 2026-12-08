@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-08T15:20:26.220Z",
+  "generatedAt": "2026-12-08T21:43:38.890Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -6082,6 +6082,49 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507527,
+      "title": "火旺",
+      "titleCn": "火旺",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
+      "airDate": "2026-12-05",
+      "ratingScore": 6.5,
+      "popularity": 255,
+      "totalEpisodes": 18,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "道诡异仙",
+        "小说改",
+        "玄幻",
+        "国创",
+        "2027年1月",
+        "WEB",
+        "悬疑",
+        "TV",
+        "黑岩网络",
+        "国产动画",
+        "异世界",
+        "国漫",
+        "狐尾的笔",
+        "六",
+        "未定档",
+        "克苏鲁",
+        "企鹅影视",
+        "2027",
+        "3D",
+        "2025年12月"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 216617,
       "bgmId": 700237,
       "title": "ふたなり神社は乙女おチ○ポ相談所",
@@ -6100,49 +6143,6 @@
       ],
       "tags": [
         "里番"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507527,
-      "title": "火旺",
-      "titleCn": "火旺",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
-      "airDate": "2026-12-05",
-      "ratingScore": 6.4,
-      "popularity": 247,
-      "totalEpisodes": 18,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "网文改",
-        "道诡异仙",
-        "小说改",
-        "玄幻",
-        "WEB",
-        "国创",
-        "2027年1月",
-        "TV",
-        "悬疑",
-        "黑岩网络",
-        "国产动画",
-        "异世界",
-        "国漫",
-        "狐尾的笔",
-        "2027",
-        "企鹅影视",
-        "未定档",
-        "3D",
-        "2025年12月",
-        "克苏鲁",
-        "六"
       ],
       "sites": [],
       "episodes": []
