@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-10T10:12:02.370Z",
+  "generatedAt": "2026-12-10T19:24:59.185Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -6056,35 +6056,6 @@
       "episodes": []
     },
     {
-      "anilistId": 206244,
-      "bgmId": 593863,
-      "title": "罗小黑战记 学前篇",
-      "titleCn": null,
-      "countryOfOrigin": "CN",
-      "format": "ONA",
-      "status": "FINISHED",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206244-ke6bcfsL40qY.jpg",
-      "airDate": "2026-10-30",
-      "ratingScore": 7.9,
-      "popularity": 272,
-      "totalEpisodes": 6,
-      "genres": [
-        "动作",
-        "冒险",
-        "搞笑",
-        "超自然"
-      ],
-      "tags": [
-        "动作",
-        "冒险",
-        "搞笑",
-        "超自然"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 507527,
       "title": "火旺",
@@ -6096,7 +6067,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 272,
+      "popularity": 274,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6123,6 +6094,35 @@
         "3D",
         "克苏鲁",
         "六"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 206244,
+      "bgmId": 593863,
+      "title": "罗小黑战记 学前篇",
+      "titleCn": null,
+      "countryOfOrigin": "CN",
+      "format": "ONA",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206244-ke6bcfsL40qY.jpg",
+      "airDate": "2026-10-30",
+      "ratingScore": 7.9,
+      "popularity": 272,
+      "totalEpisodes": 6,
+      "genres": [
+        "动作",
+        "冒险",
+        "搞笑",
+        "超自然"
+      ],
+      "tags": [
+        "动作",
+        "冒险",
+        "搞笑",
+        "超自然"
       ],
       "sites": [],
       "episodes": []
@@ -6196,20 +6196,21 @@
       ],
       "tags": [
         "镇魂街",
+        "国漫",
+        "漫改",
         "TV",
         "战斗",
-        "漫改",
-        "国漫",
-        "艾尔平方",
-        "奇幻",
-        "漫画改",
-        "国产动画",
-        "有妖气",
-        "WEB",
-        "表番",
-        "未定档",
         "热血",
-        "国创"
+        "未定档",
+        "国创",
+        "表番",
+        "艾尔平方",
+        "漫画改",
+        "2027年1月",
+        "奇幻",
+        "国产动画",
+        "WEB",
+        "有妖气"
       ],
       "sites": [],
       "episodes": []
@@ -6242,7 +6243,7 @@
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "OVA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "isAdult": true,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217941-pwtEsWsLRFms.png",
       "airDate": "2026-12-11",
@@ -6450,13 +6451,13 @@
       ],
       "tags": [
         "奇幻",
-        "末世",
-        "科幻",
-        "3D",
+        "未上映",
         "WEB",
-        "异能",
+        "科幻",
         "小说改",
-        "未上映"
+        "3D",
+        "末世",
+        "异能"
       ],
       "sites": [],
       "episodes": []
@@ -6706,7 +6707,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/c8/1a/576783_a355J.jpg",
       "airDate": "2026-10-08",
       "ratingScore": 3,
-      "popularity": 25,
+      "popularity": 26,
       "totalEpisodes": 14,
       "genres": [
         "国产动画"
