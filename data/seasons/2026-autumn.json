@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-09T17:48:26.086Z",
+  "generatedAt": "2026-12-10T00:32:59.925Z",
   "total": 128,
   "mappedTotal": 128,
   "items": [
@@ -2555,10 +2555,10 @@
         "动作",
         "搞笑",
         "奇幻",
+        "恶搞/梗番",
         "女主",
         "虚拟世界",
-        "旅行",
-        "恶搞/梗番"
+        "旅行"
       ],
       "sites": [],
       "episodes": []
@@ -3848,9 +3848,11 @@
         "魔法少女",
         "机战",
         "女主",
-        "少女向",
         "异世界",
-        "悲剧"
+        "少女向",
+        "剑术",
+        "悲剧",
+        "弓道"
       ],
       "sites": [
         {
@@ -5377,7 +5379,8 @@
       ],
       "tags": [
         "奇幻",
-        "恋爱"
+        "恋爱",
+        "女主"
       ],
       "sites": [],
       "episodes": []
@@ -6093,7 +6096,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 266,
+      "popularity": 268,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6103,23 +6106,23 @@
         "道诡异仙",
         "小说改",
         "玄幻",
-        "2027年1月",
         "国创",
+        "2027年1月",
         "WEB",
-        "悬疑",
         "TV",
+        "悬疑",
         "黑岩网络",
         "国产动画",
         "异世界",
         "国漫",
         "狐尾的笔",
-        "企鹅影视",
-        "3D",
+        "未定档",
         "2027",
-        "克苏鲁",
-        "2025年12月",
         "六",
-        "未定档"
+        "3D",
+        "企鹅影视",
+        "2025年12月",
+        "克苏鲁"
       ],
       "sites": [],
       "episodes": []
@@ -6440,20 +6443,20 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_69U5T.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 0,
-      "popularity": 107,
+      "popularity": 108,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "奇幻",
-        "未上映",
-        "小说改",
-        "WEB",
         "末世",
         "科幻",
         "3D",
-        "异能"
+        "WEB",
+        "异能",
+        "小说改",
+        "未上映"
       ],
       "sites": [],
       "episodes": []
@@ -6495,7 +6498,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_eCFp6.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6,
-      "popularity": 74,
+      "popularity": 75,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -6641,6 +6644,32 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 562144,
+      "title": "三体短篇集：平行之境",
+      "titleCn": "三体短篇集：平行之境",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
+      "airDate": "2026-12-23",
+      "ratingScore": 0,
+      "popularity": 26,
+      "totalEpisodes": 6,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "科幻",
+        "小说改",
+        "短片",
+        "WEB"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 218942,
       "bgmId": 704737,
       "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
@@ -6661,32 +6690,6 @@
       "tags": [
         "奇幻",
         "日常"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 562144,
-      "title": "三体短篇集：平行之境",
-      "titleCn": "三体短篇集：平行之境",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
-      "airDate": "2026-12-23",
-      "ratingScore": 0,
-      "popularity": 25,
-      "totalEpisodes": 6,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "科幻",
-        "小说改",
-        "短片",
-        "WEB"
       ],
       "sites": [],
       "episodes": []
