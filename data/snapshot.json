@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-10T19:21:21.748Z",
+  "generatedAt": "2026-12-11T02:59:25.680Z",
   "window": {
-    "from": 1795115961,
-    "to": 1802114361
+    "from": 1795143439,
+    "to": 1802141839
   },
   "items": [
     {
@@ -12264,6 +12264,55 @@
       ]
     },
     {
+      "anilistId": 213498,
+      "bgmId": 663533,
+      "title": "鍋に弾丸を受けながら",
+      "titleCn": "用锅子挡子弹的同时",
+      "countryOfOrigin": "JP",
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-VzyfUSSa1eTx.png",
+      "airDate": "2027-01-01",
+      "ratingScore": 0,
+      "popularity": 910,
+      "totalEpisodes": 0,
+      "genres": [
+        "日常"
+      ],
+      "tags": [
+        "日常",
+        "女主",
+        "旅行",
+        "美食料理"
+      ],
+      "sites": [],
+      "isAdult": false,
+      "startYear": 2027,
+      "startMonth": 1,
+      "episodes": [
+        {
+          "n": 1,
+          "t": 1799598540
+        },
+        {
+          "n": 2,
+          "t": 1800203340
+        },
+        {
+          "n": 3,
+          "t": 1800808140
+        },
+        {
+          "n": 4,
+          "t": 1801412940
+        },
+        {
+          "n": 5,
+          "t": 1802017740
+        }
+      ]
+    },
+    {
       "anilistId": 213658,
       "bgmId": 664395,
       "title": "ダイヤのA actⅡ -Second Season- 第2クール",
@@ -13689,6 +13738,144 @@
       ]
     },
     {
+      "anilistId": 217070,
+      "bgmId": 545008,
+      "title": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+      "titleCn": "恶女不才，请多关照 ～雏宫蝶鼠换身传～",
+      "countryOfOrigin": "JP",
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217070-Muh7Kjw4RQsi.jpg",
+      "airDate": "2026-07-12",
+      "ratingScore": 0,
+      "popularity": 12556,
+      "totalEpisodes": 0,
+      "genres": [
+        "剧情",
+        "奇幻",
+        "恋爱"
+      ],
+      "tags": [
+        "剧情",
+        "奇幻",
+        "恋爱",
+        "女主"
+      ],
+      "sites": [
+        {
+          "site": "mal",
+          "id": "61240"
+        },
+        {
+          "site": "anidb",
+          "id": "19226"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/286345"
+        },
+        {
+          "site": "unext",
+          "id": "SID0305826",
+          "begin": "2026-07-12T15:15:00.000Z",
+          "broadcast": "R/2026-07-12T15:15:00.000Z/P7D"
+        },
+        {
+          "site": "nicovideo",
+          "id": "futsutsuka",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "19-294",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer",
+          "id": "144318",
+          "begin": "2026-07-12T15:45:00.000Z",
+          "broadcast": "R/2026-07-12T15:45:00.000Z/P7D"
+        },
+        {
+          "site": "gamer_hk",
+          "id": "144318",
+          "begin": "2026-07-12T15:45:00.000Z",
+          "broadcast": "R/2026-07-12T15:45:00.000Z/P7D"
+        },
+        {
+          "site": "danime",
+          "id": "29128",
+          "begin": "2026-07-12T15:15:00.000Z",
+          "broadcast": "R/2026-07-12T15:15:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0H5KGTB1V",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "crunchyroll",
+          "id": "GT00371881",
+          "begin": "2026-07-12T15:45:00.000Z",
+          "broadcast": "R/2026-07-12T15:45:00.000Z/P7D"
+        },
+        {
+          "site": "netflix",
+          "id": "82931553",
+          "begin": "2026-07-11T16:00:00.000Z",
+          "broadcast": "R/2026-07-11T16:00:00.000Z/P7D"
+        },
+        {
+          "site": "mikan",
+          "id": "4012"
+        },
+        {
+          "site": "bangumi_moe",
+          "id": "6a715382b56eb30ad03fd4d9"
+        },
+        {
+          "site": "acgnx",
+          "id": "惡女 不才 請多關照"
+        },
+        {
+          "site": "anibt",
+          "id": "545008"
+        },
+        {
+          "site": "dmhy",
+          "id": "惡女 不才 請多關照"
+        }
+      ],
+      "isAdult": false,
+      "startYear": 2027,
+      "startMonth": 1,
+      "episodes": [
+        {
+          "n": 1,
+          "t": 1799592300
+        },
+        {
+          "n": 2,
+          "t": 1800197100
+        },
+        {
+          "n": 3,
+          "t": 1800801900
+        },
+        {
+          "n": 4,
+          "t": 1801406700
+        },
+        {
+          "n": 5,
+          "t": 1802011500
+        }
+      ]
+    },
+    {
       "anilistId": 217282,
       "bgmId": 709475,
       "title": "ゲルぴよ 2",
@@ -13873,10 +14060,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795135800
-        },
         {
           "n": 9,
           "t": 1795740600
@@ -14550,8 +14733,8 @@
         "恋爱",
         "科幻",
         "超自然",
-        "男主",
         "女主",
+        "男主",
         "转生"
       ],
       "sites": [],
