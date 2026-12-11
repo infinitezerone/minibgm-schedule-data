@@ -2,9 +2,9 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-11T11:26:10.751Z",
-  "total": 128,
-  "mappedTotal": 128,
+  "generatedAt": "2026-12-11T20:38:48.084Z",
+  "total": 130,
+  "mappedTotal": 130,
   "items": [
     {
       "anilistId": 195539,
@@ -341,8 +341,8 @@
         "剧情",
         "恋爱",
         "病娇",
-        "女性向",
         "历史",
+        "女性向",
         "猎奇/血腥",
         "婚姻",
         "生存",
@@ -4550,6 +4550,33 @@
       "episodes": []
     },
     {
+      "anilistId": 218039,
+      "bgmId": 709947,
+      "title": "デヴァンプス",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "ONA",
+      "status": "RELEASING",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg",
+      "airDate": "2026-12-11",
+      "ratingScore": 0,
+      "popularity": 7747,
+      "totalEpisodes": 0,
+      "genres": [
+        "动作",
+        "超自然"
+      ],
+      "tags": [
+        "动作",
+        "超自然",
+        "吸血鬼",
+        "执事"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 212667,
       "bgmId": 656083,
       "title": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
@@ -6067,7 +6094,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 277,
+      "popularity": 282,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6080,20 +6107,20 @@
         "国创",
         "2027年1月",
         "WEB",
-        "悬疑",
         "TV",
+        "悬疑",
         "黑岩网络",
         "国产动画",
         "异世界",
         "国漫",
         "狐尾的笔",
-        "3D",
-        "2025年12月",
-        "企鹅影视",
-        "六",
-        "克苏鲁",
         "未定档",
-        "2027"
+        "2027",
+        "六",
+        "3D",
+        "企鹅影视",
+        "2025年12月",
+        "克苏鲁"
       ],
       "sites": [],
       "episodes": []
@@ -6188,29 +6215,29 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
-      "ratingScore": 5.8,
-      "popularity": 219,
+      "ratingScore": 6.5,
+      "popularity": 231,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "镇魂街",
-        "国漫",
         "漫改",
+        "国漫",
         "TV",
         "战斗",
-        "WEB",
-        "国产动画",
+        "热血",
         "有妖气",
         "表番",
-        "漫画改",
-        "未定档",
-        "热血",
         "国创",
+        "WEB",
+        "未定档",
         "艾尔平方",
         "2027年1月",
-        "奇幻"
+        "奇幻",
+        "漫画改",
+        "国产动画"
       ],
       "sites": [],
       "episodes": []
@@ -6645,6 +6672,32 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 562144,
+      "title": "三体短篇集：平行之境",
+      "titleCn": "三体短篇集：平行之境",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
+      "airDate": "2026-12-23",
+      "ratingScore": 0,
+      "popularity": 28,
+      "totalEpisodes": 6,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "科幻",
+        "小说改",
+        "短片",
+        "WEB"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 218942,
       "bgmId": 704737,
       "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
@@ -6665,32 +6718,6 @@
       "tags": [
         "奇幻",
         "日常"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 562144,
-      "title": "三体短篇集：平行之境",
-      "titleCn": "三体短篇集：平行之境",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
-      "airDate": "2026-12-23",
-      "ratingScore": 0,
-      "popularity": 27,
-      "totalEpisodes": 6,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "科幻",
-        "小说改",
-        "短片",
-        "WEB"
       ],
       "sites": [],
       "episodes": []
@@ -6880,6 +6907,30 @@
       "tags": [
         "动画片",
         "剧场版"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 625235,
+      "title": "赵琳的探险日记Ⅲ",
+      "titleCn": "赵琳的探险日记3",
+      "countryOfOrigin": "CN",
+      "format": "TV",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e8/ef/625235_M99RT.jpg",
+      "airDate": "2026-12-25",
+      "ratingScore": 0,
+      "popularity": 1,
+      "totalEpisodes": 52,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "TV",
+        "动画片"
       ],
       "sites": [],
       "episodes": []
