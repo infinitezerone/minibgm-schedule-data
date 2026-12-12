@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-12T11:46:16.058Z",
+  "generatedAt": "2026-12-12T19:27:55.925Z",
   "total": 130,
   "mappedTotal": 130,
   "items": [
@@ -123,6 +123,7 @@
         "战争",
         "少年向",
         "恶魔",
+        "悲剧",
         "精灵"
       ],
       "sites": [
@@ -2171,13 +2172,13 @@
       "titleCn": "野生的大魔王出现了！第二季",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg",
       "airDate": "2026-09-26",
       "ratingScore": 7.5,
       "popularity": 28112,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "冒险",
@@ -4572,6 +4573,7 @@
         "动作",
         "超自然",
         "吸血鬼",
+        "女主",
         "执事"
       ],
       "sites": [],
@@ -5726,8 +5728,8 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "女主",
-        "历史"
+        "历史",
+        "女主"
       ],
       "sites": [],
       "episodes": []
@@ -5805,9 +5807,9 @@
         "动作",
         "冒险",
         "奇幻",
-        "战争",
+        "男主",
         "反英雄",
-        "男主"
+        "战争"
       ],
       "sites": [],
       "episodes": []
@@ -6095,7 +6097,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.5,
-      "popularity": 290,
+      "popularity": 294,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6181,6 +6183,47 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 516076,
+      "title": "镇魂街 第五季",
+      "titleCn": "镇魂街 王国纷争篇",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
+      "airDate": "2026-12-11",
+      "ratingScore": 6.6,
+      "popularity": 244,
+      "totalEpisodes": 30,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "国漫",
+        "漫改",
+        "战斗",
+        "镇魂街",
+        "热血",
+        "TV",
+        "WEB",
+        "国产动画",
+        "玄幻",
+        "有妖气",
+        "表番",
+        "2026年10月",
+        "未定档",
+        "国创",
+        "2026",
+        "奇幻",
+        "艾尔平方",
+        "2027年1月",
+        "漫画改"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 216620,
       "bgmId": 507530,
       "title": "灵境行者",
@@ -6203,47 +6246,6 @@
         "动作",
         "冒险",
         "超自然"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 516076,
-      "title": "镇魂街 第五季",
-      "titleCn": "镇魂街 王国纷争篇",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
-      "airDate": "2026-12-11",
-      "ratingScore": 6.5,
-      "popularity": 239,
-      "totalEpisodes": 30,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "漫改",
-        "战斗",
-        "镇魂街",
-        "热血",
-        "TV",
-        "WEB",
-        "有妖气",
-        "国产动画",
-        "表番",
-        "未定档",
-        "玄幻",
-        "国创",
-        "2026",
-        "奇幻",
-        "艾尔平方",
-        "2027年1月",
-        "漫画改",
-        "2026年10月"
       ],
       "sites": [],
       "episodes": []
@@ -6477,20 +6479,21 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_69U5T.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 0,
-      "popularity": 110,
+      "popularity": 111,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "奇幻",
-        "未上映",
-        "WEB",
-        "科幻",
-        "小说改",
         "3D",
+        "WEB",
         "末世",
-        "异能"
+        "异能",
+        "小说改",
+        "未上映",
+        "2027年1月",
+        "科幻"
       ],
       "sites": [],
       "episodes": []
@@ -6532,7 +6535,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_eCFp6.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6,
-      "popularity": 76,
+      "popularity": 78,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -6689,7 +6692,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 0,
-      "popularity": 28,
+      "popularity": 29,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -6697,8 +6700,11 @@
       "tags": [
         "科幻",
         "小说改",
+        "WEB",
         "短片",
-        "WEB"
+        "2027年1月",
+        "原力动画",
+        "万维猫动画"
       ],
       "sites": [],
       "episodes": []
