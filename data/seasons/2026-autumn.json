@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-13T09:30:11.015Z",
+  "generatedAt": "2026-12-13T18:58:48.207Z",
   "total": 130,
   "mappedTotal": 130,
   "items": [
@@ -223,7 +223,7 @@
       "titleCn": "装备我最强",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "airDate": "2026-10-02",
@@ -1110,7 +1110,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx143103-hTYstc586JAL.jpg",
       "airDate": "2026-11-20",
       "ratingScore": 8.2,
-      "popularity": 45858,
+      "popularity": 45909,
       "totalEpisodes": 1,
       "genres": [
         "动作",
@@ -1747,10 +1747,10 @@
       "titleCn": "转生贵族凭鉴定技能扭转人生 第三季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
-      "airDate": "2026-09-27",
+      "airDate": "2026-09-28",
       "ratingScore": 6.9,
       "popularity": 34142,
       "totalEpisodes": 12,
@@ -2057,8 +2057,8 @@
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
       "airDate": "2026-10-07",
-      "ratingScore": 7.1,
-      "popularity": 28572,
+      "ratingScore": 7,
+      "popularity": 28600,
       "totalEpisodes": 13,
       "genres": [
         "搞笑",
@@ -6060,6 +6060,51 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507527,
+      "title": "火旺",
+      "titleCn": "火旺",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
+      "airDate": "2026-12-05",
+      "ratingScore": 6.3,
+      "popularity": 310,
+      "totalEpisodes": 18,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "道诡异仙",
+        "小说改",
+        "国创",
+        "玄幻",
+        "2027年1月",
+        "悬疑",
+        "WEB",
+        "TV",
+        "国产动画",
+        "黑岩网络",
+        "异世界",
+        "国漫",
+        "狐尾的笔",
+        "2027",
+        "企鹅影视",
+        "3D",
+        "未定档",
+        "克苏鲁",
+        "2025年12月",
+        "2027年",
+        "电视动画",
+        "六"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 168085,
       "bgmId": 449346,
       "title": "大理寺日志 第3季",
@@ -6082,51 +6127,6 @@
         "动作",
         "冒险",
         "搞笑"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507527,
-      "title": "火旺",
-      "titleCn": "火旺",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
-      "airDate": "2026-12-05",
-      "ratingScore": 6.3,
-      "popularity": 299,
-      "totalEpisodes": 18,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "网文改",
-        "道诡异仙",
-        "玄幻",
-        "国创",
-        "小说改",
-        "2027年1月",
-        "悬疑",
-        "WEB",
-        "TV",
-        "国产动画",
-        "黑岩网络",
-        "异世界",
-        "国漫",
-        "狐尾的笔",
-        "2027",
-        "企鹅影视",
-        "3D",
-        "未定档",
-        "克苏鲁",
-        "2025年12月",
-        "2027年",
-        "电视动画",
-        "六"
       ],
       "sites": [],
       "episodes": []
@@ -6195,7 +6195,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 6.6,
-      "popularity": 246,
+      "popularity": 248,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -6204,22 +6204,22 @@
         "国漫",
         "漫改",
         "战斗",
+        "热血",
         "TV",
         "镇魂街",
-        "热血",
         "WEB",
-        "漫画改",
-        "2027年1月",
+        "2026",
         "2026年10月",
         "玄幻",
-        "艾尔平方",
         "国产动画",
         "有妖气",
+        "漫画改",
+        "艾尔平方",
         "表番",
         "未定档",
         "国创",
-        "2026",
-        "奇幻"
+        "奇幻",
+        "2027年1月"
       ],
       "sites": [],
       "episodes": []
@@ -6536,7 +6536,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_eCFp6.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6,
-      "popularity": 78,
+      "popularity": 80,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -6545,9 +6545,9 @@
         "国漫",
         "2026",
         "小说改",
-        "WEB",
         "战斗",
         "3D",
+        "WEB",
         "玄幻"
       ],
       "sites": [],
@@ -6858,7 +6858,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/17/c9/625517_EOEKN.jpg",
       "airDate": "2026-10-01",
       "ratingScore": 2,
-      "popularity": 8,
+      "popularity": 9,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -6869,6 +6869,30 @@
         "答辩",
         "抄袭",
         "动画片"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 583008,
+      "title": "三星堆：未来往事",
+      "titleCn": "三星堆：未来往事",
+      "countryOfOrigin": "CN",
+      "format": "剧场版",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e5/23/583008_yYZIG.jpg",
+      "airDate": "2026-10-23",
+      "ratingScore": 0,
+      "popularity": 8,
+      "totalEpisodes": 1,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "动画片",
+        "剧场版"
       ],
       "sites": [],
       "episodes": []
@@ -6902,30 +6926,6 @@
     },
     {
       "anilistId": null,
-      "bgmId": 583008,
-      "title": "三星堆：未来往事",
-      "titleCn": "三星堆：未来往事",
-      "countryOfOrigin": "CN",
-      "format": "剧场版",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e5/23/583008_yYZIG.jpg",
-      "airDate": "2026-10-23",
-      "ratingScore": 0,
-      "popularity": 7,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "动画片",
-        "剧场版"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
       "bgmId": 625235,
       "title": "赵琳的探险日记Ⅲ",
       "titleCn": "赵琳的探险日记3",
@@ -6936,14 +6936,16 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/e8/ef/625235_M99RT.jpg",
       "airDate": "2026-12-25",
       "ratingScore": 0,
-      "popularity": 1,
+      "popularity": 2,
       "totalEpisodes": 52,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "TV",
-        "动画片"
+        "动画片",
+        "子供向",
+        "原创",
+        "TV"
       ],
       "sites": [],
       "episodes": []

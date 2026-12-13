@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-13T09:26:13.484Z",
+  "generatedAt": "2026-12-13T18:55:12.899Z",
   "window": {
-    "from": 1795339424,
-    "to": 1802337824
+    "from": 1795373590,
+    "to": 1802371990
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
       "airDate": "1996-01-08",
       "ratingScore": 8.2,
-      "popularity": 82273,
+      "popularity": 82312,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -196,7 +196,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
       "airDate": "1992-04-13",
       "ratingScore": 7.8,
-      "popularity": 20600,
+      "popularity": 20615,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -428,10 +428,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 2859,
-          "t": 1795339800
-        },
-        {
           "n": 2860,
           "t": 1795944600
         },
@@ -488,7 +484,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
       "airDate": "2005-04-15",
       "ratingScore": 7.8,
-      "popularity": 8205,
+      "popularity": 8208,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -621,7 +617,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
       "airDate": "2019-05-04",
       "ratingScore": 7.9,
-      "popularity": 14979,
+      "popularity": 14983,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -705,8 +701,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
       "airDate": "2026-10-07",
-      "ratingScore": 7.1,
-      "popularity": 28572,
+      "ratingScore": 7,
+      "popularity": 28600,
       "totalEpisodes": 13,
       "genres": [
         "搞笑",
@@ -853,7 +849,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg",
       "airDate": "2023-04-14",
       "ratingScore": 7.3,
-      "popularity": 25331,
+      "popularity": 25343,
       "totalEpisodes": 162,
       "genres": [
         "动作",
@@ -966,7 +962,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
       "airDate": "2026-10-07",
       "ratingScore": 7.5,
-      "popularity": 60060,
+      "popularity": 60154,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1081,7 +1077,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
       "airDate": "2026-10-05",
       "ratingScore": 6.4,
-      "popularity": 8296,
+      "popularity": 8304,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1228,7 +1224,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161680-NjggzN5hw0UL.jpg",
       "airDate": "2023-07-01",
       "ratingScore": 6.9,
-      "popularity": 2157,
+      "popularity": 2163,
       "totalEpisodes": 0,
       "genres": [
         "里番",
@@ -1261,7 +1257,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png",
       "airDate": "2023-10-06",
       "ratingScore": 6.6,
-      "popularity": 5086,
+      "popularity": 5092,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -3033,6 +3029,48 @@
       ]
     },
     {
+      "anilistId": 185697,
+      "bgmId": 529682,
+      "title": "アルカナディア",
+      "titleCn": "阿尔卡纳蒂亚",
+      "countryOfOrigin": "JP",
+      "format": "TV",
+      "status": "NOT_YET_RELEASED",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-hAEKGqiaUF2N.jpg",
+      "airDate": "2027-01-01",
+      "ratingScore": 0,
+      "popularity": 1933,
+      "totalEpisodes": 0,
+      "genres": [],
+      "tags": [],
+      "sites": [],
+      "isAdult": false,
+      "startYear": 2027,
+      "startMonth": 1,
+      "episodes": [
+        {
+          "n": 1,
+          "t": 1799512200
+        },
+        {
+          "n": 2,
+          "t": 1800117000
+        },
+        {
+          "n": 3,
+          "t": 1800721800
+        },
+        {
+          "n": 4,
+          "t": 1801326600
+        },
+        {
+          "n": 5,
+          "t": 1801931400
+        }
+      ]
+    },
+    {
       "anilistId": 185699,
       "bgmId": 529756,
       "title": "ラーメン赤猫 其の二",
@@ -3054,8 +3092,8 @@
         "搞笑",
         "奇幻",
         "日常",
-        "少年向",
         "治愈",
+        "少年向",
         "群像"
       ],
       "sites": [],
@@ -3092,7 +3130,7 @@
       "titleCn": "转生贵族凭鉴定技能扭转人生 第三季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
       "airDate": "2026-09-26",
       "ratingScore": 6.9,
@@ -3187,10 +3225,6 @@
       "startYear": 2026,
       "startMonth": 9,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1795357800
-        },
         {
           "n": 10,
           "t": 1795962600
@@ -3330,10 +3364,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795350600
-        },
         {
           "n": 9,
           "t": 1795955400
@@ -4215,10 +4245,10 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "三角恋",
         "傲娇",
-        "男主",
-        "校园"
+        "三角恋",
+        "校园",
+        "男主"
       ],
       "sites": [],
       "isAdult": false,
@@ -4525,10 +4555,10 @@
       "tags": [
         "运动",
         "足球",
-        "男主",
         "青年向",
-        "群像",
-        "青春成长"
+        "男主",
+        "青春成长",
+        "群像"
       ],
       "sites": [
         {
@@ -4731,6 +4761,10 @@
         {
           "n": 5,
           "t": 1801743900
+        },
+        {
+          "n": 6,
+          "t": 1802348700
         }
       ]
     },
@@ -5252,8 +5286,8 @@
         "冒险",
         "剧情",
         "奇幻",
-        "女主",
-        "吸血鬼"
+        "吸血鬼",
+        "女主"
       ],
       "sites": [],
       "isAdult": false,
@@ -5507,10 +5541,10 @@
         "恐怖",
         "悬疑",
         "超自然",
-        "丧尸",
         "末日废土",
-        "旅行",
+        "丧尸",
         "女主",
+        "旅行",
         "生存",
         "悲剧"
       ],
@@ -5827,10 +5861,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795358700
-        },
         {
           "n": 9,
           "t": 1795963500
@@ -6231,10 +6261,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 8,
-          "t": 1795357800
-        },
-        {
           "n": 9,
           "t": 1795962600
         },
@@ -6332,10 +6358,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795352400
-        },
         {
           "n": 9,
           "t": 1795957200
@@ -6754,6 +6776,10 @@
         {
           "n": 5,
           "t": 1801752960
+        },
+        {
+          "n": 6,
+          "t": 1802357760
         }
       ]
     },
@@ -6781,8 +6807,8 @@
         "奇幻",
         "虚拟世界",
         "男主",
-        "游戏",
         "女主",
+        "游戏",
         "都市奇幻"
       ],
       "sites": [
@@ -7454,6 +7480,10 @@
         {
           "n": 5,
           "t": 1801754760
+        },
+        {
+          "n": 6,
+          "t": 1802359560
         }
       ]
     },
@@ -7819,6 +7849,10 @@
         {
           "n": 5,
           "t": 1801753200
+        },
+        {
+          "n": 6,
+          "t": 1802358000
         }
       ]
     },
@@ -7928,10 +7962,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 7,
-          "t": 1795357800
-        },
         {
           "n": 8,
           "t": 1795962600
@@ -8564,10 +8594,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 7,
-          "t": 1795356900
-        },
-        {
           "n": 8,
           "t": 1795961700
         },
@@ -8770,8 +8796,8 @@
       "tags": [
         "奇幻",
         "恋爱",
-        "魔女",
         "女主",
+        "魔女",
         "女性向",
         "治愈"
       ],
@@ -8903,10 +8929,10 @@
       "tags": [
         "动作",
         "搞笑",
-        "黑手党",
-        "群像",
+        "少年向",
         "男主",
-        "少年向"
+        "群像",
+        "黑手党"
       ],
       "sites": [],
       "isAdult": false,
@@ -9017,12 +9043,12 @@
         "日常",
         "搞笑滑稽",
         "拟似家庭",
-        "男主",
         "都市奇幻",
+        "男主",
         "恶搞/梗番",
-        "不良少年",
         "剑术",
-        "少年向"
+        "少年向",
+        "不良少年"
       ],
       "sites": [
         {
@@ -9443,10 +9469,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 8,
-          "t": 1795364400
-        },
-        {
           "n": 9,
           "t": 1795969200
         },
@@ -9567,10 +9589,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795354200
-        },
         {
           "n": 9,
           "t": 1795959000
@@ -9958,10 +9976,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 8,
-          "t": 1795359600
-        },
-        {
           "n": 9,
           "t": 1795964400
         },
@@ -10056,10 +10070,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795356000
-        },
         {
           "n": 9,
           "t": 1795960800
@@ -11111,10 +11121,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 8,
-          "t": 1795363500
-        },
-        {
           "n": 9,
           "t": 1795968300
         },
@@ -11547,10 +11553,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 7,
-          "t": 1795363500
-        },
-        {
           "n": 8,
           "t": 1795968300
         }
@@ -11675,7 +11677,7 @@
       "titleCn": "装备我最强",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 7.9,
@@ -11773,10 +11775,6 @@
       "startYear": 2026,
       "startMonth": 9,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1795357800
-        },
         {
           "n": 10,
           "t": 1795962600
@@ -13108,8 +13106,8 @@
       "tags": [
         "搞笑",
         "日常",
-        "女主",
         "兽耳",
+        "女主",
         "偶像",
         "美食料理"
       ],
@@ -13129,10 +13127,6 @@
       "startYear": 2026,
       "startMonth": 9,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1795348800
-        },
         {
           "n": 10,
           "t": 1795953600
@@ -13554,8 +13548,8 @@
       ],
       "tags": [
         "日常",
-        "校园",
-        "少儿向"
+        "少儿向",
+        "校园"
       ],
       "sites": [
         {
@@ -14340,6 +14334,10 @@
         {
           "n": 1,
           "t": 1796914800
+        },
+        {
+          "n": 2,
+          "t": 1802358000
         }
       ]
     },
@@ -14627,8 +14625,8 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "女主",
-        "历史"
+        "历史",
+        "女主"
       ],
       "sites": [
         {
@@ -15003,9 +15001,9 @@
       ],
       "tags": [
         "动作",
-        "女主",
+        "武术格斗",
         "青年向",
-        "武术格斗"
+        "女主"
       ],
       "sites": [],
       "isAdult": false,
@@ -15089,6 +15087,10 @@
         {
           "n": 5,
           "t": 1801753200
+        },
+        {
+          "n": 6,
+          "t": 1802358000
         }
       ]
     },
@@ -15225,6 +15227,10 @@
         {
           "n": 5,
           "t": 1801745700
+        },
+        {
+          "n": 6,
+          "t": 1802350500
         }
       ]
     }
