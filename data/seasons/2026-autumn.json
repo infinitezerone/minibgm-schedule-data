@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-12T19:27:55.925Z",
+  "generatedAt": "2026-12-13T01:45:54.245Z",
   "total": 130,
   "mappedTotal": 130,
   "items": [
@@ -1158,7 +1158,8 @@
         "恋爱",
         "超自然",
         "少年向",
-        "不良少年"
+        "不良少年",
+        "男主"
       ],
       "sites": [
         {
@@ -3661,8 +3662,8 @@
         "奇幻",
         "虚拟世界",
         "男主",
-        "游戏",
         "女主",
+        "游戏",
         "都市奇幻"
       ],
       "sites": [
@@ -4872,7 +4873,7 @@
       "airDate": "2026-10-03",
       "ratingScore": 5.5,
       "popularity": 5491,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "机战"
@@ -6097,7 +6098,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.5,
-      "popularity": 294,
+      "popularity": 295,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6105,27 +6106,27 @@
       "tags": [
         "网文改",
         "道诡异仙",
+        "小说改",
         "玄幻",
         "国创",
-        "小说改",
         "2027年1月",
         "WEB",
+        "国产动画",
         "TV",
         "悬疑",
-        "国产动画",
         "黑岩网络",
         "异世界",
         "国漫",
         "狐尾的笔",
-        "2027",
-        "企鹅影视",
-        "3D",
-        "未定档",
-        "克苏鲁",
         "2025年12月",
         "2027年",
+        "克苏鲁",
+        "3D",
+        "未定档",
         "电视动画",
-        "六"
+        "六",
+        "2027",
+        "企鹅影视"
       ],
       "sites": [],
       "episodes": []
@@ -6194,7 +6195,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 6.6,
-      "popularity": 244,
+      "popularity": 245,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -6203,22 +6204,22 @@
         "国漫",
         "漫改",
         "战斗",
+        "TV",
         "镇魂街",
         "热血",
-        "TV",
         "WEB",
-        "国产动画",
-        "玄幻",
-        "有妖气",
-        "表番",
-        "2026年10月",
-        "未定档",
         "国创",
+        "未定档",
         "2026",
         "奇幻",
+        "表番",
         "艾尔平方",
         "2027年1月",
-        "漫画改"
+        "漫画改",
+        "2026年10月",
+        "玄幻",
+        "国产动画",
+        "有妖气"
       ],
       "sites": [],
       "episodes": []
@@ -6253,17 +6254,17 @@
     {
       "anilistId": 217941,
       "bgmId": 710854,
-      "title": "人妻と寝取られ旅行",
+      "title": "人妻と寝取られ旅行 上巻",
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "OVA",
       "status": "RELEASING",
       "isAdult": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217941-pwtEsWsLRFms.png",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217941-mKLQabW8POTj.png",
       "airDate": "2026-12-11",
       "ratingScore": 1,
       "popularity": 211,
-      "totalEpisodes": 0,
+      "totalEpisodes": 2,
       "genres": [
         "里番"
       ],
@@ -6485,15 +6486,15 @@
         "国产动画"
       ],
       "tags": [
-        "奇幻",
         "3D",
         "WEB",
-        "末世",
-        "异能",
-        "小说改",
+        "奇幻",
         "未上映",
+        "小说改",
         "2027年1月",
-        "科幻"
+        "科幻",
+        "末世",
+        "异能"
       ],
       "sites": [],
       "episodes": []
