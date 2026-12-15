@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-14T20:36:00.271Z",
+  "generatedAt": "2026-12-15T07:18:13.154Z",
   "total": 130,
   "mappedTotal": 130,
   "items": [
@@ -5997,7 +5997,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.3,
-      "popularity": 320,
+      "popularity": 321,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6005,27 +6005,27 @@
       "tags": [
         "网文改",
         "道诡异仙",
-        "玄幻",
         "小说改",
+        "玄幻",
         "国创",
         "2027年1月",
         "悬疑",
         "WEB",
-        "国产动画",
         "TV",
+        "国产动画",
         "黑岩网络",
         "异世界",
         "国漫",
         "狐尾的笔",
+        "六",
+        "未定档",
         "2027",
+        "电视动画",
+        "2025年12月",
         "企鹅影视",
         "3D",
-        "未定档",
-        "克苏鲁",
-        "2025年12月",
         "2027年",
-        "电视动画",
-        "六"
+        "克苏鲁"
       ],
       "sites": [],
       "episodes": []
@@ -6767,6 +6767,34 @@
     },
     {
       "anilistId": null,
+      "bgmId": 491571,
+      "title": "万相之王",
+      "titleCn": "万相之王",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_q66W2.jpg",
+      "airDate": "2026-12-27",
+      "ratingScore": 0,
+      "popularity": 24,
+      "totalEpisodes": 36,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "战斗",
+        "京阿尼",
+        "WEB",
+        "小说改",
+        "玄幻"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 449352,
       "title": "星门",
       "titleCn": "星门",
@@ -6841,33 +6869,6 @@
         "剧情",
         "剧场版",
         "战斗"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 625517,
-      "title": "新大头儿子和小头爸爸之天眼系列：失控的第七天",
-      "titleCn": "新大头儿子和小头爸爸之天眼系列：失控的第七天",
-      "countryOfOrigin": "CN",
-      "format": "剧场版",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/17/c9/625517_EOEKN.jpg",
-      "airDate": "2026-10-01",
-      "ratingScore": 2,
-      "popularity": 9,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "剧场版",
-        "央视动漫",
-        "答辩",
-        "抄袭",
-        "动画片"
       ],
       "sites": [],
       "episodes": []
