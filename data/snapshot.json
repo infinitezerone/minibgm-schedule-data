@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-16T09:42:32.982Z",
+  "generatedAt": "2026-12-16T15:11:09.784Z",
   "window": {
-    "from": 1795599631,
-    "to": 1802598031
+    "from": 1795619339,
+    "to": 1802617739
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
       "airDate": "1996-01-08",
       "ratingScore": 8.2,
-      "popularity": 82371,
+      "popularity": 82402,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -200,7 +200,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
       "airDate": "1992-04-13",
       "ratingScore": 7.8,
-      "popularity": 20621,
+      "popularity": 20625,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -374,7 +374,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg",
       "airDate": "1969-10-05",
       "ratingScore": 5.7,
-      "popularity": 2591,
+      "popularity": 2592,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -496,7 +496,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
       "airDate": "2005-04-15",
       "ratingScore": 7.8,
-      "popularity": 8212,
+      "popularity": 8213,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -633,7 +633,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
       "airDate": "2019-05-04",
       "ratingScore": 7.9,
-      "popularity": 14996,
+      "popularity": 15001,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -828,10 +828,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795609800
-        },
         {
           "n": 9,
           "t": 1796214600
@@ -1427,10 +1423,10 @@
         "异世界",
         "男主",
         "校园",
+        "天使",
         "地下城",
-        "精灵",
         "恶搞/梗番",
-        "天使"
+        "精灵"
       ],
       "sites": [
         {
@@ -1953,10 +1949,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 8,
-          "t": 1795611600
-        },
-        {
           "n": 9,
           "t": 1796216400
         },
@@ -2260,10 +2252,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795617900
-        },
         {
           "n": 9,
           "t": 1796222700
@@ -3481,6 +3469,10 @@
         {
           "n": 6,
           "t": 1802010600
+        },
+        {
+          "n": 7,
+          "t": 1802615400
         }
       ]
     },
@@ -4193,6 +4185,10 @@
         {
           "n": 5,
           "t": 1802005200
+        },
+        {
+          "n": 6,
+          "t": 1802610000
         }
       ]
     },
@@ -4774,8 +4770,8 @@
         "限制级",
         "奇幻",
         "恋爱",
-        "少年向",
-        "异世界"
+        "异世界",
+        "少年向"
       ],
       "sites": [],
       "isAdult": false,
@@ -4925,8 +4921,8 @@
         "女主",
         "历史",
         "侦探",
-        "生存",
         "男主",
+        "生存",
         "青年向"
       ],
       "sites": [
@@ -5326,8 +5322,8 @@
         "冒险",
         "剧情",
         "奇幻",
-        "吸血鬼",
-        "女主"
+        "女主",
+        "吸血鬼"
       ],
       "sites": [],
       "isAdult": false,
@@ -5776,10 +5772,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1795618800
-        },
         {
           "n": 10,
           "t": 1796223600
@@ -6604,8 +6596,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "精灵",
-        "转生"
+        "转生",
+        "精灵"
       ],
       "sites": [],
       "isAdult": false,
@@ -6724,12 +6716,12 @@
         "少儿向",
         "侦探",
         "时间回溯",
-        "魔女",
         "都市奇幻",
-        "校园",
+        "魔女",
         "反英雄",
-        "警察",
-        "弓道"
+        "校园",
+        "弓道",
+        "警察"
       ],
       "sites": [
         {
@@ -9156,9 +9148,9 @@
         "都市奇幻",
         "男主",
         "恶搞/梗番",
-        "少年向",
+        "不良少年",
         "剑术",
-        "不良少年"
+        "少年向"
       ],
       "sites": [
         {
@@ -10219,6 +10211,10 @@
         {
           "n": 19,
           "t": 1802008800
+        },
+        {
+          "n": 20,
+          "t": 1802613600
         }
       ]
     },
@@ -10745,6 +10741,10 @@
         {
           "n": 5,
           "t": 1802007000
+        },
+        {
+          "n": 6,
+          "t": 1802611800
         }
       ]
     },
@@ -11113,10 +11113,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 8,
-          "t": 1795611600
-        },
         {
           "n": 9,
           "t": 1796216400
@@ -12594,7 +12590,7 @@
       "countryOfOrigin": "JP",
       "format": "TV",
       "status": "NOT_YET_RELEASED",
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213752-UNsERPORVGfJ.jpg",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213752-YfDpYySkg9ZM.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
       "popularity": 18036,
@@ -12944,6 +12940,10 @@
         {
           "n": 5,
           "t": 1802008800
+        },
+        {
+          "n": 6,
+          "t": 1802613600
         }
       ]
     },
@@ -13348,6 +13348,10 @@
         {
           "n": 19,
           "t": 1802001600
+        },
+        {
+          "n": 20,
+          "t": 1802606400
         }
       ]
     },
@@ -14223,6 +14227,10 @@
         {
           "n": 5,
           "t": 1802011500
+        },
+        {
+          "n": 6,
+          "t": 1802616300
         }
       ]
     },
@@ -14250,10 +14258,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 6,
-          "t": 1795611240
-        },
         {
           "n": 7,
           "t": 1796216040
@@ -14505,7 +14509,7 @@
     {
       "anilistId": 217941,
       "bgmId": 710854,
-      "title": "人妻と寝取られ旅行 上巻",
+      "title": "人妻と寝取られ旅行 上巻 初めての寝取られ",
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "OVA",
@@ -15196,9 +15200,9 @@
       ],
       "tags": [
         "动作",
-        "武术格斗",
         "青年向",
-        "女主"
+        "女主",
+        "武术格斗"
       ],
       "sites": [],
       "isAdult": false,
