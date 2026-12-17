@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-16T19:49:12.407Z",
+  "generatedAt": "2026-12-17T02:05:23.598Z",
   "total": 130,
   "mappedTotal": 130,
   "items": [
@@ -245,7 +245,8 @@
         "男主",
         "搞笑滑稽",
         "游戏",
-        "剑术"
+        "剑术",
+        "少年向"
       ],
       "sites": [
         {
@@ -6838,32 +6839,6 @@
     },
     {
       "anilistId": null,
-      "bgmId": 535065,
-      "title": "林冲：风雪山神庙",
-      "titleCn": "林冲：风雪山神庙",
-      "countryOfOrigin": "CN",
-      "format": "剧场版",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/29/94/535065_8m8E8.jpg",
-      "airDate": "2026-12-31",
-      "ratingScore": 6,
-      "popularity": 10,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "小说改",
-        "剧情",
-        "剧场版",
-        "战斗"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
       "bgmId": 620676,
       "title": "西游记之真假美猴王",
       "titleCn": "西游记之真假美猴王",
@@ -6884,6 +6859,32 @@
         "奇幻",
         "喜剧",
         "战斗"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 535065,
+      "title": "林冲：风雪山神庙",
+      "titleCn": "林冲：风雪山神庙",
+      "countryOfOrigin": "CN",
+      "format": "剧场版",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/29/94/535065_8m8E8.jpg",
+      "airDate": "2026-12-31",
+      "ratingScore": 6,
+      "popularity": 9,
+      "totalEpisodes": 1,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "小说改",
+        "战斗",
+        "剧场版",
+        "剧情"
       ],
       "sites": [],
       "episodes": []
