@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-17T10:55:13.219Z",
+  "generatedAt": "2026-12-17T16:15:07.555Z",
   "total": 130,
   "mappedTotal": 130,
   "items": [
@@ -242,8 +242,8 @@
         "搞笑",
         "奇幻",
         "虚拟世界",
-        "男主",
         "搞笑滑稽",
+        "男主",
         "游戏",
         "剑术",
         "少年向"
@@ -2807,7 +2807,7 @@
       "titleCn": "FX战士久留美",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png",
       "airDate": "2026-10-01",
@@ -4148,8 +4148,7 @@
         "奇幻",
         "恋爱",
         "女性向",
-        "群像",
-        "男主"
+        "群像"
       ],
       "sites": [
         {
@@ -5899,7 +5898,7 @@
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "OVA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "isAdult": true,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217009-jcuGzZxbNDQo.png",
       "airDate": "2026-12-18",
@@ -6025,36 +6024,38 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.5,
-      "popularity": 331,
+      "popularity": 332,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "网文改",
+        "玄幻",
         "道诡异仙",
         "小说改",
-        "玄幻",
         "国创",
         "2027年1月",
         "悬疑",
         "WEB",
-        "TV",
         "国产动画",
+        "TV",
         "国漫",
         "黑岩网络",
         "异世界",
+        "克苏鲁",
+        "3D",
         "狐尾的笔",
-        "2027",
         "2026",
+        "2027",
+        "战斗",
         "企鹅影视",
         "未定档",
-        "3D",
-        "电视动画",
         "2025年12月",
-        "2027年",
-        "克苏鲁",
         "六",
+        "2027年",
+        "电视动画",
+        "民俗",
         "剧场版"
       ],
       "sites": [],
@@ -6201,7 +6202,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 6.6,
-      "popularity": 263,
+      "popularity": 264,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -6484,25 +6485,26 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_C8yxC.jpg",
       "airDate": "2026-12-17",
-      "ratingScore": 6,
-      "popularity": 119,
+      "ratingScore": 5,
+      "popularity": 122,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
       ],
       "tags": [
+        "末世",
+        "3D",
         "奇幻",
-        "WEB",
+        "小说改",
         "国漫",
         "科幻",
-        "小说改",
-        "3D",
-        "末世",
         "2027年1月",
+        "WEB",
         "2026",
         "异能",
         "TV",
-        "未上映"
+        "未上映",
+        "网文改"
       ],
       "sites": [],
       "episodes": []
@@ -6543,8 +6545,8 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
-      "ratingScore": 7.3,
-      "popularity": 86,
+      "ratingScore": 6.6,
+      "popularity": 95,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -6552,13 +6554,14 @@
       "tags": [
         "2026",
         "国漫",
-        "小说改",
         "战斗",
+        "小说改",
         "3D",
         "WEB",
         "武侠",
+        "玄幻",
         "TV",
-        "玄幻"
+        "网文改"
       ],
       "sites": [],
       "episodes": []
@@ -6630,6 +6633,43 @@
       ],
       "tags": [
         "日常"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 363612,
+      "title": "[沙盒]䶿 exta 鿿 基本",
+      "titleCn": "沙盒",
+      "countryOfOrigin": "CN",
+      "format": "其他",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/82/15/363612_On6wg.jpg",
+      "airDate": "2026-12-01",
+      "ratingScore": 5.1,
+      "popularity": 62,
+      "totalEpisodes": 0,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "沙盒",
+        "原创",
+        "开放世界",
+        "冒险",
+        "旧物",
+        "感觉不如原神",
+        "百合",
+        "神作",
+        "2021.12.26",
+        "R18",
+        "GAL改",
+        "2021年12月",
+        "无法预测的命运之舞台",
+        "游戏改",
+        "2分"
       ],
       "sites": [],
       "episodes": []
@@ -6757,7 +6797,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_q66W2.jpg",
       "airDate": "2026-12-27",
       "ratingScore": 0,
-      "popularity": 28,
+      "popularity": 29,
       "totalEpisodes": 36,
       "genres": [
         "国产动画"
@@ -6765,13 +6805,13 @@
       "tags": [
         "网文改",
         "战斗",
-        "WEB",
         "京阿尼",
-        "国漫",
+        "WEB",
         "2026",
-        "玄幻",
         "TV",
-        "小说改"
+        "小说改",
+        "玄幻",
+        "国漫"
       ],
       "sites": [],
       "episodes": []
@@ -6902,7 +6942,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/e3/60/564202_X8Xrq.jpg",
       "airDate": "2026-12-30",
       "ratingScore": 0,
-      "popularity": 8,
+      "popularity": 9,
       "totalEpisodes": 15,
       "genres": [
         "国产动画"
@@ -6937,32 +6977,6 @@
       "tags": [
         "动画片",
         "剧场版"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 625235,
-      "title": "赵琳的探险日记Ⅲ",
-      "titleCn": "赵琳的探险日记3",
-      "countryOfOrigin": "CN",
-      "format": "TV",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e8/ef/625235_M99RT.jpg",
-      "airDate": "2026-12-25",
-      "ratingScore": 0,
-      "popularity": 2,
-      "totalEpisodes": 52,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "动画片",
-        "子供向",
-        "原创",
-        "TV"
       ],
       "sites": [],
       "episodes": []
