@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-19T09:59:18.051Z",
+  "generatedAt": "2026-12-19T15:21:00.723Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -5195,7 +5195,7 @@
       "titleCn": "至高之力",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209562-kQQbTKDuql9p.jpg",
       "airDate": "2026-10-03",
@@ -6399,7 +6399,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 342,
+      "popularity": 345,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6413,25 +6413,25 @@
         "2027年1月",
         "悬疑",
         "WEB",
-        "TV",
         "国产动画",
+        "TV",
         "黑岩网络",
         "国漫",
         "异世界",
-        "狐尾的笔",
         "3D",
-        "2026",
         "克苏鲁",
-        "未定档",
-        "战斗",
-        "2027",
-        "民俗",
-        "企鹅影视",
-        "电视动画",
+        "2026",
+        "狐尾的笔",
         "2025年12月",
         "2027年",
+        "电视动画",
+        "企鹅影视",
         "六",
-        "剧场版"
+        "未定档",
+        "剧场版",
+        "民俗",
+        "战斗",
+        "2027"
       ],
       "sites": [],
       "episodes": []
@@ -6543,6 +6543,46 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 516076,
+      "title": "镇魂街 第五季",
+      "titleCn": "镇魂街 王国纷争篇",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
+      "airDate": "2026-12-11",
+      "ratingScore": 6.8,
+      "popularity": 273,
+      "totalEpisodes": 30,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "国漫",
+        "漫改",
+        "战斗",
+        "TV",
+        "热血",
+        "镇魂街",
+        "2026",
+        "WEB",
+        "2026年10月",
+        "国产动画",
+        "表番",
+        "玄幻",
+        "有妖气",
+        "2027年1月",
+        "国创",
+        "艾尔平方",
+        "奇幻",
+        "漫画改"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 216617,
       "bgmId": 700237,
       "title": "ふたなり神社は乙女おチ○ポ相談所",
@@ -6561,46 +6601,6 @@
       ],
       "tags": [
         "里番"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 516076,
-      "title": "镇魂街 第五季",
-      "titleCn": "镇魂街 王国纷争篇",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
-      "airDate": "2026-12-11",
-      "ratingScore": 6.6,
-      "popularity": 271,
-      "totalEpisodes": 30,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "漫改",
-        "战斗",
-        "TV",
-        "热血",
-        "镇魂街",
-        "2026",
-        "WEB",
-        "2026年10月",
-        "表番",
-        "艾尔平方",
-        "有妖气",
-        "国创",
-        "玄幻",
-        "奇幻",
-        "2027年1月",
-        "漫画改",
-        "国产动画"
       ],
       "sites": [],
       "episodes": []
@@ -6895,25 +6895,25 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
-      "ratingScore": 6.8,
-      "popularity": 111,
+      "ratingScore": 7.3,
+      "popularity": 114,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "国漫",
+        "战斗",
         "2026",
         "小说改",
-        "战斗",
         "武侠",
         "3D",
         "WEB",
         "玄幻",
-        "2026年12月",
-        "铸梦动画",
         "TV",
-        "网文改"
+        "2026年12月",
+        "网文改",
+        "铸梦动画"
       ],
       "sites": [],
       "episodes": []
@@ -7143,7 +7143,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 0,
-      "popularity": 32,
+      "popularity": 33,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7151,11 +7151,42 @@
       "tags": [
         "科幻",
         "小说改",
-        "WEB",
         "短片",
+        "WEB",
         "2027年1月",
         "原力动画",
         "万维猫动画"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 491571,
+      "title": "万相之王",
+      "titleCn": "万相之王",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_q66W2.jpg",
+      "airDate": "2026-12-27",
+      "ratingScore": 0,
+      "popularity": 31,
+      "totalEpisodes": 36,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "战斗",
+        "WEB",
+        "京阿尼",
+        "国漫",
+        "2026",
+        "玄幻",
+        "TV",
+        "小说改"
       ],
       "sites": [],
       "episodes": []
@@ -7181,37 +7212,6 @@
       "tags": [
         "奇幻",
         "日常"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 491571,
-      "title": "万相之王",
-      "titleCn": "万相之王",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_q66W2.jpg",
-      "airDate": "2026-12-27",
-      "ratingScore": 0,
-      "popularity": 30,
-      "totalEpisodes": 36,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "网文改",
-        "战斗",
-        "京阿尼",
-        "WEB",
-        "国漫",
-        "2026",
-        "玄幻",
-        "TV",
-        "小说改"
       ],
       "sites": [],
       "episodes": []
@@ -7280,6 +7280,33 @@
     },
     {
       "anilistId": null,
+      "bgmId": 564202,
+      "title": "闽都侠仙传之靖姑",
+      "titleCn": "闽都侠仙传之靖姑",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e3/60/564202_X8Xrq.jpg",
+      "airDate": "2026-12-30",
+      "ratingScore": 0,
+      "popularity": 10,
+      "totalEpisodes": 15,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "绘乡（宁德）影业有限公司",
+        "福建",
+        "WEB",
+        "武侠",
+        "动画片"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 620676,
       "title": "西游记之真假美猴王",
       "titleCn": "西游记之真假美猴王",
@@ -7326,33 +7353,6 @@
         "战斗",
         "剧场版",
         "剧情"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 564202,
-      "title": "闽都侠仙传之靖姑",
-      "titleCn": "闽都侠仙传之靖姑",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/e3/60/564202_X8Xrq.jpg",
-      "airDate": "2026-12-30",
-      "ratingScore": 0,
-      "popularity": 9,
-      "totalEpisodes": 15,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "绘乡（宁德）影业有限公司",
-        "福建",
-        "WEB",
-        "武侠",
-        "动画片"
       ],
       "sites": [],
       "episodes": []
