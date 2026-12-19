@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-18T16:04:40.725Z",
+  "generatedAt": "2026-12-19T01:04:21.537Z",
   "total": 130,
   "mappedTotal": 130,
   "items": [
@@ -1929,7 +1929,7 @@
       "airDate": "2026-10-04",
       "ratingScore": 8.3,
       "popularity": 31260,
-      "totalEpisodes": 24,
+      "totalEpisodes": 0,
       "genres": [
         "运动"
       ],
@@ -2605,7 +2605,7 @@
       "titleCn": "桃源暗鬼 ～日光・华严之泷篇～",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
       "airDate": "2026-10-02",
@@ -4052,7 +4052,7 @@
       "airDate": "2026-10-04",
       "ratingScore": 6.2,
       "popularity": 10982,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "科幻"
@@ -6024,7 +6024,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 338,
+      "popularity": 341,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6043,20 +6043,20 @@
         "黑岩网络",
         "国漫",
         "异世界",
-        "克苏鲁",
-        "2026",
         "狐尾的笔",
+        "克苏鲁",
         "3D",
-        "未定档",
-        "战斗",
+        "2026",
         "2027",
-        "民俗",
         "企鹅影视",
-        "电视动画",
         "2025年12月",
+        "战斗",
         "2027年",
+        "剧场版",
+        "电视动画",
         "六",
-        "剧场版"
+        "民俗",
+        "未定档"
       ],
       "sites": [],
       "episodes": []
@@ -6168,6 +6168,46 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 516076,
+      "title": "镇魂街 第五季",
+      "titleCn": "镇魂街 王国纷争篇",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
+      "airDate": "2026-12-11",
+      "ratingScore": 6.6,
+      "popularity": 271,
+      "totalEpisodes": 30,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "国漫",
+        "漫改",
+        "战斗",
+        "TV",
+        "热血",
+        "镇魂街",
+        "2026",
+        "WEB",
+        "2026年10月",
+        "表番",
+        "艾尔平方",
+        "有妖气",
+        "国创",
+        "玄幻",
+        "奇幻",
+        "2027年1月",
+        "漫画改",
+        "国产动画"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 216617,
       "bgmId": 700237,
       "title": "ふたなり神社は乙女おチ○ポ相談所",
@@ -6186,46 +6226,6 @@
       ],
       "tags": [
         "里番"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 516076,
-      "title": "镇魂街 第五季",
-      "titleCn": "镇魂街 王国纷争篇",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
-      "airDate": "2026-12-11",
-      "ratingScore": 6.6,
-      "popularity": 270,
-      "totalEpisodes": 30,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "战斗",
-        "漫改",
-        "TV",
-        "热血",
-        "镇魂街",
-        "2026",
-        "2026年10月",
-        "WEB",
-        "漫画改",
-        "国产动画",
-        "2027年1月",
-        "玄幻",
-        "艾尔平方",
-        "有妖气",
-        "表番",
-        "国创",
-        "奇幻"
       ],
       "sites": [],
       "episodes": []
@@ -6510,6 +6510,40 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 312309,
+      "title": "雪中悍刀行",
+      "titleCn": "雪中悍刀行",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
+      "airDate": "2026-12-17",
+      "ratingScore": 7,
+      "popularity": 107,
+      "totalEpisodes": 30,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "国漫",
+        "2026",
+        "小说改",
+        "战斗",
+        "武侠",
+        "3D",
+        "WEB",
+        "玄幻",
+        "TV",
+        "2026年12月",
+        "网文改",
+        "铸梦动画"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 215298,
       "bgmId": 662683,
       "title": "傲风",
@@ -6530,38 +6564,6 @@
       "tags": [
         "动作",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 312309,
-      "title": "雪中悍刀行",
-      "titleCn": "雪中悍刀行",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
-      "airDate": "2026-12-17",
-      "ratingScore": 7.2,
-      "popularity": 105,
-      "totalEpisodes": 30,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "2026",
-        "小说改",
-        "战斗",
-        "武侠",
-        "3D",
-        "WEB",
-        "玄幻",
-        "TV",
-        "网文改"
       ],
       "sites": [],
       "episodes": []

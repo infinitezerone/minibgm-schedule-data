@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-18T16:01:04.074Z",
+  "generatedAt": "2026-12-19T01:00:44.178Z",
   "window": {
-    "from": 1795795146,
-    "to": 1802793546
+    "from": 1795827520,
+    "to": 1802825920
   },
   "items": [
     {
@@ -1411,10 +1411,10 @@
         "异世界",
         "男主",
         "校园",
-        "恶搞/梗番",
         "精灵",
         "地下城",
-        "天使"
+        "天使",
+        "恶搞/梗番"
       ],
       "sites": [
         {
@@ -1709,7 +1709,7 @@
       "countryOfOrigin": "JP",
       "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-rtALPI5XZ0nG.png",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-swSZ8tepzbOw.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
       "popularity": 303,
@@ -1748,6 +1748,10 @@
         {
           "n": 6,
           "t": 1802220840
+        },
+        {
+          "n": 7,
+          "t": 1802825640
         }
       ]
     },
@@ -1776,8 +1780,8 @@
         "超自然",
         "惊悚",
         "丧尸",
-        "青年向",
         "男主",
+        "青年向",
         "末日废土"
       ],
       "sites": [],
@@ -1837,8 +1841,8 @@
         "搞笑",
         "奇幻",
         "魔法少女",
-        "军事",
         "都市奇幻",
+        "军事",
         "男主",
         "病娇",
         "异世界"
@@ -2082,10 +2086,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1795796580
-        },
         {
           "n": 10,
           "t": 1796401380
@@ -2707,8 +2707,8 @@
         "年龄差",
         "男主",
         "历史",
-        "兽耳",
         "旅行",
+        "兽耳",
         "女主",
         "神明"
       ],
@@ -2855,10 +2855,6 @@
       "startYear": 2026,
       "startMonth": 4,
       "episodes": [
-        {
-          "n": 34,
-          "t": 1795825560
-        },
         {
           "n": 35,
           "t": 1796430360
@@ -4146,8 +4142,8 @@
         "恋爱",
         "日常",
         "年龄差",
-        "男主",
-        "BL"
+        "BL",
+        "男主"
       ],
       "sites": [],
       "isAdult": false,
@@ -4267,8 +4263,8 @@
         "恋爱",
         "傲娇",
         "三角恋",
-        "校园",
-        "男主"
+        "男主",
+        "校园"
       ],
       "sites": [],
       "isAdult": false,
@@ -4572,7 +4568,7 @@
       "airDate": "2026-10-04",
       "ratingScore": 8.3,
       "popularity": 31260,
-      "totalEpisodes": 24,
+      "totalEpisodes": 0,
       "genres": [
         "运动"
       ],
@@ -4581,8 +4577,8 @@
         "足球",
         "男主",
         "青年向",
-        "群像",
-        "青春成长"
+        "青春成长",
+        "群像"
       ],
       "sites": [
         {
@@ -4699,38 +4695,6 @@
         {
           "n": 12,
           "t": 1797753600
-        },
-        {
-          "n": 13,
-          "t": 1798358400
-        },
-        {
-          "n": 14,
-          "t": 1798963200
-        },
-        {
-          "n": 15,
-          "t": 1799568000
-        },
-        {
-          "n": 16,
-          "t": 1800172800
-        },
-        {
-          "n": 17,
-          "t": 1800777600
-        },
-        {
-          "n": 18,
-          "t": 1801382400
-        },
-        {
-          "n": 19,
-          "t": 1801987200
-        },
-        {
-          "n": 20,
-          "t": 1802592000
         }
       ]
     },
@@ -5310,8 +5274,8 @@
         "冒险",
         "剧情",
         "奇幻",
-        "女主",
-        "吸血鬼"
+        "吸血鬼",
+        "女主"
       ],
       "sites": [],
       "isAdult": false,
@@ -5352,7 +5316,7 @@
       "countryOfOrigin": "JP",
       "format": "TV",
       "status": "NOT_YET_RELEASED",
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-EZYu0cg8NADa.jpg",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-MS9mvIPyFC0j.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
       "popularity": 8133,
@@ -5566,10 +5530,10 @@
         "恐怖",
         "悬疑",
         "超自然",
-        "丧尸",
         "末日废土",
-        "旅行",
+        "丧尸",
         "女主",
+        "旅行",
         "生存",
         "悲剧"
       ],
@@ -6379,8 +6343,8 @@
         "限制级",
         "悬疑",
         "恋爱",
-        "少年向",
         "侦探",
+        "少年向",
         "年龄差"
       ],
       "sites": [],
@@ -6642,8 +6606,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "精灵",
-        "转生"
+        "转生",
+        "精灵"
       ],
       "sites": [],
       "isAdult": false,
@@ -6704,8 +6668,8 @@
         "恋爱",
         "御宅文化",
         "绘画/创作",
-        "校园",
-        "青年向"
+        "青年向",
+        "校园"
       ],
       "sites": [],
       "isAdult": false,
@@ -6762,12 +6726,12 @@
         "少儿向",
         "侦探",
         "时间回溯",
-        "都市奇幻",
         "魔女",
+        "都市奇幻",
         "反英雄",
         "校园",
-        "警察",
-        "弓道"
+        "弓道",
+        "警察"
       ],
       "sites": [
         {
@@ -6924,6 +6888,52 @@
       ]
     },
     {
+      "anilistId": 203141,
+      "bgmId": 611890,
+      "title": "えぶりでいホスト Season2",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "TV_SHORT",
+      "status": "NOT_YET_RELEASED",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203141-g8Yi5csVnER2.jpg",
+      "airDate": "2027-01-01",
+      "ratingScore": 0,
+      "popularity": 578,
+      "totalEpisodes": 0,
+      "genres": [
+        "搞笑"
+      ],
+      "tags": [
+        "搞笑"
+      ],
+      "sites": [],
+      "isAdult": false,
+      "startYear": 2027,
+      "startMonth": 1,
+      "episodes": [
+        {
+          "n": 1,
+          "t": 1799853960
+        },
+        {
+          "n": 2,
+          "t": 1800458760
+        },
+        {
+          "n": 3,
+          "t": 1801063560
+        },
+        {
+          "n": 4,
+          "t": 1801668360
+        },
+        {
+          "n": 5,
+          "t": 1802273160
+        }
+      ]
+    },
+    {
       "anilistId": 203275,
       "bgmId": 612608,
       "title": "デモンズ・クレスト",
@@ -6947,8 +6957,8 @@
         "奇幻",
         "虚拟世界",
         "男主",
-        "游戏",
         "女主",
+        "游戏",
         "都市奇幻"
       ],
       "sites": [
@@ -7120,7 +7130,7 @@
       "titleCn": "我家的弟弟们真是让您费心了",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg",
       "airDate": "2026-07-03",
       "ratingScore": 7,
@@ -7630,7 +7640,7 @@
       "titleCn": "桃源暗鬼 ～日光・华严之泷篇～",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
       "airDate": "2026-10-02",
       "ratingScore": 7.4,
@@ -9081,10 +9091,10 @@
       "tags": [
         "动作",
         "搞笑",
-        "黑手党",
-        "群像",
+        "少年向",
         "男主",
-        "少年向"
+        "群像",
+        "黑手党"
       ],
       "sites": [],
       "isAdult": false,
@@ -9206,9 +9216,9 @@
         "都市奇幻",
         "男主",
         "恶搞/梗番",
-        "不良少年",
         "剑术",
-        "少年向"
+        "少年向",
+        "不良少年"
       ],
       "sites": [
         {
@@ -9934,8 +9944,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "转生",
-        "异世界"
+        "异世界",
+        "转生"
       ],
       "sites": [],
       "isAdult": false,
@@ -10161,7 +10171,7 @@
       "airDate": "2026-10-04",
       "ratingScore": 6.2,
       "popularity": 10982,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "科幻"
@@ -10169,8 +10179,8 @@
       "tags": [
         "动作",
         "科幻",
-        "反乌托邦",
-        "肉体恐怖"
+        "肉体恐怖",
+        "反乌托邦"
       ],
       "sites": [
         {
@@ -11462,10 +11472,6 @@
       "startMonth": 7,
       "episodes": [
         {
-          "n": 22,
-          "t": 1795822200
-        },
-        {
           "n": 23,
           "t": 1796427000
         },
@@ -11497,8 +11503,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "男主",
         "校园",
+        "男主",
         "剑术"
       ],
       "sites": [
@@ -12340,9 +12346,9 @@
       ],
       "tags": [
         "日常",
-        "旅行",
+        "女主",
         "美食料理",
-        "女主"
+        "旅行"
       ],
       "sites": [],
       "isAdult": false,
@@ -12500,8 +12506,8 @@
         "恋爱",
         "婚姻",
         "都市奇幻",
-        "少年向",
-        "男主"
+        "男主",
+        "少年向"
       ],
       "sites": [],
       "isAdult": false,
@@ -13005,10 +13011,6 @@
       "startMonth": 9,
       "episodes": [
         {
-          "n": 10,
-          "t": 1795820400
-        },
-        {
           "n": 11,
           "t": 1796425200
         },
@@ -13180,8 +13182,8 @@
       "tags": [
         "搞笑",
         "日常",
-        "女主",
         "兽耳",
+        "女主",
         "偶像",
         "美食料理"
       ],
@@ -13380,10 +13382,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1795825800
-        },
         {
           "n": 10,
           "t": 1796430600
@@ -13886,8 +13884,8 @@
       "tags": [
         "冒险",
         "奇幻",
-        "拟似家庭",
-        "治愈"
+        "治愈",
+        "拟似家庭"
       ],
       "sites": [],
       "isAdult": false,
@@ -15024,9 +15022,9 @@
       ],
       "tags": [
         "动作",
+        "武术格斗",
         "青年向",
-        "女主",
-        "武术格斗"
+        "女主"
       ],
       "sites": [],
       "isAdult": false,
