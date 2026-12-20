@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-19T15:21:00.723Z",
+  "generatedAt": "2026-12-20T00:26:06.210Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -92,7 +92,6 @@
         "历史",
         "侦探",
         "生存",
-        "男主",
         "青年向"
       ],
       "sites": [],
@@ -111,7 +110,7 @@
       "airDate": "2026-10-03",
       "ratingScore": 8.8,
       "popularity": 121598,
-      "totalEpisodes": 0,
+      "totalEpisodes": 13,
       "genres": [
         "动作",
         "奇幻"
@@ -124,7 +123,8 @@
         "少年向",
         "恶魔",
         "悲剧",
-        "精灵"
+        "精灵",
+        "拟似家庭"
       ],
       "sites": [
         {
@@ -1868,7 +1868,7 @@
       "titleCn": "用【循环利息】强制收回借出的魔力",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "airDate": "2026-10-04",
@@ -1895,7 +1895,7 @@
       "titleCn": "魔法★探险家",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "airDate": "2026-10-03",
@@ -2022,7 +2022,7 @@
       "airDate": "2026-10-04",
       "ratingScore": 8.3,
       "popularity": 31332,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "运动"
       ],
@@ -2872,7 +2872,7 @@
       "titleCn": "罗梅莉亚战记",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
       "airDate": "2026-10-05",
@@ -2889,8 +2889,9 @@
         "剧情",
         "奇幻",
         "女主",
-        "军事",
-        "战争"
+        "战争",
+        "旅行",
+        "军事"
       ],
       "sites": [
         {
@@ -2947,13 +2948,13 @@
       "titleCn": "转生后的大圣女，极力隐瞒圣女的身分",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 7,
       "popularity": 23237,
-      "totalEpisodes": 0,
+      "totalEpisodes": 13,
       "genres": [
         "动作",
         "冒险",
@@ -3324,7 +3325,7 @@
       "titleCn": "乱马1/2 第三季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
       "airDate": "2026-10-03",
@@ -4022,8 +4023,7 @@
         "丧尸",
         "女主",
         "旅行",
-        "生存",
-        "悲剧"
+        "生存"
       ],
       "sites": [
         {
@@ -6399,7 +6399,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 345,
+      "popularity": 346,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6412,9 +6412,9 @@
         "国创",
         "2027年1月",
         "悬疑",
+        "TV",
         "WEB",
         "国产动画",
-        "TV",
         "黑岩网络",
         "国漫",
         "异世界",
@@ -6422,16 +6422,16 @@
         "克苏鲁",
         "2026",
         "狐尾的笔",
-        "2025年12月",
-        "2027年",
-        "电视动画",
-        "企鹅影视",
         "六",
-        "未定档",
         "剧场版",
         "民俗",
+        "电视动画",
+        "未定档",
+        "企鹅影视",
         "战斗",
-        "2027"
+        "2027",
+        "2025年12月",
+        "2027年"
       ],
       "sites": [],
       "episodes": []
@@ -6861,7 +6861,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_C8yxC.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 5.7,
-      "popularity": 126,
+      "popularity": 127,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -6896,16 +6896,16 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 7.3,
-      "popularity": 114,
+      "popularity": 117,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "国漫",
+        "小说改",
         "战斗",
         "2026",
-        "小说改",
         "武侠",
         "3D",
         "WEB",
@@ -7260,7 +7260,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/5d/87/449352_nlD78.jpg",
       "airDate": "2026-12-31",
       "ratingScore": 0,
-      "popularity": 21,
+      "popularity": 20,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"

@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2025,
   "season": "summer",
-  "generatedAt": "2026-12-19T15:18:52.906Z",
+  "generatedAt": "2026-12-20T00:23:59.003Z",
   "total": 146,
   "mappedTotal": 146,
   "items": [
@@ -9395,33 +9395,6 @@
       "episodes": []
     },
     {
-      "anilistId": 195882,
-      "bgmId": 516413,
-      "title": "沧元图 元初山番外篇",
-      "titleCn": "沧元图 元初山番外篇",
-      "countryOfOrigin": "CN",
-      "format": "ONA",
-      "status": "FINISHED",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195882-NksszaMp2D56.jpg",
-      "airDate": "2025-06-20",
-      "ratingScore": 8,
-      "popularity": 350,
-      "totalEpisodes": 7,
-      "genres": [
-        "动作",
-        "冒险",
-        "奇幻"
-      ],
-      "tags": [
-        "动作",
-        "冒险",
-        "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 432776,
       "title": "枕刀歌3：孤城闭雪",
@@ -9433,7 +9406,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/df/ac/432776_K1M48.jpg",
       "airDate": "2025-09-19",
       "ratingScore": 7.8,
-      "popularity": 350,
+      "popularity": 352,
       "totalEpisodes": 14,
       "genres": [
         "国产动画"
@@ -9462,6 +9435,33 @@
         "2025年",
         "好看",
         "刀剑"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 195882,
+      "bgmId": 516413,
+      "title": "沧元图 元初山番外篇",
+      "titleCn": "沧元图 元初山番外篇",
+      "countryOfOrigin": "CN",
+      "format": "ONA",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195882-NksszaMp2D56.jpg",
+      "airDate": "2025-06-20",
+      "ratingScore": 8,
+      "popularity": 350,
+      "totalEpisodes": 7,
+      "genres": [
+        "动作",
+        "冒险",
+        "奇幻"
+      ],
+      "tags": [
+        "动作",
+        "冒险",
+        "奇幻"
       ],
       "sites": [],
       "episodes": []
