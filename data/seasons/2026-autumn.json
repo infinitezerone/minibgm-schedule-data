@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-20T10:02:38.686Z",
+  "generatedAt": "2026-12-20T15:34:32.465Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -4311,7 +4311,7 @@
       "titleCn": "战车椅子",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209499-S0sWFrCpft85.jpg",
       "airDate": "2026-10-04",
@@ -5953,7 +5953,7 @@
       "titleCn": "魔法姐妹露露特莉莉 第2部分",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209032-R0gP5IFdk7Vd.jpg",
       "airDate": "2026-10-04",
@@ -6396,7 +6396,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 346,
+      "popularity": 347,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6409,26 +6409,26 @@
         "国创",
         "2027年1月",
         "悬疑",
-        "TV",
         "WEB",
+        "TV",
         "国产动画",
         "黑岩网络",
         "国漫",
         "异世界",
-        "3D",
-        "克苏鲁",
-        "2026",
         "狐尾的笔",
-        "六",
-        "剧场版",
-        "民俗",
-        "电视动画",
-        "未定档",
-        "企鹅影视",
-        "战斗",
+        "克苏鲁",
+        "3D",
+        "2026",
         "2027",
+        "企鹅影视",
         "2025年12月",
-        "2027年"
+        "战斗",
+        "2027年",
+        "剧场版",
+        "电视动画",
+        "六",
+        "民俗",
+        "未定档"
       ],
       "sites": [],
       "episodes": []
@@ -6540,6 +6540,48 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 516076,
+      "title": "镇魂街 第五季",
+      "titleCn": "镇魂街 王国纷争篇",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
+      "airDate": "2026-12-11",
+      "ratingScore": 6.7,
+      "popularity": 275,
+      "totalEpisodes": 30,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "漫改",
+        "国漫",
+        "战斗",
+        "TV",
+        "热血",
+        "镇魂街",
+        "2026",
+        "WEB",
+        "2026年10月",
+        "2D",
+        "国创",
+        "奇幻",
+        "艾尔平方",
+        "表番",
+        "续作",
+        "漫画改",
+        "2027年1月",
+        "玄幻",
+        "国产动画",
+        "有妖气"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 216617,
       "bgmId": 700237,
       "title": "ふたなり神社は乙女おチ○ポ相談所",
@@ -6558,46 +6600,6 @@
       ],
       "tags": [
         "里番"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 516076,
-      "title": "镇魂街 第五季",
-      "titleCn": "镇魂街 王国纷争篇",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
-      "airDate": "2026-12-11",
-      "ratingScore": 6.8,
-      "popularity": 273,
-      "totalEpisodes": 30,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "漫改",
-        "战斗",
-        "TV",
-        "热血",
-        "镇魂街",
-        "2026",
-        "WEB",
-        "2026年10月",
-        "国产动画",
-        "表番",
-        "玄幻",
-        "有妖气",
-        "2027年1月",
-        "国创",
-        "艾尔平方",
-        "奇幻",
-        "漫画改"
       ],
       "sites": [],
       "episodes": []
@@ -6858,7 +6860,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_C8yxC.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 5.7,
-      "popularity": 128,
+      "popularity": 129,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -6874,9 +6876,9 @@
         "2027年1月",
         "2026",
         "网文改",
-        "未上映",
         "异能",
-        "TV"
+        "TV",
+        "未上映"
       ],
       "sites": [],
       "episodes": []
@@ -6893,24 +6895,24 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 7.3,
-      "popularity": 122,
+      "popularity": 123,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "国漫",
+        "2026",
         "小说改",
         "战斗",
-        "2026",
         "武侠",
         "3D",
-        "WEB",
         "玄幻",
-        "TV",
+        "WEB",
         "2026年12月",
-        "网文改",
-        "铸梦动画"
+        "铸梦动画",
+        "TV",
+        "网文改"
       ],
       "sites": [],
       "episodes": []
@@ -7040,7 +7042,7 @@
       "title": "[沙盒]䶿 exta 鿿 基本",
       "titleCn": "沙盒",
       "countryOfOrigin": "CN",
-      "format": "其他",
+      "format": "TV",
       "status": "",
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/82/15/363612_On6wg.jpg",
@@ -7231,16 +7233,16 @@
         "国产动画"
       ],
       "tags": [
-        "战斗",
         "国漫",
-        "WEB",
-        "狂王罗喉",
-        "2026",
+        "战斗",
+        "TV",
         "漫画改",
         "悬疑",
-        "TV",
         "奇幻",
-        "4"
+        "2026",
+        "4",
+        "WEB",
+        "狂王罗喉"
       ],
       "sites": [],
       "episodes": []
