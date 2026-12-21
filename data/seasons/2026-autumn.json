@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-21T11:41:12.205Z",
+  "generatedAt": "2026-12-21T19:43:00.047Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -1230,7 +1230,7 @@
       "titleCn": "你好，我是受心上人所托来做恋爱药的魔女。",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "airDate": "2026-10-05",
@@ -2384,7 +2384,7 @@
       "airDate": "2026-10-07",
       "ratingScore": 7.2,
       "popularity": 28089,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "搞笑",
@@ -2409,7 +2409,7 @@
       "titleCn": "转生成哥布林但有疑问吗？",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
       "airDate": "2026-10-05",
@@ -2654,7 +2654,7 @@
       "airDate": "2026-10-05",
       "ratingScore": 6.9,
       "popularity": 27540,
-      "totalEpisodes": 0,
+      "totalEpisodes": 10,
       "genres": [
         "动作",
         "冒险",
@@ -4762,7 +4762,7 @@
       "titleCn": "魔法少女育成计划 restart",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
       "airDate": "2026-10-05",
@@ -5978,8 +5978,7 @@
         "青春成长",
         "都市奇幻",
         "外星人",
-        "家庭",
-        "生存"
+        "家庭"
       ],
       "sites": [],
       "episodes": []
@@ -5991,13 +5990,13 @@
       "titleCn": "猫猫的呢喃 第三季",
       "countryOfOrigin": "JP",
       "format": "ONA",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png",
       "airDate": "2026-10-05",
       "ratingScore": 7.1,
       "popularity": 786,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "搞笑"
       ],
@@ -6377,7 +6376,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 355,
+      "popularity": 363,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6387,29 +6386,29 @@
         "玄幻",
         "道诡异仙",
         "小说改",
-        "国创",
         "2027年1月",
+        "国创",
         "悬疑",
-        "WEB",
         "TV",
+        "WEB",
         "国产动画",
         "黑岩网络",
         "国漫",
         "异世界",
-        "狐尾的笔",
         "克苏鲁",
-        "3D",
         "2026",
-        "企鹅影视",
-        "2025年12月",
-        "2027年",
+        "狐尾的笔",
+        "3D",
+        "民俗",
+        "未定档",
+        "战斗",
+        "惊悚",
         "2027",
         "电视动画",
-        "民俗",
-        "六",
+        "2025年12月",
+        "2027年",
         "剧场版",
-        "未定档",
-        "战斗"
+        "六"
       ],
       "sites": [],
       "episodes": []
@@ -6854,6 +6853,40 @@
     },
     {
       "anilistId": null,
+      "bgmId": 312309,
+      "title": "雪中悍刀行",
+      "titleCn": "雪中悍刀行",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
+      "airDate": "2026-12-17",
+      "ratingScore": 7.3,
+      "popularity": 132,
+      "totalEpisodes": 30,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "国漫",
+        "2026",
+        "武侠",
+        "战斗",
+        "小说改",
+        "3D",
+        "玄幻",
+        "WEB",
+        "铸梦动画",
+        "网文改",
+        "TV",
+        "2026年12月"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 461585,
       "title": "第一序列2",
       "titleCn": "第一序列 第二季",
@@ -6883,40 +6916,6 @@
         "异能",
         "TV",
         "未上映"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 312309,
-      "title": "雪中悍刀行",
-      "titleCn": "雪中悍刀行",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
-      "airDate": "2026-12-17",
-      "ratingScore": 7.3,
-      "popularity": 128,
-      "totalEpisodes": 30,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "2026",
-        "武侠",
-        "战斗",
-        "小说改",
-        "3D",
-        "铸梦动画",
-        "玄幻",
-        "网文改",
-        "WEB",
-        "2026年12月",
-        "TV"
       ],
       "sites": [],
       "episodes": []
@@ -7146,7 +7145,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 0,
-      "popularity": 37,
+      "popularity": 38,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7154,8 +7153,8 @@
       "tags": [
         "科幻",
         "小说改",
-        "短片",
         "WEB",
+        "短片",
         "2027年1月",
         "原力动画",
         "万维猫动画"
