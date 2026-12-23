@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-22T17:24:05.320Z",
+  "generatedAt": "2026-12-23T02:00:08.312Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -734,8 +734,8 @@
         "科幻",
         "惊悚",
         "反乌托邦",
-        "青年向",
         "末日废土",
+        "青年向",
         "肉体恐怖",
         "悲剧",
         "猎奇/血腥",
@@ -3526,6 +3526,7 @@
         "搞笑",
         "恋爱",
         "校园",
+        "篮球",
         "男主",
         "棒球"
       ],
@@ -5718,7 +5719,7 @@
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg",
       "airDate": "2026-10-14",
@@ -5805,7 +5806,7 @@
       "airDate": "2026-10-06",
       "ratingScore": 5.3,
       "popularity": 2236,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "动作",
         "奇幻"
@@ -6339,31 +6340,6 @@
       "episodes": []
     },
     {
-      "anilistId": 214974,
-      "bgmId": 466756,
-      "title": "大夏守墓人",
-      "titleCn": "大夏守墓人",
-      "countryOfOrigin": "CN",
-      "format": "ONA",
-      "status": "RELEASING",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
-      "airDate": "2026-09-30",
-      "ratingScore": 6.4,
-      "popularity": 370,
-      "totalEpisodes": 59,
-      "genres": [
-        "动作",
-        "奇幻"
-      ],
-      "tags": [
-        "动作",
-        "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 507527,
       "title": "火旺",
@@ -6375,7 +6351,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.7,
-      "popularity": 370,
+      "popularity": 371,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6408,6 +6384,31 @@
         "2027年",
         "剧场版",
         "六"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 214974,
+      "bgmId": 466756,
+      "title": "大夏守墓人",
+      "titleCn": "大夏守墓人",
+      "countryOfOrigin": "CN",
+      "format": "ONA",
+      "status": "RELEASING",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
+      "airDate": "2026-09-30",
+      "ratingScore": 6.4,
+      "popularity": 370,
+      "totalEpisodes": 59,
+      "genres": [
+        "动作",
+        "奇幻"
+      ],
+      "tags": [
+        "动作",
+        "奇幻"
       ],
       "sites": [],
       "episodes": []
@@ -6576,32 +6577,32 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 6.8,
-      "popularity": 278,
+      "popularity": 279,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
+        "漫改",
         "战斗",
         "国漫",
-        "漫改",
         "热血",
         "镇魂街",
         "TV",
         "2026",
-        "2026年10月",
         "WEB",
+        "2026年10月",
+        "表番",
+        "2D",
+        "国创",
+        "奇幻",
+        "有妖气",
+        "国产动画",
         "艾尔平方",
         "漫画改",
         "2027年1月",
         "玄幻",
-        "奇幻",
-        "2D",
-        "国产动画",
-        "续作",
-        "有妖气",
-        "表番",
-        "国创"
+        "续作"
       ],
       "sites": [],
       "episodes": []
@@ -6862,7 +6863,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6.8,
-      "popularity": 138,
+      "popularity": 137,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -6874,10 +6875,10 @@
         "战斗",
         "小说改",
         "3D",
-        "铸梦动画",
-        "玄幻",
         "网文改",
+        "铸梦动画",
         "WEB",
+        "玄幻",
         "TV",
         "2026年12月"
       ],
@@ -7147,7 +7148,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 0,
-      "popularity": 40,
+      "popularity": 41,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
