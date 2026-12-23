@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-23T11:22:17.522Z",
+  "generatedAt": "2026-12-23T17:01:59.132Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -740,7 +740,8 @@
         "悲剧",
         "猎奇/血腥",
         "都市奇幻",
-        "赛博朋克"
+        "赛博朋克",
+        "反英雄"
       ],
       "sites": [
         {
@@ -1342,7 +1343,7 @@
       "titleCn": "归还者的魔法要特别 第二季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
       "airDate": "2026-10-08",
@@ -2510,7 +2511,7 @@
       "titleCn": "世界最强的魔女，就此开始",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
       "airDate": "2026-10-07",
@@ -3679,7 +3680,7 @@
       "titleCn": "佐佐木与文鸟小哔 第二季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176314-lpvca6vjmkeO.jpg",
       "airDate": "2026-10-07",
@@ -4785,7 +4786,8 @@
         "惊悚",
         "女主",
         "大逃杀",
-        "虚拟世界"
+        "虚拟世界",
+        "群像"
       ],
       "sites": [
         {
@@ -5930,7 +5932,7 @@
       "titleCn": "新网球王子 U-17 世界杯 决赛成员选拔赛",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199068-2afNaytl50Ko.png",
       "airDate": "2026-10-01",
@@ -6324,7 +6326,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 375,
+      "popularity": 376,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6863,7 +6865,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6.9,
-      "popularity": 138,
+      "popularity": 137,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -6872,13 +6874,13 @@
         "国漫",
         "2026",
         "武侠",
-        "战斗",
         "小说改",
+        "战斗",
         "3D",
-        "网文改",
-        "铸梦动画",
-        "WEB",
         "玄幻",
+        "WEB",
+        "铸梦动画",
+        "网文改",
         "TV",
         "2026年12月"
       ],
@@ -7080,29 +7082,6 @@
       "episodes": []
     },
     {
-      "anilistId": 217282,
-      "bgmId": 709475,
-      "title": "ゲルぴよ 2",
-      "titleCn": null,
-      "countryOfOrigin": "JP",
-      "format": "TV_SHORT",
-      "status": "RELEASING",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217282-fRAAhF2b5eIr.png",
-      "airDate": "2026-10-21",
-      "ratingScore": 3,
-      "popularity": 57,
-      "totalEpisodes": 0,
-      "genres": [
-        "搞笑"
-      ],
-      "tags": [
-        "搞笑"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 562144,
       "title": "三体短篇集：平行之境",
@@ -7113,8 +7092,8 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
-      "ratingScore": 8,
-      "popularity": 51,
+      "ratingScore": 7,
+      "popularity": 62,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7123,10 +7102,34 @@
         "科幻",
         "小说改",
         "短片",
-        "WEB",
         "2027年1月",
+        "WEB",
         "万维猫动画",
+        "国创",
         "原力动画"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 217282,
+      "bgmId": 709475,
+      "title": "ゲルぴよ 2",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "TV_SHORT",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217282-fRAAhF2b5eIr.png",
+      "airDate": "2026-10-21",
+      "ratingScore": 3,
+      "popularity": 57,
+      "totalEpisodes": 10,
+      "genres": [
+        "搞笑"
+      ],
+      "tags": [
+        "搞笑"
       ],
       "sites": [],
       "episodes": []
@@ -7265,7 +7268,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/5d/87/449352_nlD78.jpg",
       "airDate": "2026-12-31",
       "ratingScore": 0,
-      "popularity": 22,
+      "popularity": 23,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
