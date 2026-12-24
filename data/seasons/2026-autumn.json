@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-23T17:01:59.132Z",
+  "generatedAt": "2026-12-24T02:14:09.671Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -2527,10 +2527,10 @@
         "动作",
         "搞笑",
         "奇幻",
+        "旅行",
         "恶搞/梗番",
         "女主",
-        "虚拟世界",
-        "旅行"
+        "虚拟世界"
       ],
       "sites": [],
       "episodes": []
@@ -2796,9 +2796,10 @@
         "动作",
         "悬疑",
         "超自然",
-        "少年向",
         "恶魔",
-        "男主"
+        "少年向",
+        "男主",
+        "都市奇幻"
       ],
       "sites": [
         {
@@ -5318,7 +5319,7 @@
       "airDate": "2026-10-11",
       "ratingScore": 8.7,
       "popularity": 5598,
-      "totalEpisodes": 0,
+      "totalEpisodes": 12,
       "genres": [
         "运动"
       ],
@@ -5613,7 +5614,7 @@
       "titleCn": "兽王武神丹帝拜恩",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213068-aFSedkY5bQ4m.png",
       "airDate": "2026-10-07",
@@ -6288,6 +6289,55 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507527,
+      "title": "火旺",
+      "titleCn": "火旺",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
+      "airDate": "2026-12-05",
+      "ratingScore": 6.6,
+      "popularity": 379,
+      "totalEpisodes": 18,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "玄幻",
+        "道诡异仙",
+        "小说改",
+        "国创",
+        "2027年1月",
+        "悬疑",
+        "WEB",
+        "TV",
+        "国产动画",
+        "国漫",
+        "黑岩网络",
+        "异世界",
+        "克苏鲁",
+        "2026",
+        "狐尾的笔",
+        "3D",
+        "未定档",
+        "战斗",
+        "2027",
+        "民俗",
+        "企鹅影视",
+        "剧场版",
+        "2027年",
+        "电视动画",
+        "六",
+        "惊悚"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 206189,
       "bgmId": 577143,
       "title": "诛仙 最终季",
@@ -6310,55 +6360,6 @@
         "动作",
         "冒险",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507527,
-      "title": "火旺",
-      "titleCn": "火旺",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
-      "airDate": "2026-12-05",
-      "ratingScore": 6.6,
-      "popularity": 376,
-      "totalEpisodes": 18,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "网文改",
-        "玄幻",
-        "道诡异仙",
-        "国创",
-        "小说改",
-        "2027年1月",
-        "悬疑",
-        "TV",
-        "国产动画",
-        "WEB",
-        "国漫",
-        "黑岩网络",
-        "异世界",
-        "狐尾的笔",
-        "3D",
-        "2026",
-        "克苏鲁",
-        "民俗",
-        "未定档",
-        "战斗",
-        "惊悚",
-        "2027",
-        "电视动画",
-        "2025年12月",
-        "2027年",
-        "剧场版",
-        "六"
       ],
       "sites": [],
       "episodes": []
@@ -6874,13 +6875,13 @@
         "国漫",
         "2026",
         "武侠",
-        "小说改",
         "战斗",
+        "小说改",
         "3D",
-        "玄幻",
-        "WEB",
         "铸梦动画",
+        "玄幻",
         "网文改",
+        "WEB",
         "TV",
         "2026年12月"
       ],
@@ -7043,6 +7044,36 @@
     },
     {
       "anilistId": null,
+      "bgmId": 562144,
+      "title": "三体短篇集：平行之境",
+      "titleCn": "三体短篇集：平行之境",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
+      "airDate": "2026-12-23",
+      "ratingScore": 7,
+      "popularity": 63,
+      "totalEpisodes": 6,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "科幻",
+        "小说改",
+        "短片",
+        "2027年1月",
+        "WEB",
+        "万维猫动画",
+        "国创",
+        "原力动画"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 363612,
       "title": "[沙盒]䶿 exta 鿿 基本",
       "titleCn": "沙盒",
@@ -7060,53 +7091,23 @@
       ],
       "tags": [
         "沙盒",
-        "开放世界",
         "原创",
-        "旧物",
+        "开放世界",
         "冒险",
+        "旧物",
         "感觉不如原神",
         "神作",
         "百合",
-        "无法预测的命运之舞台",
-        "2021年12月",
         "符腾堡公爵",
-        "辱华",
-        "2021.12.26",
         "R18",
-        "GAL改",
         "游戏改",
+        "2021.12.26",
+        "GAL改",
         "里番",
-        "2分"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 562144,
-      "title": "三体短篇集：平行之境",
-      "titleCn": "三体短篇集：平行之境",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
-      "airDate": "2026-12-23",
-      "ratingScore": 7,
-      "popularity": 62,
-      "totalEpisodes": 6,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "科幻",
-        "小说改",
-        "短片",
-        "2027年1月",
-        "WEB",
-        "万维猫动画",
-        "国创",
-        "原力动画"
+        "2分",
+        "辱华",
+        "无法预测的命运之舞台",
+        "2021年12月"
       ],
       "sites": [],
       "episodes": []
@@ -7288,6 +7289,30 @@
     },
     {
       "anilistId": null,
+      "bgmId": 389053,
+      "title": "我叫白小飞·黑小飞觉醒",
+      "titleCn": "我叫白小飞·黑小飞觉醒",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_DHoN0.jpg",
+      "airDate": "2026-12-28",
+      "ratingScore": 0,
+      "popularity": 13,
+      "totalEpisodes": 1,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "剧场版",
+        "（粤）网动审字（2024）第033号"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 535065,
       "title": "林冲：风雪山神庙",
       "titleCn": "林冲：风雪山神庙",
@@ -7335,32 +7360,6 @@
         "WEB",
         "武侠",
         "动画片"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 620676,
-      "title": "西游记之真假美猴王",
-      "titleCn": "西游记之真假美猴王",
-      "countryOfOrigin": "CN",
-      "format": "剧场版",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/8d/53/620676_gx6Dx.jpg",
-      "airDate": "2026-12-05",
-      "ratingScore": 5,
-      "popularity": 10,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "剧场版",
-        "奇幻",
-        "喜剧",
-        "战斗"
       ],
       "sites": [],
       "episodes": []
