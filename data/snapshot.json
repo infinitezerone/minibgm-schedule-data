@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-24T11:15:05.388Z",
+  "generatedAt": "2026-12-24T16:56:53.725Z",
   "window": {
-    "from": 1796296389,
-    "to": 1803294789
+    "from": 1796316897,
+    "to": 1803315297
   },
   "items": [
     {
@@ -2498,7 +2498,7 @@
       "titleCn": "遭到流放的转生重骑士凭借游戏知识大开无双",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
       "airDate": "2026-07-02",
       "ratingScore": 6.8,
@@ -2624,10 +2624,6 @@
       "startYear": 2026,
       "startMonth": 7,
       "episodes": [
-        {
-          "n": 23,
-          "t": 1796311560
-        },
         {
           "n": 24,
           "t": 1796916360
@@ -2759,8 +2755,8 @@
         "年龄差",
         "男主",
         "历史",
-        "兽耳",
         "旅行",
+        "兽耳",
         "女主",
         "神明"
       ],
@@ -3810,6 +3806,10 @@
         {
           "n": 6,
           "t": 1802709000
+        },
+        {
+          "n": 7,
+          "t": 1803313800
         }
       ]
     },
@@ -6216,7 +6216,10 @@
       "tags": [
         "剧情",
         "奇幻",
-        "恋爱"
+        "恋爱",
+        "少女向",
+        "女主",
+        "校园"
       ],
       "sites": [
         {
@@ -6265,7 +6268,7 @@
       "titleCn": "铁旅！邂逅铁道少女",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
       "airDate": "2026-10-08",
       "ratingScore": 6.2,
@@ -6376,10 +6379,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1796310000
-        },
         {
           "n": 10,
           "t": 1796914800
@@ -6664,8 +6663,8 @@
         "限制级",
         "悬疑",
         "恋爱",
-        "年龄差",
         "少年向",
+        "年龄差",
         "侦探"
       ],
       "sites": [],
@@ -7067,8 +7066,8 @@
         "女主",
         "少儿向",
         "侦探",
-        "魔女",
         "都市奇幻",
+        "魔女",
         "时间回溯",
         "校园",
         "反英雄",
@@ -7868,6 +7867,10 @@
         {
           "n": 6,
           "t": 1802703600
+        },
+        {
+          "n": 7,
+          "t": 1803308400
         }
       ]
     },
@@ -8884,10 +8887,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 10,
-          "t": 1796301000
-        },
-        {
           "n": 11,
           "t": 1796905800
         },
@@ -9136,10 +9135,10 @@
         "同居",
         "年龄差",
         "搞笑滑稽",
-        "剑术",
-        "男主",
+        "傲娇",
         "女主",
-        "傲娇"
+        "男主",
+        "剑术"
       ],
       "sites": [
         {
@@ -9342,8 +9341,8 @@
         "动作",
         "奇幻",
         "女主",
-        "转生",
         "武术格斗",
+        "转生",
         "校园"
       ],
       "sites": [
@@ -9670,6 +9669,10 @@
         {
           "n": 7,
           "t": 1802700000
+        },
+        {
+          "n": 8,
+          "t": 1803304800
         }
       ]
     },
@@ -11497,7 +11500,8 @@
         "日常",
         "偶像",
         "女主",
-        "群像"
+        "群像",
+        "百合"
       ],
       "sites": [
         {
@@ -11807,6 +11811,10 @@
         {
           "n": 7,
           "t": 1802694600
+        },
+        {
+          "n": 8,
+          "t": 1803299400
         }
       ]
     },
@@ -12156,10 +12164,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 10,
-          "t": 1796310000
-        },
-        {
           "n": 11,
           "t": 1796914800
         },
@@ -12237,8 +12241,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "男主",
         "校园",
+        "男主",
         "剑术"
       ],
       "sites": [
@@ -12333,10 +12337,6 @@
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 9,
-          "t": 1796315280
-        },
         {
           "n": 10,
           "t": 1796920080
@@ -13279,7 +13279,7 @@
       "titleCn": "冰之城墙 第二季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "airDate": "2026-10-01",
       "ratingScore": 8.5,
@@ -13357,10 +13357,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 10,
-          "t": 1796309760
-        },
-        {
           "n": 11,
           "t": 1796914560
         },
@@ -13370,7 +13366,7 @@
         },
         {
           "n": 13,
-          "t": 1798124160
+          "t": 1798127760
         }
       ]
     },
@@ -13396,8 +13392,8 @@
         "动作",
         "搞笑",
         "超自然",
-        "猎奇/血腥",
         "反英雄",
+        "猎奇/血腥",
         "女主",
         "警察",
         "侦探",
@@ -13721,10 +13717,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 18,
-          "t": 1796310000
-        },
-        {
           "n": 19,
           "t": 1796608800
         },
@@ -13911,7 +13903,7 @@
       "titleCn": "夏日",
       "countryOfOrigin": "JP",
       "format": "OVA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215527-OggEWJJVg8pI.png",
       "airDate": "2026-12-01",
       "ratingScore": 0,
@@ -14009,8 +14001,8 @@
       "tags": [
         "搞笑",
         "日常",
-        "兽耳",
         "女主",
+        "兽耳",
         "偶像",
         "美食料理"
       ],
@@ -14337,14 +14329,6 @@
       "startMonth": 12,
       "episodes": [
         {
-          "n": 1,
-          "t": 1796310000
-        },
-        {
-          "n": 2,
-          "t": 1796310000
-        },
-        {
           "n": 3,
           "t": 1801753200
         },
@@ -14478,6 +14462,10 @@
         {
           "n": 7,
           "t": 1802696160
+        },
+        {
+          "n": 8,
+          "t": 1803300960
         }
       ]
     },
@@ -15090,7 +15078,7 @@
       "titleCn": "女神的恶灵退治",
       "countryOfOrigin": "JP",
       "format": "OVA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217458-4UzRLv5prn2x.png",
       "airDate": "2026-12-01",
       "ratingScore": 0,
@@ -15122,7 +15110,7 @@
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "OVA",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217459-Ndh8043V6SLZ.png",
       "airDate": "2026-12-01",
       "ratingScore": 0,
@@ -15562,7 +15550,7 @@
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "OVA",
-      "status": "NOT_YET_RELEASED",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218931-m9AdKoWInuM5.png",
       "airDate": "2026-12-01",
       "ratingScore": 0,
@@ -15900,8 +15888,8 @@
         "恋爱",
         "科幻",
         "超自然",
-        "男主",
         "女主",
+        "男主",
         "转生"
       ],
       "sites": [

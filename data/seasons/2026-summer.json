@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "summer",
-  "generatedAt": "2026-12-24T11:18:09.976Z",
+  "generatedAt": "2026-12-24T16:59:58.660Z",
   "total": 148,
   "mappedTotal": 148,
   "items": [
@@ -577,7 +577,7 @@
       "titleCn": "遭到流放的转生重骑士凭借游戏知识大开无双",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
       "airDate": "2026-07-02",
@@ -2209,10 +2209,9 @@
         "动作",
         "冒险",
         "奇幻",
-        "校园",
-        "转生",
         "游戏",
         "异世界",
+        "转生",
         "男主",
         "精灵",
         "地下城"
@@ -8015,7 +8014,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7b/6e/492481_JWdNk.jpg",
       "airDate": "2026-07-18",
       "ratingScore": 7.1,
-      "popularity": 1352,
+      "popularity": 1353,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -8047,7 +8046,7 @@
         "国产动画电影",
         "8",
         "中国动画",
-        "Pearl"
+        "补番"
       ],
       "sites": [],
       "episodes": []
@@ -9412,7 +9411,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/9b/2a/507530_yWUYo.jpg",
       "airDate": "2026-09-03",
       "ratingScore": 5.6,
-      "popularity": 182,
+      "popularity": 183,
       "totalEpisodes": 24,
       "genres": [
         "国产动画"
@@ -9883,6 +9882,39 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 466756,
+      "title": "大夏守墓人",
+      "titleCn": "大夏守墓人",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/13/57/466756_xd3AT.jpg",
+      "airDate": "2026-09-30",
+      "ratingScore": 3.2,
+      "popularity": 33,
+      "totalEpisodes": 59,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "索以文化",
+        "2026年9月",
+        "小说改",
+        "国漫",
+        "四",
+        "三",
+        "WEB",
+        "超能力",
+        "网文改",
+        "3D",
+        "玄幻"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 221333,
       "bgmId": 425543,
       "title": "去你的岛",
@@ -9905,39 +9937,6 @@
         "冒险",
         "奇幻",
         "恋爱"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 466756,
-      "title": "大夏守墓人",
-      "titleCn": "大夏守墓人",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/13/57/466756_xd3AT.jpg",
-      "airDate": "2026-09-30",
-      "ratingScore": 3.2,
-      "popularity": 31,
-      "totalEpisodes": 59,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "2026年9月",
-        "索以文化",
-        "超能力",
-        "3D",
-        "三",
-        "玄幻",
-        "四",
-        "小说改",
-        "国漫",
-        "WEB",
-        "网文改"
       ],
       "sites": [],
       "episodes": []
