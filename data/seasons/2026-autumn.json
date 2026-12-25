@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-24T17:00:21.451Z",
+  "generatedAt": "2026-12-25T02:08:40.346Z",
   "total": 131,
   "mappedTotal": 131,
   "items": [
@@ -2138,11 +2138,10 @@
       ],
       "tags": [
         "运动",
-        "足球",
-        "青年向",
         "男主",
-        "青春成长",
-        "群像"
+        "足球",
+        "群像",
+        "青年向"
       ],
       "sites": [],
       "episodes": []
@@ -2750,7 +2749,7 @@
       "titleCn": "冰剑的魔术师将要统一世界 第二季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
       "airDate": "2026-10-09",
@@ -3697,11 +3696,10 @@
         "搞笑",
         "奇幻",
         "魔法少女",
-        "军事",
         "都市奇幻",
+        "军事",
         "男主",
-        "病娇",
-        "异世界"
+        "病娇"
       ],
       "sites": [
         {
@@ -6266,6 +6264,55 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507527,
+      "title": "火旺",
+      "titleCn": "火旺",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
+      "airDate": "2026-12-05",
+      "ratingScore": 6.6,
+      "popularity": 385,
+      "totalEpisodes": 18,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "网文改",
+        "玄幻",
+        "道诡异仙",
+        "小说改",
+        "国创",
+        "2027年1月",
+        "悬疑",
+        "TV",
+        "国产动画",
+        "WEB",
+        "国漫",
+        "黑岩网络",
+        "异世界",
+        "3D",
+        "克苏鲁",
+        "2026",
+        "狐尾的笔",
+        "剧场版",
+        "六",
+        "惊悚",
+        "电视动画",
+        "民俗",
+        "企鹅影视",
+        "战斗",
+        "2027",
+        "2025年12月",
+        "2027年"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 208367,
       "bgmId": 632061,
       "title": "Duel Masters LOST ～断罪の少年～",
@@ -6286,55 +6333,6 @@
       "tags": [
         "冒险",
         "超自然"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507527,
-      "title": "火旺",
-      "titleCn": "火旺",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
-      "airDate": "2026-12-05",
-      "ratingScore": 6.6,
-      "popularity": 384,
-      "totalEpisodes": 18,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "网文改",
-        "玄幻",
-        "道诡异仙",
-        "国创",
-        "小说改",
-        "2027年1月",
-        "悬疑",
-        "TV",
-        "国产动画",
-        "WEB",
-        "国漫",
-        "黑岩网络",
-        "异世界",
-        "狐尾的笔",
-        "3D",
-        "2026",
-        "克苏鲁",
-        "民俗",
-        "未定档",
-        "战斗",
-        "惊悚",
-        "2027",
-        "电视动画",
-        "2025年12月",
-        "2027年",
-        "剧场版",
-        "六"
       ],
       "sites": [],
       "episodes": []
@@ -6828,6 +6826,40 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 312309,
+      "title": "雪中悍刀行",
+      "titleCn": "雪中悍刀行",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
+      "airDate": "2026-12-17",
+      "ratingScore": 6.9,
+      "popularity": 141,
+      "totalEpisodes": 30,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "国漫",
+        "2026",
+        "武侠",
+        "战斗",
+        "小说改",
+        "3D",
+        "玄幻",
+        "WEB",
+        "铸梦动画",
+        "网文改",
+        "TV",
+        "2026年12月"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 217628,
       "bgmId": 700676,
       "title": "完美世界 第七季",
@@ -6850,40 +6882,6 @@
         "动作",
         "冒险",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 312309,
-      "title": "雪中悍刀行",
-      "titleCn": "雪中悍刀行",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
-      "airDate": "2026-12-17",
-      "ratingScore": 6.9,
-      "popularity": 140,
-      "totalEpisodes": 30,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "国漫",
-        "2026",
-        "武侠",
-        "战斗",
-        "小说改",
-        "3D",
-        "玄幻",
-        "WEB",
-        "铸梦动画",
-        "网文改",
-        "TV",
-        "2026年12月"
       ],
       "sites": [],
       "episodes": []
@@ -6985,7 +6983,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 7.3,
-      "popularity": 72,
+      "popularity": 73,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -6998,9 +6996,9 @@
         "2027年1月",
         "原力动画",
         "万维猫动画",
+        "刘慈欣",
         "国创",
-        "三",
-        "刘慈欣"
+        "三"
       ],
       "sites": [],
       "episodes": []
@@ -7149,7 +7147,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/1c/b4/390200_Z9jPp.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 3.9,
-      "popularity": 48,
+      "popularity": 47,
       "totalEpisodes": 0,
       "genres": [
         "国产动画"
@@ -7158,15 +7156,15 @@
         "WEB",
         "原创",
         "乐子",
+        "蜡笔小嘉",
+        "猫已巴",
         "神话",
         "玄幻",
+        "2D",
         "国产动画",
         "国漫",
-        "WEBA",
-        "2D",
         "2026",
-        "猫已巴",
-        "蜡笔小嘉"
+        "WEBA"
       ],
       "sites": [],
       "episodes": []
@@ -7239,22 +7237,22 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/c8/1a/576783_a355J.jpg",
       "airDate": "2026-10-08",
       "ratingScore": 3,
-      "popularity": 27,
+      "popularity": 26,
       "totalEpisodes": 14,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "国漫",
         "战斗",
-        "TV",
+        "国漫",
+        "WEB",
+        "狂王罗喉",
+        "2026",
         "漫画改",
         "悬疑",
+        "TV",
         "奇幻",
-        "2026",
-        "4",
-        "WEB",
-        "狂王罗喉"
+        "4"
       ],
       "sites": [],
       "episodes": []
@@ -7301,14 +7299,15 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_DHoN0.jpg",
       "airDate": "2026-12-28",
       "ratingScore": 0,
-      "popularity": 14,
+      "popularity": 15,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "剧场版",
-        "（粤）网动审字（2024）第033号"
+        "（粤）网动审字（2024）第033号",
+        "WEB",
+        "漫画改"
       ],
       "sites": [],
       "episodes": []

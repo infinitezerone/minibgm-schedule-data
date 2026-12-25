@@ -2,9 +2,9 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2025,
   "season": "autumn",
-  "generatedAt": "2026-12-24T16:58:50.962Z",
-  "total": 146,
-  "mappedTotal": 146,
+  "generatedAt": "2026-12-25T02:07:07.248Z",
+  "total": 147,
+  "mappedTotal": 147,
   "items": [
     {
       "anilistId": 153800,
@@ -9396,6 +9396,29 @@
         "动作",
         "奇幻",
         "科幻"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 203146,
+      "bgmId": 474905,
+      "title": "あたしンちNEXT 第2期",
+      "titleCn": "我们这一家NEXT",
+      "countryOfOrigin": "JP",
+      "format": "ONA",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203146-6Zx7wl6hOEFH.png",
+      "airDate": "2025-11-20",
+      "ratingScore": 6.6,
+      "popularity": 89,
+      "totalEpisodes": 5,
+      "genres": [
+        "搞笑"
+      ],
+      "tags": [
+        "搞笑"
       ],
       "sites": [],
       "episodes": []
