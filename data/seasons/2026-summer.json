@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "summer",
-  "generatedAt": "2026-12-25T11:27:10.844Z",
+  "generatedAt": "2026-12-25T17:02:43.988Z",
   "total": 148,
   "mappedTotal": 148,
   "items": [
@@ -8138,15 +8138,15 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7b/6e/492481_JWdNk.jpg",
       "airDate": "2026-07-18",
       "ratingScore": 7.1,
-      "popularity": 1355,
+      "popularity": 1357,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "剧场版",
-        "奇幻",
         "2026",
+        "奇幻",
         "喜剧",
         "战斗",
         "原创",
@@ -8156,21 +8156,21 @@
         "动画电影",
         "牟正洋",
         "国漫",
-        "东方梦工厂",
         "动画片",
+        "东方梦工厂",
         "3D",
         "电影",
         "2026年",
         "2026年7月",
         "玄幻",
-        "小说改",
         "国产动画",
+        "小说改",
         "剧情",
         "8分",
         "国产动画电影",
         "8",
         "中国动画",
-        "BL"
+        "悬疑"
       ],
       "sites": [],
       "episodes": []
@@ -8848,7 +8848,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/ff/a7/555710_aI3a3.jpg",
       "airDate": "2026-08-14",
       "ratingScore": 5.2,
-      "popularity": 580,
+      "popularity": 579,
       "totalEpisodes": 12,
       "genres": [
         "国产动画"
@@ -8868,19 +8868,19 @@
         "推理",
         "续作",
         "腐",
-        "2026年",
         "超能力",
         "国创",
-        "国产动画",
+        "2026年",
         "A级",
         "异能",
-        "一坨狗屎",
         "2020-2029",
-        "7",
-        "绘梦动画",
-        "漫画改",
+        "国产动画",
+        "CMC",
         "Media",
-        "番"
+        "漫画改",
+        "7",
+        "番",
+        "一坨狗屎"
       ],
       "sites": [],
       "episodes": []
@@ -9503,6 +9503,42 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507530,
+      "title": "灵境行者",
+      "titleCn": "灵境行者",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/9b/2a/507530_yWUYo.jpg",
+      "airDate": "2026-09-03",
+      "ratingScore": 5.6,
+      "popularity": 187,
+      "totalEpisodes": 24,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "小说改",
+        "奇幻",
+        "国漫",
+        "2026年9月",
+        "3D",
+        "战斗",
+        "网文改",
+        "2026",
+        "WEB",
+        "幻维数码",
+        "平板观看",
+        "幻维",
+        "三",
+        "玄幻"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 198708,
       "bgmId": 506836,
       "title": "狐妖小红娘 黄风岭",
@@ -9525,42 +9561,6 @@
         "搞笑",
         "恋爱",
         "超自然"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507530,
-      "title": "灵境行者",
-      "titleCn": "灵境行者",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/9b/2a/507530_yWUYo.jpg",
-      "airDate": "2026-09-03",
-      "ratingScore": 5.6,
-      "popularity": 186,
-      "totalEpisodes": 24,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "小说改",
-        "奇幻",
-        "国漫",
-        "2026年9月",
-        "3D",
-        "战斗",
-        "网文改",
-        "2026",
-        "WEB",
-        "幻维数码",
-        "平板观看",
-        "幻维",
-        "三",
-        "玄幻"
       ],
       "sites": [],
       "episodes": []
