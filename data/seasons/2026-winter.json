@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "winter",
-  "generatedAt": "2026-12-26T10:54:18.542Z",
+  "generatedAt": "2026-12-26T16:01:56.212Z",
   "total": 132,
   "mappedTotal": 132,
   "items": [
@@ -9215,31 +9215,6 @@
       "episodes": []
     },
     {
-      "anilistId": 213928,
-      "bgmId": 491903,
-      "title": "寒夜灯柱",
-      "titleCn": null,
-      "countryOfOrigin": "CN",
-      "format": "MOVIE",
-      "status": "FINISHED",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b213928-524kEtgeNjM4.jpg",
-      "airDate": "2026-02-14",
-      "ratingScore": 6.1,
-      "popularity": 81,
-      "totalEpisodes": 1,
-      "genres": [
-        "剧情",
-        "科幻"
-      ],
-      "tags": [
-        "剧情",
-        "科幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 545972,
       "title": "喜羊羊与灰太狼之古古怪界有古怪",
@@ -9251,7 +9226,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/93/19/545972_2Mopb.jpg",
       "airDate": "2026-01-23",
       "ratingScore": 6.4,
-      "popularity": 81,
+      "popularity": 82,
       "totalEpisodes": 60,
       "genres": [
         "国产动画"
@@ -9277,6 +9252,31 @@
         "热血",
         "何英强",
         "黄俊铭"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 213928,
+      "bgmId": 491903,
+      "title": "寒夜灯柱",
+      "titleCn": null,
+      "countryOfOrigin": "CN",
+      "format": "MOVIE",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b213928-524kEtgeNjM4.jpg",
+      "airDate": "2026-02-14",
+      "ratingScore": 6.1,
+      "popularity": 81,
+      "totalEpisodes": 1,
+      "genres": [
+        "剧情",
+        "科幻"
+      ],
+      "tags": [
+        "剧情",
+        "科幻"
       ],
       "sites": [],
       "episodes": []

@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "summer",
-  "generatedAt": "2026-12-26T10:55:08.734Z",
+  "generatedAt": "2026-12-26T16:03:19.155Z",
   "total": 148,
   "mappedTotal": 148,
   "items": [
@@ -8138,7 +8138,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7b/6e/492481_JWdNk.jpg",
       "airDate": "2026-07-18",
       "ratingScore": 7.1,
-      "popularity": 1358,
+      "popularity": 1361,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -8156,8 +8156,8 @@
         "动画电影",
         "牟正洋",
         "国漫",
-        "东方梦工厂",
         "动画片",
+        "东方梦工厂",
         "3D",
         "电影",
         "2026年",
@@ -8170,7 +8170,7 @@
         "国产动画电影",
         "8",
         "中国动画",
-        "Pearl"
+        "TV"
       ],
       "sites": [],
       "episodes": []
@@ -8848,7 +8848,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/ff/a7/555710_aI3a3.jpg",
       "airDate": "2026-08-14",
       "ratingScore": 5.2,
-      "popularity": 580,
+      "popularity": 581,
       "totalEpisodes": 12,
       "genres": [
         "国产动画"
@@ -8871,16 +8871,16 @@
         "国创",
         "2026年",
         "超能力",
-        "重庆后生动画电影有限公司",
-        "2分",
-        "非常拉了",
-        "5分",
-        "绘梦动画",
-        "CMC",
+        "A级",
         "异能",
         "2020-2029",
-        "基",
-        "2026年8月"
+        "国产动画",
+        "CMC",
+        "Media",
+        "漫画改",
+        "7",
+        "番",
+        "一坨狗屎"
       ],
       "sites": [],
       "episodes": []
@@ -9503,6 +9503,42 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 507530,
+      "title": "灵境行者",
+      "titleCn": "灵境行者",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/9b/2a/507530_yWUYo.jpg",
+      "airDate": "2026-09-03",
+      "ratingScore": 5.6,
+      "popularity": 189,
+      "totalEpisodes": 24,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "小说改",
+        "奇幻",
+        "国漫",
+        "2026年9月",
+        "3D",
+        "战斗",
+        "网文改",
+        "2026",
+        "WEB",
+        "幻维数码",
+        "平板观看",
+        "幻维",
+        "三",
+        "玄幻"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 198708,
       "bgmId": 506836,
       "title": "狐妖小红娘 黄风岭",
@@ -9525,42 +9561,6 @@
         "搞笑",
         "恋爱",
         "超自然"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 507530,
-      "title": "灵境行者",
-      "titleCn": "灵境行者",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/9b/2a/507530_yWUYo.jpg",
-      "airDate": "2026-09-03",
-      "ratingScore": 5.6,
-      "popularity": 188,
-      "totalEpisodes": 24,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "奇幻",
-        "小说改",
-        "国漫",
-        "2026年9月",
-        "3D",
-        "战斗",
-        "网文改",
-        "WEB",
-        "2026",
-        "幻维数码",
-        "三",
-        "玄幻",
-        "平板观看",
-        "幻维"
       ],
       "sites": [],
       "episodes": []
@@ -9899,7 +9899,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/07/2d/552778_I4uFv.jpg",
       "airDate": "2026-08-16",
       "ratingScore": 3.8,
-      "popularity": 69,
+      "popularity": 70,
       "totalEpisodes": 16,
       "genres": [
         "国产动画"
@@ -9911,11 +9911,11 @@
         "小说改",
         "2026",
         "3D",
+        "WEB",
+        "民俗",
+        "异闻",
         "黑暗",
         "TV",
-        "WEB",
-        "异闻",
-        "民俗",
         "4",
         "网文改",
         "2026年8月"
@@ -9987,14 +9987,14 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/26/2c/507780_i0FZ0.jpg",
       "airDate": "2026-08-07",
       "ratingScore": 5.2,
-      "popularity": 36,
+      "popularity": 37,
       "totalEpisodes": 5,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "2026",
         "原创",
+        "2026",
         "奇幻",
         "寇司猫",
         "WEB",
@@ -10002,11 +10002,11 @@
         "中国风",
         "治愈",
         "2D",
-        "TV",
-        "治郁",
         "意识流",
+        "TV",
         "5",
-        "国漫"
+        "国漫",
+        "治郁"
       ],
       "sites": [],
       "episodes": []
