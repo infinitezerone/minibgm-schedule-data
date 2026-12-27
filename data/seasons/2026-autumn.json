@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-26T16:03:52.182Z",
+  "generatedAt": "2026-12-27T01:13:05.302Z",
   "total": 132,
   "mappedTotal": 132,
   "items": [
@@ -123,9 +123,10 @@
         "战争",
         "少年向",
         "恶魔",
+        "拟似家庭",
         "悲剧",
-        "精灵",
-        "拟似家庭"
+        "傲娇",
+        "旅行"
       ],
       "sites": [
         {
@@ -356,11 +357,11 @@
         "恋爱",
         "病娇",
         "猎奇/血腥",
-        "婚姻",
         "女性向",
-        "生存",
+        "婚姻",
         "历史",
-        "女主"
+        "女主",
+        "生存"
       ],
       "sites": [
         {
@@ -1212,7 +1213,11 @@
         "超自然",
         "少年向",
         "不良少年",
-        "男主"
+        "男主",
+        "悲剧",
+        "时间回溯",
+        "群像",
+        "都市奇幻"
       ],
       "sites": [
         {
@@ -3569,7 +3574,8 @@
         "科幻",
         "悲剧",
         "女主",
-        "反英雄"
+        "反英雄",
+        "都市奇幻"
       ],
       "sites": [
         {
@@ -3686,17 +3692,18 @@
         "科幻",
         "日常",
         "超自然",
+        "外星人",
         "拟似家庭",
         "吸血鬼",
         "女主",
-        "外星人",
         "魔物娘",
         "游戏",
         "末日废土",
+        "虚拟世界",
         "大逃杀",
         "生存",
-        "虚拟世界",
         "猎奇/血腥",
+        "兽耳",
         "同居"
       ],
       "sites": [],
@@ -5090,7 +5097,7 @@
       "titleCn": "恐怖收集者",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
       "airDate": "2026-10-10",
@@ -6267,11 +6274,11 @@
         "偶像",
         "少儿向",
         "校园",
+        "家庭",
         "女主",
         "青春成长",
         "都市奇幻",
-        "外星人",
-        "家庭"
+        "外星人"
       ],
       "sites": [],
       "episodes": []
@@ -6521,7 +6528,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.5,
-      "popularity": 399,
+      "popularity": 401,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6534,26 +6541,26 @@
         "国创",
         "2027年1月",
         "悬疑",
+        "国产动画",
         "WEB",
         "TV",
-        "国产动画",
         "国漫",
         "黑岩网络",
         "异世界",
-        "克苏鲁",
-        "2026",
         "狐尾的笔",
         "3D",
-        "战斗",
-        "2027",
-        "企鹅影视",
+        "2026",
+        "克苏鲁",
+        "民俗",
         "未定档",
-        "2025年12月",
-        "六",
-        "电视动画",
-        "剧场版",
+        "战斗",
         "惊悚",
-        "民俗"
+        "2027",
+        "电视动画",
+        "2025年12月",
+        "2027年",
+        "剧场版",
+        "六"
       ],
       "sites": [],
       "episodes": []
@@ -7252,7 +7259,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 7.3,
-      "popularity": 83,
+      "popularity": 85,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7262,18 +7269,25 @@
         "小说改",
         "短片",
         "WEB",
-        "万维猫动画",
         "2027年1月",
+        "万维猫动画",
         "刘慈欣",
         "原力动画",
+        "2026",
+        "短片集",
         "3D",
+        "社会",
+        "国漫",
+        "国创",
+        "奇幻",
+        "动画剧集",
+        "三体",
+        "三",
+        "原创",
+        "3dcg",
         "王裕仁",
         "Co-authors",
-        "国创",
-        "短片集",
-        "奇幻",
-        "三",
-        "三体"
+        "剧情"
       ],
       "sites": [],
       "episodes": []
@@ -7310,7 +7324,7 @@
       "titleCn": null,
       "countryOfOrigin": "JP",
       "format": "TV_SHORT",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
       "airDate": "2026-10-04",
@@ -7599,7 +7613,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_Kc3Ox.jpg",
       "airDate": "2026-12-28",
       "ratingScore": 0,
-      "popularity": 19,
+      "popularity": 20,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
