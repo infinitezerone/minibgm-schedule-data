@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2026-12-27T01:09:48.646Z",
+  "generatedAt": "2026-12-27T11:00:43.123Z",
   "window": {
-    "from": 1796519293,
-    "to": 1803517693
+    "from": 1796554743,
+    "to": 1803553143
   },
   "items": [
     {
@@ -432,10 +432,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 2861,
-          "t": 1796549400
-        },
-        {
           "n": 2862,
           "t": 1797154200
         },
@@ -492,7 +488,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
       "airDate": "2005-04-15",
       "ratingScore": 7.8,
-      "popularity": 8253,
+      "popularity": 8262,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -625,7 +621,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
       "airDate": "2019-05-04",
       "ratingScore": 7.9,
-      "popularity": 15031,
+      "popularity": 15035,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -678,10 +674,6 @@
       "startMonth": 5,
       "episodes": [
         {
-          "n": 395,
-          "t": 1796547600
-        },
-        {
           "n": 396,
           "t": 1797152400
         },
@@ -706,7 +698,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
       "airDate": "2026-10-07",
       "ratingScore": 7,
-      "popularity": 29218,
+      "popularity": 29256,
       "totalEpisodes": 13,
       "genres": [
         "搞笑",
@@ -853,7 +845,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg",
       "airDate": "2023-04-14",
       "ratingScore": 7.3,
-      "popularity": 25475,
+      "popularity": 25486,
       "totalEpisodes": 162,
       "genres": [
         "动作",
@@ -958,7 +950,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
       "airDate": "2026-10-07",
       "ratingScore": 7.6,
-      "popularity": 61942,
+      "popularity": 62060,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1069,7 +1061,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
       "airDate": "2026-10-05",
       "ratingScore": 6.7,
-      "popularity": 8585,
+      "popularity": 8602,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1206,7 +1198,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161680-NjggzN5hw0UL.jpg",
       "airDate": "2023-07-01",
       "ratingScore": 6.8,
-      "popularity": 2177,
+      "popularity": 2180,
       "totalEpisodes": 0,
       "genres": [
         "里番",
@@ -1243,7 +1235,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png",
       "airDate": "2023-10-06",
       "ratingScore": 6.6,
-      "popularity": 5153,
+      "popularity": 5157,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -1351,7 +1343,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169579-KxMH0iq7jlPr.png",
       "airDate": "2027-01-13",
       "ratingScore": 0,
-      "popularity": 36202,
+      "popularity": 36523,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -1442,7 +1434,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "airDate": "2026-10-03",
       "ratingScore": 7.1,
-      "popularity": 33501,
+      "popularity": 33667,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -1462,10 +1454,10 @@
         "异世界",
         "男主",
         "校园",
-        "恶搞/梗番",
-        "精灵",
+        "天使",
         "地下城",
-        "天使"
+        "精灵",
+        "恶搞/梗番"
       ],
       "sites": [
         {
@@ -1580,7 +1572,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171630-JDUHqR6V2prg.jpg",
       "airDate": "2027-02-01",
       "ratingScore": 0,
-      "popularity": 36189,
+      "popularity": 36439,
       "totalEpisodes": 7,
       "genres": [
         "冒险"
@@ -1640,7 +1632,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 7.1,
-      "popularity": 41416,
+      "popularity": 41606,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1757,7 +1749,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-swSZ8tepzbOw.jpg",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 325,
+      "popularity": 327,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -1832,7 +1824,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 4900,
+      "popularity": 4989,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -1847,8 +1839,8 @@
         "惊悚",
         "丧尸",
         "男主",
-        "末日废土",
-        "青年向"
+        "青年向",
+        "末日废土"
       ],
       "sites": [
         {
@@ -1937,7 +1929,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176314-lpvca6vjmkeO.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 7.2,
-      "popularity": 18530,
+      "popularity": 18585,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -1950,8 +1942,8 @@
         "魔法少女",
         "都市奇幻",
         "军事",
-        "男主",
-        "病娇"
+        "病娇",
+        "男主"
       ],
       "sites": [
         {
@@ -2069,7 +2061,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 52411,
+      "popularity": 52801,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -2083,8 +2075,8 @@
         "无口/三无",
         "恶搞/梗番",
         "男主",
-        "少年向",
-        "校园"
+        "校园",
+        "少年向"
       ],
       "sites": [
         {
@@ -2156,8 +2148,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
       "airDate": "2026-10-02",
-      "ratingScore": 7.7,
-      "popularity": 44984,
+      "ratingScore": 7.6,
+      "popularity": 45167,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -2247,7 +2239,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 7,
-      "popularity": 13696,
+      "popularity": 13712,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -2415,7 +2407,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg",
       "airDate": "2026-10-13",
       "ratingScore": 5.5,
-      "popularity": 4082,
+      "popularity": 4093,
       "totalEpisodes": 11,
       "genres": [
         "机战",
@@ -2545,7 +2537,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
       "airDate": "2026-07-02",
       "ratingScore": 6.9,
-      "popularity": 84671,
+      "popularity": 84940,
       "totalEpisodes": 26,
       "genres": [
         "动作",
@@ -2554,8 +2546,8 @@
       "tags": [
         "动作",
         "奇幻",
-        "异世界",
         "男主",
+        "异世界",
         "转生",
         "地下城",
         "剑术",
@@ -2698,7 +2690,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
       "airDate": "2026-10-05",
       "ratingScore": 7.5,
-      "popularity": 26096,
+      "popularity": 26202,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -2786,7 +2778,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181951-jTcWy5CUkS7L.jpg",
       "airDate": "2027-01-13",
       "ratingScore": 0,
-      "popularity": 20903,
+      "popularity": 21045,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -2800,8 +2792,8 @@
         "年龄差",
         "男主",
         "历史",
-        "兽耳",
         "旅行",
+        "兽耳",
         "女主",
         "神明"
       ],
@@ -2876,7 +2868,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
       "airDate": "2026-04-04",
       "ratingScore": 6.8,
-      "popularity": 1904,
+      "popularity": 1908,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -3038,7 +3030,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183960-Hgd9AMxsOyPa.jpg",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 9612,
+      "popularity": 9735,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -3051,10 +3043,10 @@
         "奇幻",
         "少年向",
         "男主",
-        "反英雄",
-        "异世界",
+        "桌游",
         "地下城",
-        "桌游"
+        "反英雄",
+        "异世界"
       ],
       "sites": [
         {
@@ -3133,7 +3125,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg",
       "airDate": "2025-04-05",
       "ratingScore": 7.3,
-      "popularity": 3468,
+      "popularity": 3471,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -3253,7 +3245,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-hAEKGqiaUF2N.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 2605,
+      "popularity": 2663,
       "totalEpisodes": 0,
       "genres": [],
       "tags": [],
@@ -3312,7 +3304,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185699-LBNuYhvjYoHB.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 1350,
+      "popularity": 1358,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -3398,7 +3390,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
       "airDate": "2026-09-26",
       "ratingScore": 7.2,
-      "popularity": 35925,
+      "popularity": 36031,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -3520,7 +3512,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.9,
-      "popularity": 37991,
+      "popularity": 38147,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -3663,7 +3655,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg",
       "airDate": "2027-01-03",
       "ratingScore": 0,
-      "popularity": 12112,
+      "popularity": 12340,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -3765,8 +3757,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
       "airDate": "2026-10-09",
-      "ratingScore": 7,
-      "popularity": 20681,
+      "ratingScore": 7.1,
+      "popularity": 20862,
       "totalEpisodes": 11,
       "genres": [
         "动作",
@@ -3889,7 +3881,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 47591,
+      "popularity": 48149,
       "totalEpisodes": 12,
       "genres": [
         "音乐",
@@ -3963,7 +3955,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187303-WjiSJzIFrNff.jpg",
       "airDate": "2027-01-11",
       "ratingScore": 0,
-      "popularity": 4982,
+      "popularity": 5072,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -4057,7 +4049,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg",
       "airDate": "2026-10-06",
       "ratingScore": 5.7,
-      "popularity": 8808,
+      "popularity": 8829,
       "totalEpisodes": 23,
       "genres": [
         "动作",
@@ -4227,7 +4219,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 7,
-      "popularity": 24108,
+      "popularity": 24218,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -4363,7 +4355,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
       "airDate": "2026-10-06",
       "ratingScore": 5.3,
-      "popularity": 2264,
+      "popularity": 2267,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -4477,7 +4469,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188546-D7i6uOvfGD9p.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 2686,
+      "popularity": 2748,
       "totalEpisodes": 0,
       "genres": [
         "恋爱",
@@ -4640,7 +4632,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188892-Ri32v0CZDL3z.png",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 12037,
+      "popularity": 12134,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -4649,8 +4641,8 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "傲娇",
         "三角恋",
+        "傲娇",
         "校园",
         "男主"
       ],
@@ -4735,7 +4727,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 5821,
+      "popularity": 5859,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -4821,11 +4813,11 @@
       "titleCn": "青之箱 第二季",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 8.3,
-      "popularity": 59698,
+      "popularity": 59863,
       "totalEpisodes": 12,
       "genres": [
         "恋爱",
@@ -4924,10 +4916,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 9,
-          "t": 1796542200
-        },
-        {
           "n": 10,
           "t": 1797147000
         },
@@ -4952,7 +4940,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189323-gHXhqIOBUY8F.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 47050,
+      "popularity": 47332,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -5057,8 +5045,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "airDate": "2026-10-03",
-      "ratingScore": 7.6,
-      "popularity": 68632,
+      "ratingScore": 7.8,
+      "popularity": 69492,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -5073,8 +5061,8 @@
         "搞笑滑稽",
         "校园",
         "男主",
-        "女主",
         "群像",
+        "女主",
         "少年向"
       ],
       "sites": [
@@ -5190,7 +5178,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 8.4,
-      "popularity": 32255,
+      "popularity": 32345,
       "totalEpisodes": 12,
       "genres": [
         "运动"
@@ -5303,10 +5291,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 10,
-          "t": 1796544000
-        },
-        {
           "n": 11,
           "t": 1797148800
         },
@@ -5327,7 +5311,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 4788,
+      "popularity": 4874,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -5344,8 +5328,8 @@
         "限制级",
         "奇幻",
         "恋爱",
-        "异世界",
-        "少年向"
+        "少年向",
+        "异世界"
       ],
       "sites": [
         {
@@ -5436,7 +5420,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 5.6,
-      "popularity": 650,
+      "popularity": 653,
       "totalEpisodes": 26,
       "genres": [
         "搞笑"
@@ -5526,7 +5510,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 8.4,
-      "popularity": 128513,
+      "popularity": 128909,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -5634,8 +5618,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
       "airDate": "2026-10-10",
-      "ratingScore": 6.8,
-      "popularity": 21797,
+      "ratingScore": 6.9,
+      "popularity": 22106,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -5779,7 +5763,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 8.8,
-      "popularity": 123997,
+      "popularity": 124621,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -5920,7 +5904,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx196333-HRmwgn8j8tvi.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 12342,
+      "popularity": 12557,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -6000,7 +5984,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197095-DkwWaBqiNTlY.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 5304,
+      "popularity": 5440,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -6087,7 +6071,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-MS9mvIPyFC0j.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 9182,
+      "popularity": 9348,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -6162,7 +6146,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197620-COEsbB1otIdR.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 27897,
+      "popularity": 28303,
       "totalEpisodes": 8,
       "genres": [
         "动作",
@@ -6257,7 +6241,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
       "airDate": "2026-10-13",
       "ratingScore": 7.8,
-      "popularity": 19700,
+      "popularity": 19759,
       "totalEpisodes": 11,
       "genres": [
         "搞笑",
@@ -6396,7 +6380,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198728-vuqIf9HHt6s7.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 4609,
+      "popularity": 4695,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -6488,8 +6472,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199007-8R1HsnflnHJE.jpg",
       "airDate": "2026-10-03",
-      "ratingScore": 5.8,
-      "popularity": 13905,
+      "ratingScore": 6.1,
+      "popularity": 14108,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -6609,7 +6593,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199068-2afNaytl50Ko.png",
       "airDate": "2026-09-30",
       "ratingScore": 6.4,
-      "popularity": 1802,
+      "popularity": 1806,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -6714,7 +6698,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199426-0nBgTV9BrcJn.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.5,
-      "popularity": 4371,
+      "popularity": 4381,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -6840,7 +6824,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199590-bqlV0VQajBkN.jpg",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 4328,
+      "popularity": 4421,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -6851,8 +6835,8 @@
         "剧情",
         "奇幻",
         "恋爱",
-        "少女向",
         "女主",
+        "少女向",
         "校园"
       ],
       "sites": [
@@ -6940,7 +6924,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
       "airDate": "2026-10-08",
       "ratingScore": 6.4,
-      "popularity": 5028,
+      "popularity": 5048,
       "totalEpisodes": 12,
       "genres": [
         "日常"
@@ -7071,8 +7055,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200294-E6KIgkFaJOfG.jpg",
       "airDate": "2026-10-06",
-      "ratingScore": 6.8,
-      "popularity": 8898,
+      "ratingScore": 6.9,
+      "popularity": 8926,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -7203,7 +7187,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
       "airDate": "2026-10-04",
       "ratingScore": 6.8,
-      "popularity": 17723,
+      "popularity": 17786,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -7316,7 +7300,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200578-F1U6GNXA0p3l.png",
       "airDate": "2026-01-07",
       "ratingScore": 0,
-      "popularity": 8146,
+      "popularity": 8309,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -7331,9 +7315,9 @@
         "限制级",
         "悬疑",
         "恋爱",
-        "少年向",
         "年龄差",
-        "侦探"
+        "侦探",
+        "少年向"
       ],
       "sites": [
         {
@@ -7411,8 +7395,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202079-nwBpDUms0Bab.png",
       "airDate": "2026-10-04",
-      "ratingScore": 6.5,
-      "popularity": 7394,
+      "ratingScore": 6.6,
+      "popularity": 7417,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -7506,7 +7490,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 6.3,
-      "popularity": 34840,
+      "popularity": 34998,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -7607,7 +7591,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 7.6,
-      "popularity": 4600,
+      "popularity": 4724,
       "totalEpisodes": 8,
       "genres": [
         "冒险",
@@ -7688,7 +7672,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 6656,
+      "popularity": 6835,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -7699,8 +7683,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "转生",
-        "精灵"
+        "精灵",
+        "转生"
       ],
       "sites": [
         {
@@ -7775,7 +7759,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202564-gueNtbyEJWfm.jpg",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 19954,
+      "popularity": 20200,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -7787,8 +7771,8 @@
         "限制级",
         "恋爱",
         "御宅文化",
-        "绘画/创作",
         "青年向",
+        "绘画/创作",
         "校园"
       ],
       "sites": [
@@ -7856,7 +7840,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
       "airDate": "2026-01-31",
       "ratingScore": 7.7,
-      "popularity": 7278,
+      "popularity": 7288,
       "totalEpisodes": 51,
       "genres": [
         "魔法少女",
@@ -7868,14 +7852,14 @@
         "女主",
         "少儿向",
         "侦探",
-        "魔女",
         "都市奇幻",
+        "魔女",
         "时间回溯",
         "校园",
         "反英雄",
-        "弓道",
+        "警察",
         "百合",
-        "警察"
+        "弓道"
       ],
       "sites": [
         {
@@ -7955,19 +7939,19 @@
         },
         {
           "n": 48,
-          "t": 1798932600
-        },
-        {
-          "n": 49,
           "t": 1799537400
         },
         {
-          "n": 50,
+          "n": 49,
           "t": 1800142200
         },
         {
-          "n": 51,
+          "n": 50,
           "t": 1800747000
+        },
+        {
+          "n": 51,
+          "t": 1801351800
         }
       ]
     },
@@ -7982,7 +7966,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203116-d21HYBfgobvp.png",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 1495,
+      "popularity": 1519,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -8051,7 +8035,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203141-g8Yi5csVnER2.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 630,
+      "popularity": 633,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -8105,7 +8089,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
       "airDate": "2026-11-05",
       "ratingScore": 5.2,
-      "popularity": 16038,
+      "popularity": 16210,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -8191,7 +8175,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
       "airDate": "2026-10-10",
       "ratingScore": 5.2,
-      "popularity": 8465,
+      "popularity": 8555,
       "totalEpisodes": 12,
       "genres": [
         "恐怖",
@@ -8283,7 +8267,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg",
       "airDate": "2026-07-03",
       "ratingScore": 7.2,
-      "popularity": 15291,
+      "popularity": 15333,
       "totalEpisodes": 24,
       "genres": [
         "搞笑",
@@ -8405,7 +8389,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 6.9,
-      "popularity": 28109,
+      "popularity": 28193,
       "totalEpisodes": 10,
       "genres": [
         "动作",
@@ -8523,7 +8507,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204269-fTR4iyVjTHiC.png",
       "airDate": "2026-04-11",
       "ratingScore": 7.7,
-      "popularity": 718,
+      "popularity": 720,
       "totalEpisodes": 72,
       "genres": [
         "日常"
@@ -8610,7 +8594,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204363-MtBgHE8uhEpJ.jpg",
       "airDate": "2027-01-18",
       "ratingScore": 0,
-      "popularity": 37134,
+      "popularity": 37423,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -8695,7 +8679,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 7.7,
-      "popularity": 29789,
+      "popularity": 29868,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -8807,7 +8791,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204579-2MZs9F70Fp2M.png",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 17657,
+      "popularity": 17918,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -8899,7 +8883,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
       "airDate": "2026-10-02",
       "ratingScore": 7.2,
-      "popularity": 26099,
+      "popularity": 26154,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -9127,7 +9111,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 22972,
+      "popularity": 23217,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -9205,7 +9189,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205130-oasZ91IQMhMN.jpg",
       "airDate": "2026-01-07",
       "ratingScore": 0,
-      "popularity": 9243,
+      "popularity": 9379,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -9312,7 +9296,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205430-IHRAUif90fki.png",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 3582,
+      "popularity": 3691,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -9323,8 +9307,8 @@
         "冒险",
         "搞笑",
         "奇幻",
-        "美食料理",
-        "家庭"
+        "家庭",
+        "美食料理"
       ],
       "sites": [
         {
@@ -9389,7 +9373,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
       "airDate": "2026-10-11",
       "ratingScore": 6.5,
-      "popularity": 32410,
+      "popularity": 32574,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -9513,7 +9497,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "airDate": "2026-10-09",
       "ratingScore": 7.7,
-      "popularity": 73249,
+      "popularity": 73926,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -9666,7 +9650,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png",
       "airDate": "2026-10-01",
       "ratingScore": 6.9,
-      "popularity": 22738,
+      "popularity": 22784,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -9800,7 +9784,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206523-2IaJCk4R7i63.jpg",
       "airDate": "2026-04-05",
       "ratingScore": 6.2,
-      "popularity": 894,
+      "popularity": 895,
       "totalEpisodes": 0,
       "genres": [
         "音乐"
@@ -9930,7 +9914,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206774-gXVdrySlLY6y.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 5.3,
-      "popularity": 9171,
+      "popularity": 9183,
       "totalEpisodes": 8,
       "genres": [
         "限制级",
@@ -10008,7 +9992,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206798-l3AEHqEbKlUi.png",
       "airDate": "2027-01-03",
       "ratingScore": 0,
-      "popularity": 4888,
+      "popularity": 5021,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -10024,10 +10008,10 @@
         "同居",
         "年龄差",
         "搞笑滑稽",
-        "剑术",
         "傲娇",
+        "女主",
         "男主",
-        "女主"
+        "剑术"
       ],
       "sites": [
         {
@@ -10098,7 +10082,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
       "airDate": "2026-10-11",
       "ratingScore": 8,
-      "popularity": 35960,
+      "popularity": 36027,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -10230,7 +10214,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "airDate": "2026-10-06",
       "ratingScore": 7.4,
-      "popularity": 39159,
+      "popularity": 39302,
       "totalEpisodes": 25,
       "genres": [
         "动作",
@@ -10240,8 +10224,8 @@
         "动作",
         "奇幻",
         "女主",
-        "转生",
         "武术格斗",
+        "转生",
         "校园"
       ],
       "sites": [
@@ -10387,7 +10371,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 7.9,
-      "popularity": 44015,
+      "popularity": 44248,
       "totalEpisodes": 12,
       "genres": [
         "奇幻",
@@ -10512,7 +10496,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207251-1opGPW7xVHQ8.jpg",
       "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 7747,
+      "popularity": 7849,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -10521,9 +10505,9 @@
       "tags": [
         "动作",
         "搞笑",
-        "群像",
         "男主",
         "少年向",
+        "群像",
         "黑手党"
       ],
       "sites": [
@@ -10601,7 +10585,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 2695,
+      "popularity": 2768,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -10704,7 +10688,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "airDate": "2026-10-06",
       "ratingScore": 7.4,
-      "popularity": 66931,
+      "popularity": 67336,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -10722,8 +10706,8 @@
         "男主",
         "都市奇幻",
         "恶搞/梗番",
-        "少年向",
         "剑术",
+        "少年向",
         "不良少年"
       ],
       "sites": [
@@ -10863,7 +10847,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 5576,
+      "popularity": 5700,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -10956,7 +10940,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207809-cpS7CAyjN7iP.jpg",
       "airDate": "2026-07-07",
       "ratingScore": 6.1,
-      "popularity": 12779,
+      "popularity": 12786,
       "totalEpisodes": 24,
       "genres": [
         "动作",
@@ -11086,7 +11070,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.6,
-      "popularity": 37440,
+      "popularity": 37548,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -11199,7 +11183,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208766-FIvJRb63ztBJ.jpg",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 10686,
+      "popularity": 10893,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -11290,7 +11274,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209032-R0gP5IFdk7Vd.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 7.1,
-      "popularity": 1662,
+      "popularity": 1663,
       "totalEpisodes": 12,
       "genres": [
         "魔法少女",
@@ -11406,7 +11390,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 6.6,
-      "popularity": 29208,
+      "popularity": 29313,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -11551,7 +11535,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209221-QBpwh553rVNr.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 3939,
+      "popularity": 4006,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -11562,8 +11546,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "异世界",
-        "转生"
+        "转生",
+        "异世界"
       ],
       "sites": [
         {
@@ -11652,7 +11636,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209224-Q3pJqC9NA66l.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 2709,
+      "popularity": 2794,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -11756,7 +11740,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 7.2,
-      "popularity": 7225,
+      "popularity": 7240,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -11908,7 +11892,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209499-S0sWFrCpft85.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.5,
-      "popularity": 11407,
+      "popularity": 11436,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -11918,7 +11902,8 @@
         "动作",
         "科幻",
         "反乌托邦",
-        "肉体恐怖"
+        "肉体恐怖",
+        "少年向"
       ],
       "sites": [
         {
@@ -12007,7 +11992,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
       "airDate": "2026-10-06",
       "ratingScore": 6.6,
-      "popularity": 28479,
+      "popularity": 28566,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -12016,9 +12001,9 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "校园",
+        "美食料理",
         "三角恋",
-        "美食料理"
+        "校园"
       ],
       "sites": [
         {
@@ -12131,7 +12116,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209562-kQQbTKDuql9p.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 5.5,
-      "popularity": 5668,
+      "popularity": 5674,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -12258,7 +12243,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209709-Wz8BKL1fm5MC.png",
       "airDate": "2026-10-03",
       "ratingScore": 6.1,
-      "popularity": 388,
+      "popularity": 389,
       "totalEpisodes": 0,
       "genres": [],
       "tags": [
@@ -12317,7 +12302,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 7.9,
-      "popularity": 21021,
+      "popularity": 21099,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -12400,7 +12385,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209980-CTTwiweBKBS2.png",
       "airDate": "2027-01-12",
       "ratingScore": 0,
-      "popularity": 16801,
+      "popularity": 17032,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -12503,7 +12488,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 1783,
+      "popularity": 1806,
       "totalEpisodes": 7,
       "genres": [
         "音乐",
@@ -12576,7 +12561,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210199-THddm86dG5PI.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 5787,
+      "popularity": 5836,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -12654,7 +12639,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211070-tyvpjqxP1ctx.png",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 2557,
+      "popularity": 2608,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -12738,7 +12723,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211258-fVTbozNEWTJ1.jpg",
       "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 3339,
+      "popularity": 3457,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -12837,7 +12822,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 7.2,
-      "popularity": 29204,
+      "popularity": 29385,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -12850,8 +12835,9 @@
         "奇幻",
         "虚拟世界",
         "旅行",
+        "女主",
         "恶搞/梗番",
-        "女主"
+        "少年向"
       ],
       "sites": [
         {
@@ -12969,7 +12955,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211877-yWQ2r7XmWvG6.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 4.7,
-      "popularity": 16964,
+      "popularity": 17060,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -13078,7 +13064,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
       "airDate": "2026-10-01",
       "ratingScore": 6.8,
-      "popularity": 2862,
+      "popularity": 2870,
       "totalEpisodes": 12,
       "genres": [
         "奇幻",
@@ -13233,8 +13219,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
       "airDate": "2026-10-08",
-      "ratingScore": 6.5,
-      "popularity": 27924,
+      "ratingScore": 6.4,
+      "popularity": 28055,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -13366,7 +13352,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
       "airDate": "2026-10-03",
       "ratingScore": 7.3,
-      "popularity": 8992,
+      "popularity": 9079,
       "totalEpisodes": 20,
       "genres": [
         "剧情",
@@ -13477,7 +13463,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 8,
-      "popularity": 98017,
+      "popularity": 98570,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -13598,7 +13584,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213052-RzCXgG576ilW.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 5780,
+      "popularity": 5872,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -13678,7 +13664,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213068-aFSedkY5bQ4m.png",
       "airDate": "2026-10-07",
       "ratingScore": 5,
-      "popularity": 4209,
+      "popularity": 4218,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -13801,7 +13787,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213298-ymB1Sw0yDZ0Y.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 5.2,
-      "popularity": 206,
+      "popularity": 207,
       "totalEpisodes": 0,
       "genres": [],
       "tags": [
@@ -13898,7 +13884,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213360-xNEWCLeQkXkI.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 9463,
+      "popularity": 9567,
       "totalEpisodes": 0,
       "genres": [
         "剧情"
@@ -13987,7 +13973,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
       "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 5549,
+      "popularity": 5653,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14088,15 +14074,15 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-VzyfUSSa1eTx.png",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 1234,
+      "popularity": 1263,
       "totalEpisodes": 0,
       "genres": [
         "日常"
       ],
       "tags": [
         "日常",
-        "旅行",
         "美食料理",
+        "旅行",
         "女主"
       ],
       "sites": [
@@ -14178,11 +14164,11 @@
       "titleCn": "钻石王牌 act2 第二季 第2部分",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png",
       "airDate": "2026-10-11",
-      "ratingScore": 8.7,
-      "popularity": 5637,
+      "ratingScore": 8.6,
+      "popularity": 5652,
       "totalEpisodes": 12,
       "genres": [
         "运动"
@@ -14256,10 +14242,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 9,
-          "t": 1796545800
-        },
-        {
           "n": 10,
           "t": 1797150600
         },
@@ -14284,7 +14266,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213752-YfDpYySkg9ZM.jpg",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 19336,
+      "popularity": 19520,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14383,7 +14365,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "airDate": "2026-10-01",
       "ratingScore": 8.6,
-      "popularity": 49647,
+      "popularity": 50157,
       "totalEpisodes": 13,
       "genres": [
         "搞笑",
@@ -14398,10 +14380,10 @@
         "日常",
         "校园",
         "少女向",
-        "女主",
         "三角恋",
-        "男主",
+        "女主",
         "青春成长",
+        "男主",
         "群像",
         "无口/三无"
       ],
@@ -14488,7 +14470,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213877-Qw4fKRit5DP3.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 6919,
+      "popularity": 7028,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14499,8 +14481,8 @@
         "动作",
         "搞笑",
         "超自然",
-        "猎奇/血腥",
         "反英雄",
+        "猎奇/血腥",
         "女主",
         "警察",
         "侦探",
@@ -14596,7 +14578,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214049-8lsk5vf0XIdu.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 3010,
+      "popularity": 3089,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -14697,7 +14679,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214055-TiRmRTuElSJb.jpg",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 2999,
+      "popularity": 3089,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14798,7 +14780,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214443-0xrurj3XnjFD.png",
       "airDate": "2026-10-01",
       "ratingScore": 6.5,
-      "popularity": 385,
+      "popularity": 393,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -14828,7 +14810,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214461-CDL87KmAgfe8.png",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 2913,
+      "popularity": 3004,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -14911,7 +14893,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214537-iwCVAJaviFw2.png",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 382,
+      "popularity": 394,
       "totalEpisodes": 0,
       "genres": [],
       "tags": [
@@ -14972,7 +14954,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
       "airDate": "2026-10-05",
       "ratingScore": 5.4,
-      "popularity": 190,
+      "popularity": 191,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -15084,8 +15066,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png",
       "airDate": "2026-09-04",
-      "ratingScore": 5.9,
-      "popularity": 2170,
+      "ratingScore": 6,
+      "popularity": 2218,
       "totalEpisodes": 14,
       "genres": [
         "搞笑",
@@ -15165,7 +15147,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214969-ODQE9OC4V2G6.jpg",
       "airDate": "2027-01-11",
       "ratingScore": 0,
-      "popularity": 2506,
+      "popularity": 2574,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -15257,7 +15239,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215527-OggEWJJVg8pI.png",
       "airDate": "2026-12-01",
       "ratingScore": 9.3,
-      "popularity": 358,
+      "popularity": 364,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -15287,7 +15269,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215695-yMA5eRI5lz9f.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 280,
+      "popularity": 281,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -15342,7 +15324,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png",
       "airDate": "2026-09-27",
       "ratingScore": 7.5,
-      "popularity": 3454,
+      "popularity": 3462,
       "totalEpisodes": 26,
       "genres": [
         "搞笑",
@@ -15429,7 +15411,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215989-jXzvgQ6QVAhj.png",
       "airDate": "2026-11-01",
       "ratingScore": 6.5,
-      "popularity": 393,
+      "popularity": 398,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -15459,7 +15441,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216404-FnJwb9h3Bn0Y.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 906,
+      "popularity": 935,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -15518,7 +15500,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 6.2,
-      "popularity": 2178,
+      "popularity": 2181,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -15660,8 +15642,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png",
       "airDate": "2026-12-01",
-      "ratingScore": 5.2,
-      "popularity": 300,
+      "ratingScore": 5.3,
+      "popularity": 309,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -15695,7 +15677,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-ZgSowlLTtu3G.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 14106,
+      "popularity": 14398,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -15790,7 +15772,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216858-NzPvwHTaYzID.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 159,
+      "popularity": 162,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -15941,7 +15923,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 6,
-      "popularity": 6535,
+      "popularity": 6565,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -16037,7 +16019,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217008-F5nigq5dj2hI.png",
       "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 585,
+      "popularity": 592,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -16116,8 +16098,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217009-jcuGzZxbNDQo.png",
       "airDate": "2026-12-01",
-      "ratingScore": 7,
-      "popularity": 418,
+      "ratingScore": 6.4,
+      "popularity": 430,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -16147,7 +16129,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 3801,
+      "popularity": 3871,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -16218,7 +16200,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217070-Muh7Kjw4RQsi.jpg",
       "airDate": "2026-01-10",
       "ratingScore": 0,
-      "popularity": 14511,
+      "popularity": 14693,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -16328,7 +16310,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217433-FMRlzJZ64Yzw.jpg",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 2013,
+      "popularity": 2072,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -16408,7 +16390,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217458-4UzRLv5prn2x.png",
       "airDate": "2026-12-01",
       "ratingScore": 10,
-      "popularity": 228,
+      "popularity": 232,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -16440,7 +16422,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217459-Ndh8043V6SLZ.png",
       "airDate": "2026-12-01",
       "ratingScore": 10,
-      "popularity": 258,
+      "popularity": 262,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -16526,8 +16508,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
       "airDate": "2026-10-03",
-      "ratingScore": 5.2,
-      "popularity": 71,
+      "ratingScore": 5.4,
+      "popularity": 74,
       "totalEpisodes": 12,
       "genres": [
         "日常"
@@ -16592,7 +16574,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217941-mKLQabW8POTj.png",
       "airDate": "2026-12-01",
       "ratingScore": 5.3,
-      "popularity": 242,
+      "popularity": 247,
       "totalEpisodes": 2,
       "genres": [
         "里番"
@@ -16626,7 +16608,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 4.7,
-      "popularity": 156,
+      "popularity": 158,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -16737,7 +16719,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg",
       "airDate": "2026-12-01",
       "ratingScore": 7.3,
-      "popularity": 9217,
+      "popularity": 9270,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -16771,8 +16753,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png",
       "airDate": "2026-10-01",
-      "ratingScore": 6.9,
-      "popularity": 835,
+      "ratingScore": 6.8,
+      "popularity": 840,
       "totalEpisodes": 12,
       "genres": [
         "搞笑"
@@ -16810,7 +16792,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218771-E2UxDYr3N8f8.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 243,
+      "popularity": 253,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -16840,7 +16822,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218798-evEmz6NgJ29K.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 356,
+      "popularity": 371,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -16871,8 +16853,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218931-m9AdKoWInuM5.png",
       "airDate": "2026-12-01",
-      "ratingScore": 5.7,
-      "popularity": 241,
+      "ratingScore": 6.3,
+      "popularity": 256,
       "totalEpisodes": 2,
       "genres": [
         "里番"
@@ -16906,7 +16888,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
       "airDate": "2026-10-09",
       "ratingScore": 6.5,
-      "popularity": 545,
+      "popularity": 555,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -16915,8 +16897,8 @@
       "tags": [
         "搞笑",
         "恋爱",
-        "女主",
-        "历史"
+        "历史",
+        "女主"
       ],
       "sites": [
         {
@@ -17111,7 +17093,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219080-PKzQ2EgMi9c8.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 382,
+      "popularity": 389,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -17141,7 +17123,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219505-HjkAJVkffxS9.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 110,
+      "popularity": 112,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -17193,11 +17175,11 @@
       "titleCn": "魂环",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "NOT_YET_RELEASED",
+      "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
       "airDate": "2026-12-27",
       "ratingScore": 0,
-      "popularity": 9188,
+      "popularity": 9401,
       "totalEpisodes": 18,
       "genres": [
         "动作",
@@ -17321,7 +17303,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219621-1Knelst55abX.jpg",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 2487,
+      "popularity": 2575,
       "totalEpisodes": 0,
       "genres": [
         "动作"
@@ -17397,7 +17379,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219866-c3SfrQJC1B4c.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 1793,
+      "popularity": 1859,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -17517,7 +17499,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220346-a7z9jhs0mHrW.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 505,
+      "popularity": 521,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -17551,7 +17533,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220422-82UpI3c4CIPS.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 454,
+      "popularity": 483,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
