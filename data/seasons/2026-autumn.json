@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-28T01:58:00.496Z",
+  "generatedAt": "2026-12-28T12:56:31.363Z",
   "total": 132,
   "mappedTotal": 132,
   "items": [
@@ -4188,8 +4188,8 @@
         "恐怖",
         "悬疑",
         "超自然",
-        "末日废土",
         "丧尸",
+        "末日废土",
         "旅行",
         "女主",
         "生存"
@@ -4620,7 +4620,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 7.3,
-      "popularity": 9270,
+      "popularity": 9365,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -5330,7 +5330,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 6,
-      "popularity": 6565,
+      "popularity": 6595,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -6136,7 +6136,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 6.2,
-      "popularity": 2181,
+      "popularity": 2188,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -6300,7 +6300,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png",
       "airDate": "2026-10-05",
       "ratingScore": 6.8,
-      "popularity": 840,
+      "popularity": 845,
       "totalEpisodes": 12,
       "genres": [
         "搞笑"
@@ -6379,8 +6379,8 @@
       "isAdult": true,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216171-IhhbG5GAio2C.png",
       "airDate": "2026-11-27",
-      "ratingScore": 7.6,
-      "popularity": 603,
+      "ratingScore": 7.5,
+      "popularity": 613,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -6403,7 +6403,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
       "airDate": "2026-10-12",
       "ratingScore": 6.5,
-      "popularity": 555,
+      "popularity": 566,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -6430,7 +6430,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216926-FDFaH12RueCw.png",
       "airDate": "2026-11-27",
       "ratingScore": 6.6,
-      "popularity": 529,
+      "popularity": 537,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -6453,7 +6453,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218493-Yn5zm71TmFol.jpg",
       "airDate": "2026-10-31",
       "ratingScore": 7.4,
-      "popularity": 442,
+      "popularity": 444,
       "totalEpisodes": 3,
       "genres": [
         "搞笑",
@@ -6464,6 +6464,29 @@
         "搞笑",
         "奇幻",
         "日常"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 217009,
+      "bgmId": 702133,
+      "title": "ギャルズフィクション THE ANIMATION",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "OVA",
+      "status": "RELEASING",
+      "isAdult": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217009-jcuGzZxbNDQo.png",
+      "airDate": "2026-12-18",
+      "ratingScore": 5.8,
+      "popularity": 444,
+      "totalEpisodes": 0,
+      "genres": [
+        "里番"
+      ],
+      "tags": [
+        "里番"
       ],
       "sites": [],
       "episodes": []
@@ -6480,7 +6503,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217627-PQDw094s6ZbG.jpg",
       "airDate": "2026-10-01",
       "ratingScore": 8.5,
-      "popularity": 432,
+      "popularity": 434,
       "totalEpisodes": 1,
       "genres": [
         "动作",
@@ -6499,29 +6522,6 @@
       "episodes": []
     },
     {
-      "anilistId": 217009,
-      "bgmId": 702133,
-      "title": "ギャルズフィクション THE ANIMATION",
-      "titleCn": null,
-      "countryOfOrigin": "JP",
-      "format": "OVA",
-      "status": "RELEASING",
-      "isAdult": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217009-jcuGzZxbNDQo.png",
-      "airDate": "2026-12-18",
-      "ratingScore": 6.4,
-      "popularity": 430,
-      "totalEpisodes": 0,
-      "genres": [
-        "里番"
-      ],
-      "tags": [
-        "里番"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 507527,
       "title": "火旺",
@@ -6533,7 +6533,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.5,
-      "popularity": 406,
+      "popularity": 409,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6544,11 +6544,11 @@
         "道诡异仙",
         "国创",
         "小说改",
-        "2027年1月",
         "悬疑",
-        "TV",
-        "国产动画",
+        "2027年1月",
         "WEB",
+        "国产动画",
+        "TV",
         "国漫",
         "黑岩网络",
         "异世界",
@@ -6566,6 +6566,29 @@
         "企鹅影视",
         "2027年",
         "电视动画"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 215989,
+      "bgmId": 697598,
+      "title": "堕ちるパート妻 年下男との情事に溺れた果てに…",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "OVA",
+      "status": "RELEASING",
+      "isAdult": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215989-jXzvgQ6QVAhj.png",
+      "airDate": "2026-11-27",
+      "ratingScore": 6.5,
+      "popularity": 407,
+      "totalEpisodes": 0,
+      "genres": [
+        "里番"
+      ],
+      "tags": [
+        "里番"
       ],
       "sites": [],
       "episodes": []
@@ -6591,29 +6614,6 @@
       "tags": [
         "动作",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": 215989,
-      "bgmId": 697598,
-      "title": "堕ちるパート妻 年下男との情事に溺れた果てに…",
-      "titleCn": null,
-      "countryOfOrigin": "JP",
-      "format": "OVA",
-      "status": "RELEASING",
-      "isAdult": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215989-jXzvgQ6QVAhj.png",
-      "airDate": "2026-11-27",
-      "ratingScore": 6.5,
-      "popularity": 398,
-      "totalEpisodes": 0,
-      "genres": [
-        "里番"
-      ],
-      "tags": [
-        "里番"
       ],
       "sites": [],
       "episodes": []
@@ -6776,7 +6776,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219986-AJSNzqbspfOY.jpg",
       "airDate": "2026-11-22",
       "ratingScore": 8.3,
-      "popularity": 352,
+      "popularity": 356,
       "totalEpisodes": 1,
       "genres": [
         "动作",
@@ -6829,8 +6829,8 @@
       "isAdult": true,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png",
       "airDate": "2026-12-04",
-      "ratingScore": 5.3,
-      "popularity": 309,
+      "ratingScore": 5.2,
+      "popularity": 319,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -6881,33 +6881,33 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
-      "ratingScore": 6.7,
-      "popularity": 293,
+      "ratingScore": 6.6,
+      "popularity": 294,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
+        "战斗",
         "漫改",
         "国漫",
-        "战斗",
         "热血",
         "2026",
         "镇魂街",
         "TV",
-        "2026年10月",
-        "WEB",
         "漫画改",
+        "2026年10月",
         "奇幻",
-        "有妖气",
-        "表番",
+        "WEB",
+        "2027年1月",
+        "玄幻",
+        "国产动画",
+        "艾尔平方",
         "2D",
         "续作",
-        "玄幻",
-        "国创",
-        "艾尔平方",
-        "2027年1月",
-        "国产动画"
+        "有妖气",
+        "表番",
+        "国创"
       ],
       "sites": [],
       "episodes": []
@@ -6923,8 +6923,8 @@
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216620-gmh5YqN85UQn.jpg",
       "airDate": "2026-09-03",
-      "ratingScore": 7.8,
-      "popularity": 265,
+      "ratingScore": 7.6,
+      "popularity": 273,
       "totalEpisodes": 24,
       "genres": [
         "动作",
@@ -6935,6 +6935,29 @@
         "动作",
         "冒险",
         "超自然"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 218931,
+      "bgmId": 716482,
+      "title": "さくら裂ク 散ル花びら",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "OVA",
+      "status": "FINISHED",
+      "isAdult": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218931-m9AdKoWInuM5.png",
+      "airDate": "2026-12-25",
+      "ratingScore": 6.5,
+      "popularity": 266,
+      "totalEpisodes": 2,
+      "genres": [
+        "里番"
+      ],
+      "tags": [
+        "里番"
       ],
       "sites": [],
       "episodes": []
@@ -6951,31 +6974,8 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217459-Ndh8043V6SLZ.png",
       "airDate": "2026-12-25",
       "ratingScore": 10,
-      "popularity": 262,
+      "popularity": 265,
       "totalEpisodes": 0,
-      "genres": [
-        "里番"
-      ],
-      "tags": [
-        "里番"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": 218931,
-      "bgmId": 716482,
-      "title": "さくら裂ク 散ル花びら",
-      "titleCn": null,
-      "countryOfOrigin": "JP",
-      "format": "OVA",
-      "status": "FINISHED",
-      "isAdult": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218931-m9AdKoWInuM5.png",
-      "airDate": "2026-12-25",
-      "ratingScore": 6.3,
-      "popularity": 256,
-      "totalEpisodes": 2,
       "genres": [
         "里番"
       ],
@@ -6997,7 +6997,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217941-mKLQabW8POTj.png",
       "airDate": "2026-12-11",
       "ratingScore": 5.3,
-      "popularity": 247,
+      "popularity": 251,
       "totalEpisodes": 2,
       "genres": [
         "里番"
@@ -7020,7 +7020,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217458-4UzRLv5prn2x.png",
       "airDate": "2026-12-25",
       "ratingScore": 10,
-      "popularity": 232,
+      "popularity": 234,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -7066,7 +7066,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220171-4uKHYiPstQ0t.jpg",
       "airDate": "2026-10-18",
       "ratingScore": 8.7,
-      "popularity": 198,
+      "popularity": 202,
       "totalEpisodes": 26,
       "genres": [
         "动作",
@@ -7141,7 +7141,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6.9,
-      "popularity": 150,
+      "popularity": 152,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -7149,9 +7149,9 @@
       "tags": [
         "国漫",
         "2026",
-        "小说改",
         "战斗",
         "武侠",
+        "小说改",
         "3D",
         "玄幻",
         "铸梦动画",
@@ -7176,7 +7176,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217628-S1xDISniFmdM.jpg",
       "airDate": "2026-09-18",
       "ratingScore": 8.6,
-      "popularity": 140,
+      "popularity": 139,
       "totalEpisodes": 52,
       "genres": [
         "动作",
@@ -7211,18 +7211,18 @@
       "tags": [
         "末世",
         "奇幻",
+        "科幻",
         "3D",
         "国漫",
-        "科幻",
         "2027年1月",
         "2026",
         "WEB",
         "小说改",
-        "TV",
-        "异能",
         "网文改",
+        "未上映",
         "四",
-        "未上映"
+        "异能",
+        "TV"
       ],
       "sites": [],
       "episodes": []
@@ -7264,7 +7264,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 6.7,
-      "popularity": 94,
+      "popularity": 98,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7272,27 +7272,52 @@
       "tags": [
         "科幻",
         "小说改",
-        "短片",
         "WEB",
-        "万维猫动画",
+        "短片",
         "2027年1月",
-        "短片集",
+        "万维猫动画",
         "2026",
+        "短片集",
         "刘慈欣",
         "原力动画",
-        "国漫",
         "动画剧集",
+        "国漫",
         "3D",
+        "王裕仁",
         "三",
+        "Co-authors",
+        "2026年12月",
         "剧情",
+        "3dcg",
+        "原创",
         "社会",
         "三体",
-        "Co-authors",
-        "王裕仁",
         "国创",
         "奇幻",
-        "原创",
-        "3dcg"
+        "2027"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 217787,
+      "bgmId": 635258,
+      "title": "ポップパップポルターズ",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "TV_SHORT",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
+      "airDate": "2026-10-04",
+      "ratingScore": 5.7,
+      "popularity": 76,
+      "totalEpisodes": 12,
+      "genres": [
+        "日常"
+      ],
+      "tags": [
+        "日常"
       ],
       "sites": [],
       "episodes": []
@@ -7318,29 +7343,6 @@
         "日常",
         "少儿向",
         "校园"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": 217787,
-      "bgmId": 635258,
-      "title": "ポップパップポルターズ",
-      "titleCn": null,
-      "countryOfOrigin": "JP",
-      "format": "TV_SHORT",
-      "status": "FINISHED",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
-      "airDate": "2026-10-04",
-      "ratingScore": 5.4,
-      "popularity": 74,
-      "totalEpisodes": 12,
-      "genres": [
-        "日常"
-      ],
-      "tags": [
-        "日常"
       ],
       "sites": [],
       "episodes": []
@@ -7499,8 +7501,8 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_PADZ6.jpg",
       "airDate": "2026-12-27",
-      "ratingScore": 5,
-      "popularity": 41,
+      "ratingScore": 5.6,
+      "popularity": 43,
       "totalEpisodes": 36,
       "genres": [
         "国产动画"
@@ -7508,17 +7510,17 @@
       "tags": [
         "战斗",
         "网文改",
-        "国漫",
         "WEB",
         "京阿尼",
-        "福利",
+        "国漫",
         "中影年年",
         "2026",
-        "小说改",
-        "玄幻",
         "天蚕土豆",
+        "福利",
+        "小说改",
         "TV",
-        "3D"
+        "3D",
+        "玄幻"
       ],
       "sites": [],
       "episodes": []
@@ -7582,6 +7584,31 @@
     },
     {
       "anilistId": null,
+      "bgmId": 389053,
+      "title": "我叫白小飞·黑小飞觉醒",
+      "titleCn": "我叫白小飞·黑小飞觉醒",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_Kc3Ox.jpg",
+      "airDate": "2026-12-28",
+      "ratingScore": 4,
+      "popularity": 23,
+      "totalEpisodes": 1,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "（粤）网动审字（2024）第033号",
+        "WEB",
+        "漫画改"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 449352,
       "title": "星门",
       "titleCn": "星门",
@@ -7612,31 +7639,6 @@
     },
     {
       "anilistId": null,
-      "bgmId": 389053,
-      "title": "我叫白小飞·黑小飞觉醒",
-      "titleCn": "我叫白小飞·黑小飞觉醒",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_Kc3Ox.jpg",
-      "airDate": "2026-12-28",
-      "ratingScore": 0,
-      "popularity": 21,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "（粤）网动审字（2024）第033号",
-        "WEB",
-        "漫画改"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
       "bgmId": 535065,
       "title": "林冲：风雪山神庙",
       "titleCn": "林冲：风雪山神庙",
@@ -7646,8 +7648,8 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/29/94/535065_882Gb.jpg",
       "airDate": "2026-12-31",
-      "ratingScore": 6,
-      "popularity": 12,
+      "ratingScore": 6.3,
+      "popularity": 13,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
