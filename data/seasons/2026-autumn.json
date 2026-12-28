@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-28T12:56:31.363Z",
+  "generatedAt": "2026-12-28T20:33:30.917Z",
   "total": 132,
   "mappedTotal": 132,
   "items": [
@@ -1930,7 +1930,9 @@
       "tags": [
         "动作",
         "冒险",
-        "奇幻"
+        "奇幻",
+        "青年向",
+        "男主"
       ],
       "sites": [],
       "episodes": []
@@ -2801,7 +2803,7 @@
       "titleCn": "PSYREN -决战游戏-",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
       "airDate": "2026-10-05",
@@ -5569,6 +5571,7 @@
         "旅行",
         "治愈",
         "社团活动",
+        "百合",
         "大学"
       ],
       "sites": [
@@ -6533,7 +6536,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.5,
-      "popularity": 409,
+      "popularity": 414,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6552,20 +6555,20 @@
         "国漫",
         "黑岩网络",
         "异世界",
-        "狐尾的笔",
         "2026",
-        "3D",
         "克苏鲁",
+        "3D",
+        "狐尾的笔",
+        "剧场版",
         "六",
         "惊悚",
+        "电视动画",
         "民俗",
-        "剧场版",
-        "2027",
-        "2025年12月",
-        "战斗",
         "企鹅影视",
-        "2027年",
-        "电视动画"
+        "2027",
+        "战斗",
+        "2025年12月",
+        "2027年"
       ],
       "sites": [],
       "episodes": []
@@ -6882,32 +6885,32 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 6.6,
-      "popularity": 294,
+      "popularity": 295,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "战斗",
         "漫改",
         "国漫",
+        "战斗",
         "热血",
         "2026",
         "镇魂街",
         "TV",
-        "漫画改",
         "2026年10月",
-        "奇幻",
         "WEB",
-        "2027年1月",
-        "玄幻",
+        "漫画改",
+        "奇幻",
         "国产动画",
-        "艾尔平方",
-        "2D",
         "续作",
         "有妖气",
+        "玄幻",
+        "艾尔平方",
         "表番",
-        "国创"
+        "2D",
+        "国创",
+        "2027年1月"
       ],
       "sites": [],
       "episodes": []
@@ -7141,21 +7144,21 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6.9,
-      "popularity": 152,
+      "popularity": 153,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "国漫",
-        "2026",
-        "战斗",
         "武侠",
+        "战斗",
+        "2026",
         "小说改",
-        "3D",
         "玄幻",
-        "铸梦动画",
+        "3D",
         "网文改",
+        "铸梦动画",
         "2026年12月",
         "WEB",
         "TV",
@@ -7203,7 +7206,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_C8yxC.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 5.9,
-      "popularity": 135,
+      "popularity": 138,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -7264,7 +7267,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 6.7,
-      "popularity": 98,
+      "popularity": 99,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7272,29 +7275,29 @@
       "tags": [
         "科幻",
         "小说改",
-        "WEB",
         "短片",
+        "WEB",
         "2027年1月",
         "万维猫动画",
         "2026",
-        "短片集",
         "刘慈欣",
+        "短片集",
         "原力动画",
-        "动画剧集",
         "国漫",
+        "动画剧集",
         "3D",
-        "王裕仁",
-        "三",
-        "Co-authors",
-        "2026年12月",
         "剧情",
-        "3dcg",
-        "原创",
+        "2026年12月",
         "社会",
-        "三体",
         "国创",
+        "三体",
+        "Co-authors",
+        "三",
         "奇幻",
-        "2027"
+        "2027",
+        "原创",
+        "3dcg",
+        "王裕仁"
       ],
       "sites": [],
       "episodes": []
@@ -7502,7 +7505,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_PADZ6.jpg",
       "airDate": "2026-12-27",
       "ratingScore": 5.6,
-      "popularity": 43,
+      "popularity": 44,
       "totalEpisodes": 36,
       "genres": [
         "国产动画"
@@ -7513,14 +7516,14 @@
         "WEB",
         "京阿尼",
         "国漫",
-        "中影年年",
-        "2026",
         "天蚕土豆",
-        "福利",
-        "小说改",
         "TV",
         "3D",
-        "玄幻"
+        "2026",
+        "中影年年",
+        "玄幻",
+        "小说改",
+        "福利"
       ],
       "sites": [],
       "episodes": []
@@ -7594,15 +7597,15 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_Kc3Ox.jpg",
       "airDate": "2026-12-28",
       "ratingScore": 4,
-      "popularity": 23,
+      "popularity": 24,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
       ],
       "tags": [
+        "漫画改",
         "（粤）网动审字（2024）第033号",
-        "WEB",
-        "漫画改"
+        "WEB"
       ],
       "sites": [],
       "episodes": []
@@ -7648,17 +7651,20 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/29/94/535065_882Gb.jpg",
       "airDate": "2026-12-31",
-      "ratingScore": 6.3,
-      "popularity": 13,
+      "ratingScore": 6.5,
+      "popularity": 15,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "小说改",
-        "剧情",
         "剧场版",
-        "战斗"
+        "战斗",
+        "高7",
+        "水浒",
+        "2026",
+        "剧情",
+        "小说改"
       ],
       "sites": [],
       "episodes": []
