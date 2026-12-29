@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-29T12:09:24.269Z",
+  "generatedAt": "2026-12-29T17:43:14.221Z",
   "total": 132,
   "mappedTotal": 132,
   "items": [
@@ -1661,9 +1661,9 @@
         "心理",
         "恋爱",
         "超自然",
+        "女主",
         "男主",
         "青春成长",
-        "女主",
         "都市奇幻",
         "大学"
       ],
@@ -6107,7 +6107,7 @@
       "titleCn": "战斗之魂[Re] 绝界之空",
       "countryOfOrigin": "JP",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "isAdult": false,
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
       "airDate": "2026-10-06",
@@ -6539,7 +6539,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.5,
-      "popularity": 419,
+      "popularity": 422,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6548,30 +6548,30 @@
         "网文改",
         "玄幻",
         "道诡异仙",
-        "国创",
         "小说改",
-        "悬疑",
+        "国创",
         "2027年1月",
+        "悬疑",
         "WEB",
-        "国产动画",
         "TV",
+        "国产动画",
         "国漫",
         "黑岩网络",
         "异世界",
-        "2026",
         "克苏鲁",
         "3D",
         "狐尾的笔",
-        "剧场版",
-        "六",
-        "惊悚",
-        "电视动画",
+        "2026",
         "民俗",
-        "企鹅影视",
         "2027",
         "战斗",
+        "惊悚",
+        "企鹅影视",
+        "电视动画",
         "2025年12月",
-        "2027年"
+        "2027年",
+        "剧场版",
+        "六"
       ],
       "sites": [],
       "episodes": []
@@ -7144,7 +7144,7 @@
       "format": "WEB",
       "status": "",
       "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_mhS51.jpg",
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_V67E7.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6.9,
       "popularity": 155,
@@ -7270,7 +7270,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 6.7,
-      "popularity": 101,
+      "popularity": 102,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7278,29 +7278,29 @@
       "tags": [
         "科幻",
         "小说改",
+        "2027年1月",
         "WEB",
         "短片",
-        "2027年1月",
         "万维猫动画",
         "2026",
         "刘慈欣",
         "短片集",
         "原力动画",
-        "奇幻",
-        "动画剧集",
         "国漫",
         "3D",
+        "动画剧集",
+        "奇幻",
+        "剧情",
+        "2026年12月",
+        "社会",
         "三体",
+        "Co-authors",
+        "王裕仁",
         "国创",
         "2027",
         "原创",
-        "社会",
-        "剧情",
         "3dcg",
-        "王裕仁",
-        "三",
-        "Co-authors",
-        "2026年12月"
+        "三"
       ],
       "sites": [],
       "episodes": []
@@ -7508,7 +7508,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_PADZ6.jpg",
       "airDate": "2026-12-27",
       "ratingScore": 5.6,
-      "popularity": 44,
+      "popularity": 45,
       "totalEpisodes": 36,
       "genres": [
         "国产动画"
@@ -7519,14 +7519,14 @@
         "WEB",
         "京阿尼",
         "国漫",
+        "2026",
         "天蚕土豆",
         "TV",
-        "3D",
-        "2026",
         "中影年年",
+        "福利",
+        "3D",
         "玄幻",
-        "小说改",
-        "福利"
+        "小说改"
       ],
       "sites": [],
       "episodes": []
@@ -7552,6 +7552,31 @@
       "tags": [
         "奇幻",
         "日常"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 389053,
+      "title": "我叫白小飞·黑小飞觉醒",
+      "titleCn": "我叫白小飞·黑小飞觉醒",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_Kc3Ox.jpg",
+      "airDate": "2026-12-28",
+      "ratingScore": 2.7,
+      "popularity": 27,
+      "totalEpisodes": 1,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "漫画改",
+        "（粤）网动审字（2024）第033号",
+        "WEB"
       ],
       "sites": [],
       "episodes": []
@@ -7584,31 +7609,6 @@
         "WEB",
         "2026",
         "悬疑"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 389053,
-      "title": "我叫白小飞·黑小飞觉醒",
-      "titleCn": "我叫白小飞·黑小飞觉醒",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_Kc3Ox.jpg",
-      "airDate": "2026-12-28",
-      "ratingScore": 2.7,
-      "popularity": 26,
-      "totalEpisodes": 1,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "漫画改",
-        "（粤）网动审字（2024）第033号",
-        "WEB"
       ],
       "sites": [],
       "episodes": []
@@ -7654,20 +7654,21 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/29/94/535065_882Gb.jpg",
       "airDate": "2026-12-31",
-      "ratingScore": 6.5,
-      "popularity": 15,
+      "ratingScore": 6.6,
+      "popularity": 17,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "剧场版",
-        "战斗",
-        "高7",
-        "水浒",
         "2026",
-        "剧情",
-        "小说改"
+        "战斗",
+        "现代国产动画剧场版",
+        "高7",
+        "小说改",
+        "水浒",
+        "剧情"
       ],
       "sites": [],
       "episodes": []
