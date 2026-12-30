@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "spring",
-  "generatedAt": "2026-12-30T11:40:59.819Z",
+  "generatedAt": "2026-12-30T20:56:51.430Z",
   "total": 124,
   "mappedTotal": 124,
   "items": [
@@ -7857,8 +7857,8 @@
         "偶像",
         "女主",
         "群像",
-        "校园",
-        "百合"
+        "百合",
+        "校园"
       ],
       "sites": [
         {
@@ -9057,7 +9057,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/06/9c/520299_IS833.jpg",
       "airDate": "2026-06-25",
       "ratingScore": 6,
-      "popularity": 360,
+      "popularity": 361,
       "totalEpisodes": 15,
       "genres": [
         "国产动画"
@@ -9178,6 +9178,41 @@
       "episodes": []
     },
     {
+      "anilistId": null,
+      "bgmId": 453309,
+      "title": "非人哉 第三季 Part.2",
+      "titleCn": "非人哉 第三季 13-24集",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/49/11/453309_4gzea.jpg",
+      "airDate": "2026-05-05",
+      "ratingScore": 6.8,
+      "popularity": 220,
+      "totalEpisodes": 12,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "日常",
+        "漫画改",
+        "搞笑",
+        "泡面番",
+        "2026",
+        "WEB",
+        "未定档",
+        "奇幻",
+        "动画片",
+        "TV",
+        "2026年5月",
+        "8+",
+        "分子互动"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
       "anilistId": 213664,
       "bgmId": 577190,
       "title": "遮天剧场版 背棺战王腾",
@@ -9200,41 +9235,6 @@
         "动作",
         "冒险",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 453309,
-      "title": "非人哉 第三季 Part.2",
-      "titleCn": "非人哉 第三季 13-24集",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/49/11/453309_4gzea.jpg",
-      "airDate": "2026-05-05",
-      "ratingScore": 6.8,
-      "popularity": 219,
-      "totalEpisodes": 12,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "日常",
-        "漫画改",
-        "搞笑",
-        "泡面番",
-        "WEB",
-        "2026",
-        "未定档",
-        "TV",
-        "2026年5月",
-        "8+",
-        "奇幻",
-        "动画片",
-        "分子互动"
       ],
       "sites": [],
       "episodes": []
