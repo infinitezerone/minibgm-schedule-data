@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-30T20:57:41.012Z",
+  "generatedAt": "2026-12-31T02:09:59.749Z",
   "total": 132,
   "mappedTotal": 132,
   "items": [
@@ -497,11 +497,10 @@
         "社团活动",
         "搞笑滑稽",
         "校园",
-        "拟似家庭",
         "男主",
+        "拟似家庭",
         "群像",
-        "女主",
-        "少年向"
+        "女主"
       ],
       "sites": [
         {
@@ -7208,10 +7207,10 @@
       "format": "WEB",
       "status": "",
       "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_C8yxC.jpg",
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_Wwei9.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 5.9,
-      "popularity": 139,
+      "popularity": 140,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
@@ -7219,18 +7218,66 @@
       "tags": [
         "末世",
         "奇幻",
-        "科幻",
         "3D",
         "国漫",
-        "2027年1月",
+        "科幻",
         "2026",
+        "2027年1月",
         "WEB",
         "小说改",
-        "网文改",
+        "TV",
         "未上映",
-        "四",
+        "厕纸",
         "异能",
-        "TV"
+        "四",
+        "网文改"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 562144,
+      "title": "三体短篇集：平行之境",
+      "titleCn": "三体短篇集：平行之境",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
+      "airDate": "2026-12-23",
+      "ratingScore": 6.9,
+      "popularity": 114,
+      "totalEpisodes": 6,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "科幻",
+        "小说改",
+        "WEB",
+        "2026",
+        "短片",
+        "2027年1月",
+        "万维猫动画",
+        "刘慈欣",
+        "短片集",
+        "原力动画",
+        "奇幻",
+        "动画剧集",
+        "国漫",
+        "3D",
+        "三体",
+        "国创",
+        "2027",
+        "原创",
+        "社会",
+        "剧情",
+        "3dcg",
+        "王裕仁",
+        "三",
+        "Co-authors",
+        "2026年12月"
       ],
       "sites": [],
       "episodes": []
@@ -7256,53 +7303,6 @@
       "tags": [
         "动作",
         "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 562144,
-      "title": "三体短篇集：平行之境",
-      "titleCn": "三体短篇集：平行之境",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
-      "airDate": "2026-12-23",
-      "ratingScore": 6.9,
-      "popularity": 112,
-      "totalEpisodes": 6,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "科幻",
-        "小说改",
-        "WEB",
-        "万维猫动画",
-        "2026",
-        "短片",
-        "2027年1月",
-        "刘慈欣",
-        "短片集",
-        "原力动画",
-        "奇幻",
-        "动画剧集",
-        "国漫",
-        "3D",
-        "国创",
-        "2027",
-        "原创",
-        "3dcg",
-        "三体",
-        "2026年12月",
-        "王裕仁",
-        "三",
-        "Co-authors",
-        "剧情",
-        "社会"
       ],
       "sites": [],
       "episodes": []
@@ -7629,7 +7629,7 @@
       "airDate": "2026-12-31",
       "ratingScore": 0,
       "popularity": 23,
-      "totalEpisodes": 26,
+      "totalEpisodes": 15,
       "genres": [
         "国产动画"
       ],
