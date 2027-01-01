@@ -1,9 +1,9 @@
 {
   "schema": "minibgm-schedule-snapshot/1",
-  "generatedAt": "2027-01-01T02:23:15.407Z",
+  "generatedAt": "2027-01-01T12:17:22.706Z",
   "window": {
-    "from": 1796955689,
-    "to": 1803954089
+    "from": 1796991354,
+    "to": 1803989754
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
       "airDate": "1996-01-08",
       "ratingScore": 8.1,
-      "popularity": 82883,
+      "popularity": 82913,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -204,7 +204,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
       "airDate": "1992-04-13",
       "ratingScore": 7.8,
-      "popularity": 20732,
+      "popularity": 20739,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -378,7 +378,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx2406-nP8NIct9Sci3.jpg",
       "airDate": "1969-10-05",
       "ratingScore": 5.7,
-      "popularity": 2607,
+      "popularity": 2608,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -500,7 +500,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
       "airDate": "2005-04-15",
       "ratingScore": 7.8,
-      "popularity": 8273,
+      "popularity": 8274,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -637,7 +637,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
       "airDate": "2019-05-04",
       "ratingScore": 7.9,
-      "popularity": 15067,
+      "popularity": 15074,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -750,7 +750,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
       "airDate": "2026-10-07",
       "ratingScore": 6.9,
-      "popularity": 29590,
+      "popularity": 29702,
       "totalEpisodes": 13,
       "genres": [
         "搞笑",
@@ -893,7 +893,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg",
       "airDate": "2023-04-14",
       "ratingScore": 7.3,
-      "popularity": 25517,
+      "popularity": 25527,
       "totalEpisodes": 162,
       "genres": [
         "动作",
@@ -978,10 +978,6 @@
       "startMonth": 4,
       "episodes": [
         {
-          "n": 161,
-          "t": 1796982900
-        },
-        {
           "n": 162,
           "t": 1797587700
         }
@@ -998,7 +994,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
       "airDate": "2026-10-07",
       "ratingScore": 7.6,
-      "popularity": 62537,
+      "popularity": 62663,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1105,7 +1101,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
       "airDate": "2026-10-05",
       "ratingScore": 6.7,
-      "popularity": 8652,
+      "popularity": 8666,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1238,7 +1234,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161680-NjggzN5hw0UL.jpg",
       "airDate": "2023-07-01",
       "ratingScore": 6.8,
-      "popularity": 2181,
+      "popularity": 2182,
       "totalEpisodes": 0,
       "genres": [
         "里番",
@@ -1275,7 +1271,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png",
       "airDate": "2023-10-06",
       "ratingScore": 6.6,
-      "popularity": 5179,
+      "popularity": 5180,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -1323,13 +1319,6 @@
           "broadcast": ""
         },
         {
-          "site": "gamer",
-          "id": "135648",
-          "begin": "2025-02-17T04:00:00.000Z",
-          "broadcast": "R/2025-02-17T04:00:00.000Z/P7D",
-          "comment": "第二季: 152682"
-        },
-        {
           "site": "tmdb",
           "id": "tv/226688"
         },
@@ -1359,10 +1348,6 @@
       "startMonth": 10,
       "episodes": [
         {
-          "n": 144,
-          "t": 1796983200
-        },
-        {
           "n": 145,
           "t": 1797588000
         },
@@ -1383,7 +1368,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169579-KxMH0iq7jlPr.png",
       "airDate": "2027-01-13",
       "ratingScore": 0,
-      "popularity": 38095,
+      "popularity": 38486,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -1427,6 +1412,34 @@
         {
           "site": "tmdb",
           "id": "tv/118821/season/2"
+        },
+        {
+          "site": "nicovideo",
+          "id": "ansatsu-kizoku2",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328171",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLD9i3gqGpQQo",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "muse_hk",
+          "id": "PLDSIx7btzYa8",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "世界顶尖暗杀者|世界最高の暗殺者"
         }
       ],
       "isAdult": false,
@@ -1474,7 +1487,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
       "airDate": "2026-10-03",
       "ratingScore": 7.1,
-      "popularity": 34353,
+      "popularity": 34472,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -1608,9 +1621,9 @@
       "format": "ONA",
       "status": "NOT_YET_RELEASED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171630-JDUHqR6V2prg.jpg",
-      "airDate": "2027-02-01",
+      "airDate": "2027-02-03",
       "ratingScore": 0,
-      "popularity": 37420,
+      "popularity": 37630,
       "totalEpisodes": 7,
       "genres": [
         "冒险"
@@ -1624,7 +1637,12 @@
         "男主",
         "反英雄"
       ],
-      "sites": [],
+      "sites": [
+        {
+          "site": "dmhy",
+          "id": "新航海王|PIECE"
+        }
+      ],
       "isAdult": false,
       "startYear": 2027,
       "startMonth": 2,
@@ -1670,7 +1688,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 7.1,
-      "popularity": 42148,
+      "popularity": 42250,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -1757,6 +1775,14 @@
           "id": "26-207",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "57612"
+        },
+        {
+          "site": "anidb",
+          "id": "18345"
         }
       ],
       "isAdult": false,
@@ -1784,7 +1810,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx173334-7kxhUOxwuu3U.jpg",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 343,
+      "popularity": 347,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -1859,7 +1885,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 5458,
+      "popularity": 5609,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -1873,8 +1899,8 @@
         "超自然",
         "惊悚",
         "丧尸",
-        "青年向",
         "男主",
+        "青年向",
         "末日废土"
       ],
       "sites": [
@@ -1913,6 +1939,10 @@
           "id": "117-44",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "末世孤雄|襲われない"
         }
       ],
       "isAdult": false,
@@ -1968,7 +1998,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176314-lpvca6vjmkeO.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 7.2,
-      "popularity": 18788,
+      "popularity": 18825,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -2068,6 +2098,14 @@
           "id": "29295",
           "begin": "2026-10-12T13:30:00.000Z",
           "broadcast": "R/2026-10-12T13:30:00.000Z/P7D"
+        },
+        {
+          "site": "acgnx",
+          "id": "佐佐木 小嗶"
+        },
+        {
+          "site": "dmhy",
+          "id": "佐佐木与文鸟小哔|佐々木とピーちゃん"
         }
       ],
       "isAdult": false,
@@ -2095,7 +2133,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177704-f2TBC7j9d7ug.png",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 54559,
+      "popularity": 54937,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -2109,8 +2147,8 @@
         "无口/三无",
         "恶搞/梗番",
         "男主",
-        "校园",
-        "少年向"
+        "少年向",
+        "校园"
       ],
       "sites": [
         {
@@ -2135,7 +2173,23 @@
         },
         {
           "site": "tmdb",
-          "id": "tv/204832/season/3"
+          "id": "tv/204832/season/1/episode/25"
+        },
+        {
+          "site": "nicovideo",
+          "id": "mashle3",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328181",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "物理魔法师马修|MASHLE|マッシュル"
         }
       ],
       "isAdult": false,
@@ -2187,7 +2241,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 7.6,
-      "popularity": 45719,
+      "popularity": 45806,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -2246,6 +2300,18 @@
         {
           "site": "mikan",
           "id": "4095"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/105009/season/1/episode/51"
+        },
+        {
+          "site": "acgnx",
+          "id": "東京復仇者"
+        },
+        {
+          "site": "dmhy",
+          "id": "第4期三天战争篇|東京リベンジャーズ"
         }
       ],
       "isAdult": false,
@@ -2277,7 +2343,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 6.9,
-      "popularity": 13822,
+      "popularity": 13849,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -2383,7 +2449,7 @@
         },
         {
           "site": "dmhy",
-          "id": "魔法騎士 雷阿斯"
+          "id": "魔法骑士雷阿斯|魔法騎士レイアース"
         },
         {
           "site": "prime",
@@ -2441,7 +2507,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg",
       "airDate": "2026-10-13",
       "ratingScore": 5.5,
-      "popularity": 4132,
+      "popularity": 4140,
       "totalEpisodes": 11,
       "genres": [
         "机战",
@@ -2567,7 +2633,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
       "airDate": "2026-07-02",
       "ratingScore": 6.9,
-      "popularity": 85867,
+      "popularity": 86019,
       "totalEpisodes": 26,
       "genres": [
         "动作",
@@ -2576,8 +2642,8 @@
       "tags": [
         "动作",
         "奇幻",
-        "异世界",
         "男主",
+        "异世界",
         "转生",
         "地下城",
         "剑术",
@@ -2716,7 +2782,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
       "airDate": "2026-10-05",
       "ratingScore": 7.5,
-      "popularity": 26720,
+      "popularity": 26847,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -2804,7 +2870,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181951-jTcWy5CUkS7L.jpg",
       "airDate": "2027-01-13",
       "ratingScore": 0,
-      "popularity": 21806,
+      "popularity": 22000,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -2818,8 +2884,8 @@
         "年龄差",
         "男主",
         "历史",
-        "兽耳",
         "旅行",
+        "兽耳",
         "女主",
         "神明"
       ],
@@ -2847,6 +2913,22 @@
         {
           "site": "tmdb",
           "id": "tv/229676/season/2"
+        },
+        {
+          "site": "nicovideo",
+          "id": "spice-and-wolf2",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328178",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "新狼与香辛料|MERCHANT|狼と香辛料"
         }
       ],
       "isAdult": false,
@@ -2894,7 +2976,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
       "airDate": "2026-04-04",
       "ratingScore": 6.8,
-      "popularity": 1920,
+      "popularity": 1922,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -3060,7 +3142,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183960-XTQoLFgmd8KL.png",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 10381,
+      "popularity": 10551,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -3074,9 +3156,9 @@
         "少年向",
         "男主",
         "桌游",
+        "地下城",
         "反英雄",
-        "异世界",
-        "地下城"
+        "异世界"
       ],
       "sites": [
         {
@@ -3108,6 +3190,16 @@
         {
           "site": "tmdb",
           "id": "tv/276109"
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLfu3uk8scB9k",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "用HP1进行|異世界小白玩家|異世界マンチキン"
         }
       ],
       "isAdult": false,
@@ -3159,7 +3251,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185646-2eGmsnaSHiLC.jpg",
       "airDate": "2025-04-05",
       "ratingScore": 7.3,
-      "popularity": 3490,
+      "popularity": 3492,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -3283,7 +3375,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-hAEKGqiaUF2N.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 2961,
+      "popularity": 3027,
       "totalEpisodes": 0,
       "genres": [],
       "tags": [],
@@ -3295,6 +3387,16 @@
         {
           "site": "anidb",
           "id": "19064"
+        },
+        {
+          "site": "nicovideo",
+          "id": "arcanadea-anime",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "阿尔卡纳蒂亚|アルカナディア"
         }
       ],
       "isAdult": false,
@@ -3346,7 +3448,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185699-LBNuYhvjYoHB.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 1409,
+      "popularity": 1417,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -3385,6 +3487,22 @@
         {
           "site": "tmdb",
           "id": "tv/241628/season/2"
+        },
+        {
+          "site": "unext",
+          "id": "SID0328211",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "nicovideo",
+          "id": "ramenakaneko2",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "拉面赤猫|ラーメン赤猫"
         }
       ],
       "isAdult": false,
@@ -3436,7 +3554,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
       "airDate": "2026-09-26",
       "ratingScore": 7.2,
-      "popularity": 36461,
+      "popularity": 36555,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -3445,6 +3563,7 @@
       "tags": [
         "冒险",
         "奇幻",
+        "战争",
         "男主",
         "转生",
         "异世界"
@@ -3531,6 +3650,14 @@
           "id": "541f3ab8-b389-489e-8039-18039f64eca3",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "60601"
+        },
+        {
+          "site": "anidb",
+          "id": "19070"
         }
       ],
       "isAdult": false,
@@ -3554,7 +3681,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.9,
-      "popularity": 39824,
+      "popularity": 40047,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -3693,7 +3820,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg",
       "airDate": "2027-01-03",
       "ratingScore": 0,
-      "popularity": 13442,
+      "popularity": 13729,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -3745,6 +3872,10 @@
           "id": "25-349",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "公主骑士的小白脸|姫騎士様のヒモ"
         }
       ],
       "isAdult": false,
@@ -3800,7 +3931,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
       "airDate": "2026-10-09",
       "ratingScore": 7.1,
-      "popularity": 21239,
+      "popularity": 21321,
       "totalEpisodes": 11,
       "genres": [
         "动作",
@@ -3923,7 +4054,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186822-B2zr3LYps5Zh.png",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 50571,
+      "popularity": 51098,
       "totalEpisodes": 12,
       "genres": [
         "音乐",
@@ -3950,6 +4081,22 @@
         {
           "site": "tmdb",
           "id": "tv/284751"
+        },
+        {
+          "site": "nicovideo",
+          "id": "kinioto-anime",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328172",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "在意的人不是他|気になってる人"
         }
       ],
       "isAdult": false,
@@ -4001,7 +4148,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187303-WjiSJzIFrNff.jpg",
       "airDate": "2027-01-11",
       "ratingScore": 0,
-      "popularity": 5492,
+      "popularity": 5585,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -4048,6 +4195,22 @@
           "id": "194-85",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "gamer",
+          "id": "144031",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer_hk",
+          "id": "144031",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "巨人大小姐|ジャイアントお嬢様"
         }
       ],
       "isAdult": false,
@@ -4099,7 +4262,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg",
       "airDate": "2026-10-06",
       "ratingScore": 5.7,
-      "popularity": 8898,
+      "popularity": 8909,
       "totalEpisodes": 23,
       "genres": [
         "动作",
@@ -4199,7 +4362,7 @@
         },
         {
           "site": "dmhy",
-          "id": "幻想水滸傳"
+          "id": "幻想水浒传|幻想水滸伝"
         },
         {
           "site": "crunchyroll",
@@ -4265,7 +4428,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 7,
-      "popularity": 24531,
+      "popularity": 24578,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -4401,7 +4564,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
       "airDate": "2026-10-06",
       "ratingScore": 5.4,
-      "popularity": 2332,
+      "popularity": 2346,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -4485,6 +4648,18 @@
           "id": "B0HLPHWNQ9",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "63818"
+        },
+        {
+          "site": "anidb",
+          "id": "19951"
+        },
+        {
+          "site": "dmhy",
+          "id": "绝界之空|絶界の空"
         }
       ],
       "isAdult": false,
@@ -4516,7 +4691,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188546-D7i6uOvfGD9p.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 2983,
+      "popularity": 3033,
       "totalEpisodes": 0,
       "genres": [
         "恋爱",
@@ -4571,6 +4746,10 @@
           "id": "194-86",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "我与悠兄|我與悠哥哥|俺と悠兄"
         }
       ],
       "isAdult": false,
@@ -4622,7 +4801,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188753-Rkuiizca4QFD.png",
       "airDate": "2025-04-29",
       "ratingScore": 6.8,
-      "popularity": 163,
+      "popularity": 165,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -4687,7 +4866,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188892-Ri32v0CZDL3z.png",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 12620,
+      "popularity": 12740,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -4731,6 +4910,10 @@
           "id": "194-47",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "我的可爱对黑岩目高不管用|通じない"
         }
       ],
       "isAdult": false,
@@ -4782,7 +4965,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 6039,
+      "popularity": 6074,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -4825,6 +5008,16 @@
         {
           "site": "tmdb",
           "id": "tv/339929"
+        },
+        {
+          "site": "ani_one",
+          "id": "PLPCO8Edo1lww",
+          "begin": "2026-12-26T06:10:51.000Z",
+          "broadcast": "R/2026-12-26T06:10:51.000Z/P7D"
+        },
+        {
+          "site": "dmhy",
+          "id": "Mujica"
         }
       ],
       "isAdult": false,
@@ -4876,7 +5069,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 8.3,
-      "popularity": 61217,
+      "popularity": 61410,
       "totalEpisodes": 12,
       "genres": [
         "恋爱",
@@ -4892,8 +5085,8 @@
         "治愈",
         "青春成长",
         "篮球",
-        "社团活动",
-        "女主"
+        "女主",
+        "社团活动"
       ],
       "sites": [
         {
@@ -4926,7 +5119,7 @@
         },
         {
           "site": "dmhy",
-          "id": "青春盒子|青箱|青之箱"
+          "id": "青之箱|アオのハコ"
         },
         {
           "site": "bangumi_moe",
@@ -5000,7 +5193,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189323-gHXhqIOBUY8F.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 48599,
+      "popularity": 48875,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -5063,6 +5256,16 @@
         {
           "site": "tmdb",
           "id": "tv/205050/season/1/episode/51"
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLGf-0cUFu620",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "Hunter|シャングリラ・フロンティア"
         }
       ],
       "isAdult": false,
@@ -5110,7 +5313,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
       "airDate": "2026-10-03",
       "ratingScore": 7.9,
-      "popularity": 71826,
+      "popularity": 72167,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -5243,7 +5446,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 8.4,
-      "popularity": 32796,
+      "popularity": 32858,
       "totalEpisodes": 12,
       "genres": [
         "运动"
@@ -5252,8 +5455,8 @@
         "运动",
         "男主",
         "足球",
-        "青年向",
         "群像",
+        "青年向",
         "青春成长"
       ],
       "sites": [
@@ -5349,7 +5552,7 @@
         },
         {
           "site": "dmhy",
-          "id": "青 蘆葦"
+          "id": "青之芦苇|アオアシ"
         }
       ],
       "isAdult": false,
@@ -5377,7 +5580,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 5313,
+      "popularity": 5418,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -5394,8 +5597,8 @@
         "限制级",
         "奇幻",
         "恋爱",
-        "异世界",
-        "少年向"
+        "少年向",
+        "异世界"
       ],
       "sites": [
         {
@@ -5439,6 +5642,10 @@
           "id": "SID0328168",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "通过扭蛋增加同伴|通過扭蛋增加同伴͏|最強の美少女軍団"
         }
       ],
       "isAdult": false,
@@ -5542,23 +5749,31 @@
         },
         {
           "site": "dmhy",
-          "id": "神祕麵包小子"
+          "id": "神祕麵包小子|パンどろぼう"
         },
         {
           "site": "abema",
           "id": "25-338",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/309202"
+        },
+        {
+          "site": "mal",
+          "id": "62039"
+        },
+        {
+          "site": "anidb",
+          "id": "19789"
         }
       ],
       "isAdult": false,
       "startYear": 2026,
       "startMonth": 10,
       "episodes": [
-        {
-          "n": 11,
-          "t": 1796982000
-        },
         {
           "n": 12,
           "t": 1797586800
@@ -5580,7 +5795,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 8.4,
-      "popularity": 130572,
+      "popularity": 130895,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -5662,6 +5877,14 @@
           "id": "b48cdede-9f45-4897-8e5d-da9a13f84fe9",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "61987"
+        },
+        {
+          "site": "anidb",
+          "id": "19444"
         }
       ],
       "isAdult": false,
@@ -5689,7 +5912,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
       "airDate": "2026-10-10",
       "ratingScore": 6.9,
-      "popularity": 22596,
+      "popularity": 22676,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -5833,7 +6056,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 8.8,
-      "popularity": 126623,
+      "popularity": 126947,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -5973,7 +6196,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx196333-HRmwgn8j8tvi.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 13572,
+      "popularity": 13800,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -6006,6 +6229,10 @@
         {
           "site": "tmdb",
           "id": "tv/296551"
+        },
+        {
+          "site": "dmhy",
+          "id": "平屋小品|ひらやすみ"
         }
       ],
       "isAdult": false,
@@ -6057,7 +6284,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197095-DkwWaBqiNTlY.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 6041,
+      "popularity": 6172,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -6070,8 +6297,8 @@
         "冒险",
         "剧情",
         "奇幻",
-        "吸血鬼",
-        "女主"
+        "女主",
+        "吸血鬼"
       ],
       "sites": [
         {
@@ -6097,6 +6324,10 @@
           "id": "mercedes-anime",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "残月下的梅赛德斯|欠けた月のメルセデス"
         }
       ],
       "isAdult": false,
@@ -6148,7 +6379,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197619-MS9mvIPyFC0j.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 10112,
+      "popularity": 10308,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -6172,6 +6403,16 @@
         {
           "site": "tmdb",
           "id": "tv/298802"
+        },
+        {
+          "site": "nicovideo",
+          "id": "kekkaishi-ichirinka",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "结界师的一轮华|結界師の一輪華"
         }
       ],
       "isAdult": false,
@@ -6223,7 +6464,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197620-COEsbB1otIdR.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 29909,
+      "popularity": 30288,
       "totalEpisodes": 8,
       "genres": [
         "动作",
@@ -6267,6 +6508,22 @@
         {
           "site": "tmdb",
           "id": "tv/298754"
+        },
+        {
+          "site": "nicovideo",
+          "id": "sekiro-anime",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328176",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "只狼：永不言败|隻狼：永不擊敗|SEKIRO"
         }
       ],
       "isAdult": false,
@@ -6318,7 +6575,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
       "airDate": "2026-10-13",
       "ratingScore": 7.8,
-      "popularity": 20010,
+      "popularity": 20064,
       "totalEpisodes": 11,
       "genres": [
         "搞笑",
@@ -6453,7 +6710,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198728-vuqIf9HHt6s7.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 5054,
+      "popularity": 5129,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -6499,6 +6756,16 @@
           "id": "26-279",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "nicovideo",
+          "id": "kaze-tsugu",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "风之继承者|風を継ぐもの"
         }
       ],
       "isAdult": false,
@@ -6549,8 +6816,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199007-8R1HsnflnHJE.jpg",
       "airDate": "2026-10-03",
-      "ratingScore": 6.2,
-      "popularity": 14413,
+      "ratingScore": 6.3,
+      "popularity": 14472,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -6671,7 +6938,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199068-2afNaytl50Ko.png",
       "airDate": "2026-09-30",
       "ratingScore": 6.4,
-      "popularity": 1823,
+      "popularity": 1826,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -6745,6 +7012,18 @@
         {
           "site": "dmhy",
           "id": "新 網球王子"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/205493/season/3"
+        },
+        {
+          "site": "mal",
+          "id": "62534"
+        },
+        {
+          "site": "anidb",
+          "id": "20348"
         }
       ],
       "isAdult": false,
@@ -6772,7 +7051,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199426-0nBgTV9BrcJn.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.8,
-      "popularity": 4486,
+      "popularity": 4502,
       "totalEpisodes": 13,
       "genres": [
         "动作",
@@ -6863,6 +7142,14 @@
         {
           "site": "tmdb",
           "id": "tv/276288/season/2"
+        },
+        {
+          "site": "mal",
+          "id": "62590"
+        },
+        {
+          "site": "anidb",
+          "id": "19621"
         }
       ],
       "isAdult": false,
@@ -6894,7 +7181,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199590-bqlV0VQajBkN.jpg",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 4849,
+      "popularity": 4951,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -6905,8 +7192,8 @@
         "剧情",
         "奇幻",
         "恋爱",
-        "少女向",
         "女主",
+        "少女向",
         "校园"
       ],
       "sites": [
@@ -6943,6 +7230,20 @@
         {
           "site": "tmdb",
           "id": "tv/324599"
+        },
+        {
+          "site": "nicovideo",
+          "id": "matsurika",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "anibt",
+          "id": "590392"
+        },
+        {
+          "site": "dmhy",
+          "id": "茉莉花官吏传|茉莉花官吏伝"
         }
       ],
       "isAdult": false,
@@ -6994,7 +7295,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
       "airDate": "2026-10-08",
       "ratingScore": 6.4,
-      "popularity": 5116,
+      "popularity": 5133,
       "totalEpisodes": 12,
       "genres": [
         "日常"
@@ -7123,7 +7424,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200294-E6KIgkFaJOfG.jpg",
       "airDate": "2026-10-06",
       "ratingScore": 6.9,
-      "popularity": 9018,
+      "popularity": 9038,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -7250,7 +7551,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png",
       "airDate": "2026-10-04",
       "ratingScore": 6.8,
-      "popularity": 18084,
+      "popularity": 18135,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -7315,7 +7616,7 @@
         },
         {
           "site": "dmhy",
-          "id": "弱氣MAX 大小姐"
+          "id": "极致软弱千金小姐|弱気MAX令嬢なのに"
         },
         {
           "site": "tmdb",
@@ -7332,6 +7633,14 @@
           "id": "54-126",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "62753"
+        },
+        {
+          "site": "anidb",
+          "id": "19650"
         }
       ],
       "isAdult": false,
@@ -7359,7 +7668,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200578-F1U6GNXA0p3l.png",
       "airDate": "2026-01-07",
       "ratingScore": 0,
-      "popularity": 8996,
+      "popularity": 9154,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -7374,9 +7683,9 @@
         "限制级",
         "悬疑",
         "恋爱",
-        "少年向",
+        "侦探",
         "年龄差",
-        "侦探"
+        "少年向"
       ],
       "sites": [
         {
@@ -7408,6 +7717,16 @@
           "id": "25-345",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "nicovideo",
+          "id": "isshikisan-anime",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "想要知晓恋爱|一式警花動了戀心|一式さんは恋を知りたい"
         }
       ],
       "isAdult": false,
@@ -7458,8 +7777,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202079-nwBpDUms0Bab.png",
       "airDate": "2026-10-04",
-      "ratingScore": 6.6,
-      "popularity": 7530,
+      "ratingScore": 6.5,
+      "popularity": 7542,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -7522,6 +7841,18 @@
         {
           "site": "tmdb",
           "id": "tv/330505"
+        },
+        {
+          "site": "mal",
+          "id": "62907"
+        },
+        {
+          "site": "anidb",
+          "id": "19705"
+        },
+        {
+          "site": "dmhy",
+          "id": "可爱小玩意|おじさんはカワイイものがお好き"
         }
       ],
       "isAdult": false,
@@ -7549,7 +7880,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 6.3,
-      "popularity": 35467,
+      "popularity": 35564,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -7625,6 +7956,14 @@
         {
           "site": "tmdb",
           "id": "tv/333622"
+        },
+        {
+          "site": "mal",
+          "id": "62922"
+        },
+        {
+          "site": "anidb",
+          "id": "19714"
         }
       ],
       "isAdult": false,
@@ -7651,8 +7990,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202282-gGj9USPkRIJ6.jpg",
       "airDate": "2026-12-23",
-      "ratingScore": 7.6,
-      "popularity": 5297,
+      "ratingScore": 7.4,
+      "popularity": 5436,
       "totalEpisodes": 8,
       "genres": [
         "冒险",
@@ -7683,6 +8022,14 @@
         {
           "site": "tmdb",
           "id": "tv/342075"
+        },
+        {
+          "site": "anibt",
+          "id": "524988"
+        },
+        {
+          "site": "dmhy",
+          "id": "迪士尼扭曲仙境|動畫版莽原之爪篇|アニメーション"
         }
       ],
       "isAdult": false,
@@ -7733,8 +8080,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
       "airDate": "2027-01-06",
-      "ratingScore": 7.5,
-      "popularity": 11131,
+      "ratingScore": 7.3,
+      "popularity": 13931,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -7746,8 +8093,8 @@
         "冒险",
         "奇幻",
         "转生",
-        "异世界",
-        "精灵"
+        "精灵",
+        "异世界"
       ],
       "sites": [
         {
@@ -7767,6 +8114,26 @@
         {
           "site": "tmdb",
           "id": "tv/306120"
+        },
+        {
+          "site": "danime",
+          "id": "29421",
+          "begin": "2026-12-30T15:00:00.000Z",
+          "broadcast": "R/2026-12-30T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "crunchyroll",
+          "id": "GT00392352",
+          "begin": "2026-12-30T16:00:00.000Z",
+          "broadcast": "R/2026-12-30T16:00:00.000Z/P7D"
+        },
+        {
+          "site": "anibt",
+          "id": "609035"
+        },
+        {
+          "site": "dmhy",
+          "id": "成为活生生的传说|極めて旅に出た転生エルフ"
         }
       ],
       "isAdult": false,
@@ -7822,7 +8189,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202564-gueNtbyEJWfm.jpg",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 21416,
+      "popularity": 21738,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -7856,6 +8223,34 @@
           "id": "115-142",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "nicovideo",
+          "id": "kakunaru-anime",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328208",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer",
+          "id": "148345",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer_hk",
+          "id": "148345",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "既然要画恋爱漫画|描くなるうえは"
         }
       ],
       "isAdult": false,
@@ -7907,7 +8302,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
       "airDate": "2026-01-31",
       "ratingScore": 7.7,
-      "popularity": 7338,
+      "popularity": 7343,
       "totalEpisodes": 51,
       "genres": [
         "魔法少女",
@@ -7986,7 +8381,7 @@
         },
         {
           "site": "dmhy",
-          "id": "光之"
+          "id": "光之美少女|名探偵プリキュア"
         }
       ],
       "isAdult": false,
@@ -8034,7 +8429,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203116-d21HYBfgobvp.png",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 1621,
+      "popularity": 1637,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -8056,6 +8451,22 @@
         {
           "site": "tmdb",
           "id": "tv/342826"
+        },
+        {
+          "site": "unext",
+          "id": "SID0328180",
+          "begin": "2026-12-31T15:26:00.000Z",
+          "broadcast": "R/2026-12-31T15:26:00.000Z/P7D"
+        },
+        {
+          "site": "nicovideo",
+          "id": "charisma-house",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "CHARISMA|カリスマ"
         }
       ],
       "isAdult": false,
@@ -8105,9 +8516,9 @@
       "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203141-g8Yi5csVnER2.jpg",
-      "airDate": "2027-01-01",
+      "airDate": "2027-01-13",
       "ratingScore": 0,
-      "popularity": 662,
+      "popularity": 667,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -8160,8 +8571,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
       "airDate": "2026-11-05",
-      "ratingScore": 5.2,
-      "popularity": 16734,
+      "ratingScore": 5.1,
+      "popularity": 16844,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -8200,16 +8611,20 @@
         {
           "site": "anibt",
           "id": "612608"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/328010"
+        },
+        {
+          "site": "dmhy",
+          "id": "恶魔纹章|デモンズ・クレスト"
         }
       ],
       "isAdult": false,
       "startYear": 2026,
       "startMonth": 11,
       "episodes": [
-        {
-          "n": 7,
-          "t": 1796990400
-        },
         {
           "n": 8,
           "t": 1797595200
@@ -8247,7 +8662,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
       "airDate": "2026-10-10",
       "ratingScore": 5.2,
-      "popularity": 8709,
+      "popularity": 8736,
       "totalEpisodes": 12,
       "genres": [
         "恐怖",
@@ -8308,6 +8723,14 @@
           "id": "29306",
           "begin": "2026-10-15T03:00:00.000Z",
           "broadcast": "R/2026-10-15T03:00:00.000Z/P7D"
+        },
+        {
+          "site": "mal",
+          "id": "63053"
+        },
+        {
+          "site": "anidb",
+          "id": "19754"
         }
       ],
       "isAdult": false,
@@ -8339,7 +8762,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg",
       "airDate": "2026-07-03",
       "ratingScore": 7.2,
-      "popularity": 15443,
+      "popularity": 15486,
       "totalEpisodes": 24,
       "genres": [
         "搞笑",
@@ -8461,7 +8884,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 6.7,
-      "popularity": 28886,
+      "popularity": 28980,
       "totalEpisodes": 10,
       "genres": [
         "动作",
@@ -8473,8 +8896,8 @@
         "冒险",
         "科幻",
         "异世界",
-        "男主",
-        "少年向"
+        "少年向",
+        "男主"
       ],
       "sites": [
         {
@@ -8519,7 +8942,7 @@
         },
         {
           "site": "dmhy",
-          "id": "PSYREN"
+          "id": "决战游戏|サイレン"
         },
         {
           "site": "tmdb",
@@ -8599,6 +9022,14 @@
         {
           "site": "anibt",
           "id": "616378"
+        },
+        {
+          "site": "anidb",
+          "id": "19929"
+        },
+        {
+          "site": "dmhy",
+          "id": "Odekake|おでかけ子ザメ"
         }
       ],
       "isAdult": false,
@@ -8666,7 +9097,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204363-MtBgHE8uhEpJ.jpg",
       "airDate": "2027-01-18",
       "ratingScore": 0,
-      "popularity": 38738,
+      "popularity": 39069,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -8697,13 +9128,17 @@
         },
         {
           "site": "tmdb",
-          "id": "tv/315880/season/2"
+          "id": "tv/207332/season/2"
         },
         {
           "site": "unext",
           "id": "SID0328209",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "坂本日常|SAKAMOTO"
         }
       ],
       "isAdult": false,
@@ -8755,7 +9190,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 7.7,
-      "popularity": 30202,
+      "popularity": 30274,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -8867,7 +9302,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204579-2MZs9F70Fp2M.png",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 19220,
+      "popularity": 19542,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -8912,6 +9347,10 @@
           "id": "115-143",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "你是地雷吗|地雷なんですか"
         }
       ],
       "isAdult": false,
@@ -8963,7 +9402,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
       "airDate": "2026-10-02",
       "ratingScore": 7.2,
-      "popularity": 26450,
+      "popularity": 26500,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -9079,7 +9518,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
       "airDate": "2026-01-07",
       "ratingScore": 7.4,
-      "popularity": 1013,
+      "popularity": 1014,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -9191,7 +9630,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204747-INMrngH10Kwq.png",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 24251,
+      "popularity": 24480,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -9222,6 +9661,16 @@
         {
           "site": "tmdb",
           "id": "tv/63926/season/3/episode/13"
+        },
+        {
+          "site": "unext",
+          "id": "SID0328212",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "一拳超人|ワンパンマン"
         }
       ],
       "isAdult": false,
@@ -9273,7 +9722,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205130-oasZ91IQMhMN.jpg",
       "airDate": "2026-01-07",
       "ratingScore": 0,
-      "popularity": 10010,
+      "popularity": 10179,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -9329,6 +9778,10 @@
           "id": "593-19",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "历史之眼|歷史之眼|ヒストリエ"
         }
       ],
       "isAdult": false,
@@ -9384,7 +9837,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205430-IHRAUif90fki.png",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 4187,
+      "popularity": 4321,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -9410,6 +9863,22 @@
         {
           "site": "tmdb",
           "id": "tv/310112"
+        },
+        {
+          "site": "nicovideo",
+          "id": "boukensha-license",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328220",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "大叔|冒険者ライセンス"
         }
       ],
       "isAdult": false,
@@ -9465,7 +9934,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
       "airDate": "2026-10-11",
       "ratingScore": 6.6,
-      "popularity": 34575,
+      "popularity": 34846,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -9517,7 +9986,7 @@
         },
         {
           "site": "dmhy",
-          "id": "沒有 信徒 女神"
+          "id": "一起攻略异世界"
         },
         {
           "site": "danime",
@@ -9554,6 +10023,10 @@
         {
           "site": "mal",
           "id": "63292"
+        },
+        {
+          "site": "anidb",
+          "id": "19822"
         }
       ],
       "isAdult": false,
@@ -9585,7 +10058,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "airDate": "2026-10-09",
       "ratingScore": 7.7,
-      "popularity": 75828,
+      "popularity": 76162,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -9596,8 +10069,8 @@
         "恋爱",
         "病娇",
         "女性向",
-        "女主",
         "婚姻",
+        "女主",
         "猎奇/血腥",
         "历史",
         "生存"
@@ -9738,7 +10211,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png",
       "airDate": "2026-10-01",
       "ratingScore": 6.9,
-      "popularity": 23022,
+      "popularity": 23068,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -9875,8 +10348,8 @@
       ],
       "tags": [
         "音乐",
-        "偶像",
         "女主",
+        "偶像",
         "少儿向"
       ],
       "sites": [
@@ -9934,7 +10407,7 @@
         },
         {
           "site": "dmhy",
-          "id": "拜託|拜托 美妙公主"
+          "id": "拜托了偶像公主"
         }
       ],
       "isAdult": false,
@@ -9955,38 +10428,34 @@
         },
         {
           "n": 40,
-          "t": 1798936200
-        },
-        {
-          "n": 41,
           "t": 1799541000
         },
         {
-          "n": 42,
+          "n": 41,
           "t": 1800145800
         },
         {
-          "n": 43,
+          "n": 42,
           "t": 1800750600
         },
         {
-          "n": 44,
+          "n": 43,
           "t": 1801355400
         },
         {
-          "n": 45,
+          "n": 44,
           "t": 1801960200
         },
         {
-          "n": 46,
+          "n": 45,
           "t": 1802565000
         },
         {
-          "n": 47,
+          "n": 46,
           "t": 1803169800
         },
         {
-          "n": 48,
+          "n": 47,
           "t": 1803774600
         }
       ]
@@ -10002,7 +10471,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206798-l3AEHqEbKlUi.png",
       "airDate": "2027-01-03",
       "ratingScore": 0,
-      "popularity": 5768,
+      "popularity": 5935,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -10041,6 +10510,10 @@
         {
           "site": "tmdb",
           "id": "tv/312047"
+        },
+        {
+          "site": "dmhy",
+          "id": "剑圣女师傅的幸福同居生|毎日幸せです"
         }
       ],
       "isAdult": false,
@@ -10096,7 +10569,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
       "airDate": "2026-10-11",
       "ratingScore": 8,
-      "popularity": 36456,
+      "popularity": 36539,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -10140,7 +10613,7 @@
         },
         {
           "site": "dmhy",
-          "id": "龍珠超 比魯斯"
+          "id": "龙珠超|ドラゴンボール超"
         },
         {
           "site": "tmdb",
@@ -10256,7 +10729,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
       "airDate": "2026-10-06",
       "ratingScore": 7.4,
-      "popularity": 40011,
+      "popularity": 40170,
       "totalEpisodes": 25,
       "genres": [
         "动作",
@@ -10337,7 +10810,7 @@
         },
         {
           "site": "dmhy",
-          "id": "亂世千金"
+          "id": "乱世千金|凶乱令嬢ニア・リストン"
         },
         {
           "site": "prime",
@@ -10409,7 +10882,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 7.9,
-      "popularity": 45318,
+      "popularity": 45484,
       "totalEpisodes": 12,
       "genres": [
         "奇幻",
@@ -10484,7 +10957,7 @@
         },
         {
           "site": "dmhy",
-          "id": "戀愛藥 魔女"
+          "id": "来做恋爱药的魔女|身为魔女的我"
         },
         {
           "site": "tmdb",
@@ -10530,7 +11003,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207251-1opGPW7xVHQ8.jpg",
       "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 8345,
+      "popularity": 8476,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -10539,10 +11012,10 @@
       "tags": [
         "动作",
         "搞笑",
-        "黑手党",
-        "群像",
+        "少年向",
         "男主",
-        "少年向"
+        "群像",
+        "黑手党"
       ],
       "sites": [
         {
@@ -10568,6 +11041,34 @@
           "id": "142-11",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLfmN3kj7qXUg",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer",
+          "id": "149623",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer_hk",
+          "id": "149623",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "muse_hk",
+          "id": "PLGsBfVecTiuw",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "入间同学入魔了|魔入りました"
         }
       ],
       "isAdult": false,
@@ -10623,7 +11124,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207328-IukfCTafnp3u.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 3196,
+      "popularity": 3302,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -10679,6 +11180,24 @@
           "id": "247-24",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "ani_one",
+          "id": "PLCOfxshLb8dE",
+          "url": "https://www.youtube.com/show/VLPLCOfxshLb8dE?season=1&sbp=CgExGgBAAUoNUFNRUmQ0eTY2RjZ5OA%253D%253D",
+          "begin": "2027-01-03T13:00:00.000Z",
+          "broadcast": "R/2027-01-03T13:00:00.000Z/P7D"
+        },
+        {
+          "site": "ani_one_asia",
+          "id": "PLWSiseRnpL04",
+          "url": "https://www.youtube.com/show/VLPLWSiseRnpL04?season=1&sbp=CgExGgBAAUoNUFNBcnd5eDN0b2lQbw%253D%253D",
+          "begin": "2027-01-03T13:00:00.000Z",
+          "broadcast": "R/2027-01-03T13:00:00.000Z/P7D"
+        },
+        {
+          "site": "dmhy",
+          "id": "阿兹利的贤者之道|悠久愚者．阿茲利的賢者之道|賢者のすゝめ"
         }
       ],
       "isAdult": false,
@@ -10730,7 +11249,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "airDate": "2026-10-06",
       "ratingScore": 7.4,
-      "popularity": 68630,
+      "popularity": 68867,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -10885,7 +11404,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 6293,
+      "popularity": 6497,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -10927,6 +11446,10 @@
           "id": "54-133",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "转生为胖恶女后|おデブ悪女に転生したら"
         }
       ],
       "isAdult": false,
@@ -10982,7 +11505,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207809-cpS7CAyjN7iP.jpg",
       "airDate": "2026-07-07",
       "ratingScore": 6.1,
-      "popularity": 12831,
+      "popularity": 12838,
       "totalEpisodes": 24,
       "genres": [
         "动作",
@@ -11108,7 +11631,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208025-JKvqWNr8rz8l.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.6,
-      "popularity": 38024,
+      "popularity": 38186,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -11175,7 +11698,7 @@
         },
         {
           "site": "dmhy",
-          "id": "黑暗召喚師 地下恋愛"
+          "id": "Summoner|ダークサモナーとデキている"
         },
         {
           "site": "prime",
@@ -11215,7 +11738,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208766-FIvJRb63ztBJ.jpg",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 11698,
+      "popularity": 11861,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -11259,6 +11782,10 @@
           "id": "26-280",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "BLESS|ブレス"
         }
       ],
       "isAdult": false,
@@ -11310,7 +11837,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209032-R0gP5IFdk7Vd.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 7.1,
-      "popularity": 1677,
+      "popularity": 1680,
       "totalEpisodes": 12,
       "genres": [
         "魔法少女",
@@ -11329,18 +11856,6 @@
         "外星人"
       ],
       "sites": [
-        {
-          "site": "gamer",
-          "id": "154362",
-          "begin": "2026-10-04T14:00:00.000Z",
-          "broadcast": "R/2026-10-04T14:00:00.000Z/P7D"
-        },
-        {
-          "site": "gamer_hk",
-          "id": "154362",
-          "begin": "2026-10-04T14:00:00.000Z",
-          "broadcast": "R/2026-10-04T14:00:00.000Z/P7D"
-        },
         {
           "site": "acgnx",
           "id": "魔法 姐妹 露露 莉莉"
@@ -11395,6 +11910,14 @@
         {
           "site": "anibt",
           "id": "634210"
+        },
+        {
+          "site": "mal",
+          "id": "63667"
+        },
+        {
+          "site": "anidb",
+          "id": "20120"
         }
       ],
       "isAdult": false,
@@ -11422,7 +11945,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
       "airDate": "2026-10-05",
       "ratingScore": 6.6,
-      "popularity": 29707,
+      "popularity": 29797,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -11563,7 +12086,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209221-QBpwh553rVNr.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 4374,
+      "popularity": 4453,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -11613,6 +12136,10 @@
         {
           "site": "tmdb",
           "id": "tv/316521"
+        },
+        {
+          "site": "dmhy",
+          "id": "Tensei|Isekai"
         }
       ],
       "isAdult": false,
@@ -11664,7 +12191,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209224-yaEd8jRwXT7R.png",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 3321,
+      "popularity": 3470,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -11721,6 +12248,10 @@
         {
           "site": "tmdb",
           "id": "tv/346378"
+        },
+        {
+          "site": "dmhy",
+          "id": "玩家从〈New|ゲーマーは"
         }
       ],
       "isAdult": false,
@@ -11772,7 +12303,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 7.2,
-      "popularity": 7326,
+      "popularity": 7344,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -11856,7 +12387,7 @@
         },
         {
           "site": "dmhy",
-          "id": "來自遠方"
+          "id": "来自远方|彼方から"
         },
         {
           "site": "anidb",
@@ -11924,7 +12455,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209499-S0sWFrCpft85.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 6.5,
-      "popularity": 11548,
+      "popularity": 11570,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -12020,7 +12551,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
       "airDate": "2026-10-06",
       "ratingScore": 6.6,
-      "popularity": 28884,
+      "popularity": 28956,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -12140,7 +12671,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209562-kQQbTKDuql9p.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 5.4,
-      "popularity": 5705,
+      "popularity": 5717,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -12266,8 +12797,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209709-Wz8BKL1fm5MC.png",
       "airDate": "2026-10-03",
-      "ratingScore": 6.1,
-      "popularity": 394,
+      "ratingScore": 6.2,
+      "popularity": 395,
       "totalEpisodes": 0,
       "genres": [],
       "tags": [
@@ -12299,6 +12830,14 @@
         {
           "site": "tmdb",
           "id": "tv/337195"
+        },
+        {
+          "site": "mal",
+          "id": "63901"
+        },
+        {
+          "site": "anidb",
+          "id": "20441"
         }
       ],
       "isAdult": false,
@@ -12326,7 +12865,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 7.9,
-      "popularity": 21357,
+      "popularity": 21416,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -12409,7 +12948,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209980-CTTwiweBKBS2.png",
       "airDate": "2027-01-12",
       "ratingScore": 0,
-      "popularity": 18048,
+      "popularity": 18336,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -12465,6 +13004,22 @@
           "id": "172-54",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLFPjYERQNcLc",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "muse_hk",
+          "id": "PLID1WMt9xVcM",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "在现实世界照样无敌|在異世界獲得超強能力的我|レベルアップ"
         }
       ],
       "isAdult": false,
@@ -12512,7 +13067,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209982-4qVPmKV8LmXS.png",
       "airDate": "2026-05-01",
       "ratingScore": 5.9,
-      "popularity": 726,
+      "popularity": 727,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -12546,7 +13101,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210157-imNeWrCSUsez.jpg",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 1933,
+      "popularity": 1956,
       "totalEpisodes": 7,
       "genres": [
         "音乐",
@@ -12572,6 +13127,28 @@
         {
           "site": "tmdb",
           "id": "tv/318311"
+        },
+        {
+          "site": "nicovideo",
+          "id": "lovelive-hasunosora",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer",
+          "id": "155171",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer_hk",
+          "id": "155171",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "学园偶像俱乐部|ラブライブ"
         }
       ],
       "isAdult": false,
@@ -12619,7 +13196,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx210199-THddm86dG5PI.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 6053,
+      "popularity": 6110,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -12650,6 +13227,10 @@
         {
           "site": "tmdb",
           "id": "tv/238843/season/2"
+        },
+        {
+          "site": "dmhy",
+          "id": "杀手寓言|ザ・ファブル"
         }
       ],
       "isAdult": false,
@@ -12701,7 +13282,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211070-tyvpjqxP1ctx.png",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 2868,
+      "popularity": 2916,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -12738,6 +13319,10 @@
           "id": "115-144",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "笔手铐和事实婚|ペンと手錠と事実婚"
         }
       ],
       "isAdult": false,
@@ -12789,7 +13374,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211258-fVTbozNEWTJ1.jpg",
       "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 4093,
+      "popularity": 4295,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -12837,6 +13422,10 @@
           "id": "25-347",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "异世界生活日记|アラフォー賢者の異世界生活日記"
         }
       ],
       "isAdult": false,
@@ -12892,7 +13481,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
       "airDate": "2026-10-07",
       "ratingScore": 7.2,
-      "popularity": 29983,
+      "popularity": 30089,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -12994,6 +13583,14 @@
           "id": "B0HLSCSQPW",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "64084"
+        },
+        {
+          "site": "anidb",
+          "id": "20035"
         }
       ],
       "isAdult": false,
@@ -13021,7 +13618,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211877-yWQ2r7XmWvG6.jpg",
       "airDate": "2026-10-04",
       "ratingScore": 4.7,
-      "popularity": 17248,
+      "popularity": 17271,
       "totalEpisodes": 12,
       "genres": [
         "剧情",
@@ -13092,7 +13689,7 @@
         },
         {
           "site": "dmhy",
-          "id": "女友 朋友"
+          "id": "女友的朋友|彼女の友達"
         },
         {
           "site": "abema",
@@ -13126,7 +13723,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
       "airDate": "2026-10-01",
       "ratingScore": 6.8,
-      "popularity": 2897,
+      "popularity": 2902,
       "totalEpisodes": 12,
       "genres": [
         "奇幻",
@@ -13214,6 +13811,14 @@
         {
           "site": "tmdb",
           "id": "tv/293124/season/2"
+        },
+        {
+          "site": "mal",
+          "id": "64180"
+        },
+        {
+          "site": "anidb",
+          "id": "20433"
         }
       ],
       "isAdult": false,
@@ -13256,6 +13861,10 @@
         {
           "site": "mal",
           "id": "64210"
+        },
+        {
+          "site": "anidb",
+          "id": "20054"
         }
       ],
       "isAdult": false,
@@ -13278,8 +13887,8 @@
       "status": "FINISHED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
       "airDate": "2026-10-08",
-      "ratingScore": 6.4,
-      "popularity": 28480,
+      "ratingScore": 6.3,
+      "popularity": 28561,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -13290,8 +13899,8 @@
         "动作",
         "冒险",
         "奇幻",
-        "校园",
         "男主",
+        "校园",
         "剑术"
       ],
       "sites": [
@@ -13380,6 +13989,14 @@
           "id": "B0HKFY27G3",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "64254"
+        },
+        {
+          "site": "anidb",
+          "id": "20065"
         }
       ],
       "isAdult": false,
@@ -13407,7 +14024,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
       "airDate": "2026-10-03",
       "ratingScore": 7.3,
-      "popularity": 9276,
+      "popularity": 9309,
       "totalEpisodes": 20,
       "genres": [
         "剧情",
@@ -13448,7 +14065,7 @@
         },
         {
           "site": "dmhy",
-          "id": "七葉樹王國 騎士"
+          "id": "七叶树王国的|マロニエ王国の七人の騎士"
         },
         {
           "site": "prime",
@@ -13518,7 +14135,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 8,
-      "popularity": 101052,
+      "popularity": 101496,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -13635,7 +14252,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213052-RzCXgG576ilW.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 6344,
+      "popularity": 6433,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -13669,6 +14286,16 @@
           "id": "26-278",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328185",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "爱情接合器|電撃デイジー"
         }
       ],
       "isAdult": false,
@@ -13720,7 +14347,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213068-aFSedkY5bQ4m.png",
       "airDate": "2026-10-07",
       "ratingScore": 5,
-      "popularity": 4263,
+      "popularity": 4279,
       "totalEpisodes": 12,
       "genres": [
         "动作",
@@ -13873,6 +14500,14 @@
         {
           "site": "tmdb",
           "id": "tv/337299"
+        },
+        {
+          "site": "mal",
+          "id": "64430"
+        },
+        {
+          "site": "anidb",
+          "id": "20449"
         }
       ],
       "isAdult": false,
@@ -13940,7 +14575,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213360-xNEWCLeQkXkI.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 9997,
+      "popularity": 10095,
       "totalEpisodes": 0,
       "genres": [
         "剧情"
@@ -13982,6 +14617,10 @@
         {
           "site": "tmdb",
           "id": "tv/297438/season/2"
+        },
+        {
+          "site": "dmhy",
+          "id": "朱音落语|あかね噺"
         }
       ],
       "isAdult": false,
@@ -14032,8 +14671,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
       "airDate": "2027-01-04",
-      "ratingScore": 0,
-      "popularity": 6264,
+      "ratingScore": 7.4,
+      "popularity": 9778,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14052,14 +14691,14 @@
         {
           "site": "gamer",
           "id": "152722",
-          "begin": "",
-          "broadcast": ""
+          "begin": "2026-12-31T14:30:00.000Z",
+          "broadcast": "R/2026-12-31T14:30:00.000Z/P7D"
         },
         {
           "site": "gamer_hk",
           "id": "152722",
-          "begin": "",
-          "broadcast": ""
+          "begin": "2026-12-31T14:30:00.000Z",
+          "broadcast": "R/2026-12-31T14:30:00.000Z/P7D"
         },
         {
           "site": "unext",
@@ -14084,6 +14723,40 @@
         {
           "site": "tmdb",
           "id": "tv/337733"
+        },
+        {
+          "site": "crunchyroll",
+          "id": "GT00392351",
+          "begin": "2026-12-31T14:30:00.000Z",
+          "broadcast": "R/2026-12-31T14:30:00.000Z/P7D"
+        },
+        {
+          "site": "nicovideo",
+          "id": "sudachi-anime",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "ani_one",
+          "id": "PLfpMKzlnddF8",
+          "url": "https://www.youtube.com/show/VLPLfpMKzlnddF8?season=1&sbp=CgExGgBAAUoNUFNkS2pZYVM0NFVndw%253D%253D",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "ani_one_asia",
+          "id": "PLYHx3n_l2Qw8",
+          "url": "https://www.youtube.com/show/VLPLYHx3n_l2Qw8?season=1&sbp=CgExGgBAAUoNUFNTazFjdFNhaS1yaw%253D%253D",
+          "begin": "2026-12-31T14:30:09.000Z",
+          "broadcast": "R/2026-12-31T14:30:09.000Z/P7D"
+        },
+        {
+          "site": "anibt",
+          "id": "663525"
+        },
+        {
+          "site": "dmhy",
+          "id": "离巢的魔王城|啟程的魔王城|すだちの魔王城"
         }
       ],
       "isAdult": false,
@@ -14139,16 +14812,16 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213498-8cGkVASJBcAL.jpg",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 1417,
+      "popularity": 1465,
       "totalEpisodes": 0,
       "genres": [
         "日常"
       ],
       "tags": [
         "日常",
-        "旅行",
+        "女主",
         "美食料理",
-        "女主"
+        "旅行"
       ],
       "sites": [
         {
@@ -14186,6 +14859,10 @@
           "id": "169-159",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "用锅子挡子弹|鍋に弾丸を受けながら"
         }
       ],
       "isAdult": false,
@@ -14227,6 +14904,137 @@
       ]
     },
     {
+      "anilistId": 213657,
+      "bgmId": 664389,
+      "title": "夜桜さんちの大作戦 第2期 第2クール",
+      "titleCn": "夜樱家的大作战 第二季 第2部分",
+      "countryOfOrigin": "JP",
+      "format": "TV",
+      "status": "FINISHED",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg",
+      "airDate": "2026-10-11",
+      "ratingScore": 7.5,
+      "popularity": 12976,
+      "totalEpisodes": 12,
+      "genres": [
+        "动作",
+        "搞笑",
+        "恋爱"
+      ],
+      "tags": [
+        "动作",
+        "搞笑",
+        "恋爱",
+        "群像",
+        "家庭"
+      ],
+      "sites": [
+        {
+          "site": "gamer",
+          "id": "141776",
+          "begin": "2026-10-11T08:30:00.000Z",
+          "broadcast": "R/2026-10-11T08:30:00.000Z/P7D"
+        },
+        {
+          "site": "gamer_hk",
+          "id": "141776",
+          "begin": "2026-10-11T08:30:00.000Z",
+          "broadcast": "R/2026-10-11T08:30:00.000Z/P7D"
+        },
+        {
+          "site": "acgnx",
+          "id": "夜櫻家"
+        },
+        {
+          "site": "anibt",
+          "id": "664389"
+        },
+        {
+          "site": "dmhy",
+          "id": "夜櫻家大作戰|夜樱家的大作战"
+        },
+        {
+          "site": "bangumi_moe",
+          "id": "6abdf90198d9339c5c743162"
+        },
+        {
+          "site": "viu",
+          "id": "3042670",
+          "begin": "2026-10-11T08:30:00.000Z",
+          "broadcast": "R/2026-10-11T08:30:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0GWK27Y1Q",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0282771",
+          "begin": "2026-10-11T08:30:00.000Z",
+          "broadcast": "R/2026-10-11T08:30:00.000Z/P7D"
+        },
+        {
+          "site": "danime",
+          "id": "28826",
+          "begin": "2026-10-16T08:30:00.000Z",
+          "broadcast": "R/2026-10-16T08:30:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "11-60",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "netflix",
+          "id": "81766575",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/216467/season/2/episode/13"
+        },
+        {
+          "site": "mikan",
+          "id": "4101"
+        },
+        {
+          "site": "disneyplus",
+          "id": "5cbd418e-4e22-4c40-a7a6-8c09ca2b7ef6",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "64503"
+        },
+        {
+          "site": "anidb",
+          "id": "20142"
+        }
+      ],
+      "isAdult": false,
+      "startYear": 2026,
+      "startMonth": 10,
+      "episodes": [
+        {
+          "n": 10,
+          "t": 1797148800
+        },
+        {
+          "n": 11,
+          "t": 1797753600
+        },
+        {
+          "n": 12,
+          "t": 1798358400
+        }
+      ]
+    },
+    {
       "anilistId": 213658,
       "bgmId": 664395,
       "title": "ダイヤのA actⅡ -Second Season- 第2クール",
@@ -14237,7 +15045,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png",
       "airDate": "2026-10-11",
       "ratingScore": 8.4,
-      "popularity": 5841,
+      "popularity": 5873,
       "totalEpisodes": 12,
       "genres": [
         "运动"
@@ -14264,7 +15072,7 @@
         },
         {
           "site": "dmhy",
-          "id": "鑽石王牌"
+          "id": "钻石王牌|ダイヤのA"
         },
         {
           "site": "tmdb",
@@ -14304,6 +15112,14 @@
           "id": "771c7ccd-a1c2-433d-b96e-365fbfac4649",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "64505"
+        },
+        {
+          "site": "anidb",
+          "id": "20143"
         }
       ],
       "isAdult": false,
@@ -14335,7 +15151,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213752-YfDpYySkg9ZM.jpg",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 20353,
+      "popularity": 20558,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14350,8 +15166,8 @@
         "恋爱",
         "婚姻",
         "都市奇幻",
-        "男主",
-        "少年向"
+        "少年向",
+        "男主"
       ],
       "sites": [
         {
@@ -14383,6 +15199,22 @@
         {
           "site": "tmdb",
           "id": "tv/301944/season/2"
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLOyH4_BNky0E",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328215",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "婚姻剧毒|マリッジトキシン"
         }
       ],
       "isAdult": false,
@@ -14434,7 +15266,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
       "airDate": "2026-10-01",
       "ratingScore": 8.6,
-      "popularity": 51703,
+      "popularity": 51994,
       "totalEpisodes": 13,
       "genres": [
         "搞笑",
@@ -14449,8 +15281,8 @@
         "日常",
         "校园",
         "少女向",
-        "女主",
         "青春成长",
+        "女主",
         "三角恋",
         "男主",
         "群像",
@@ -14508,6 +15340,22 @@
           "id": "f2a6f7a8-95eb-4463-88f9-5f45e17bc597",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "64534"
+        },
+        {
+          "site": "anidb",
+          "id": "20168"
+        },
+        {
+          "site": "acgnx",
+          "id": "冰之城牆"
+        },
+        {
+          "site": "dmhy",
+          "id": "冰之城墙|氷の城壁"
         }
       ],
       "isAdult": false,
@@ -14535,7 +15383,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213877-Qw4fKRit5DP3.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 7654,
+      "popularity": 7800,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14546,11 +15394,11 @@
         "动作",
         "搞笑",
         "超自然",
-        "猎奇/血腥",
         "反英雄",
+        "猎奇/血腥",
         "女主",
-        "百合",
         "警察",
+        "百合",
         "侦探",
         "青年向"
       ],
@@ -14596,6 +15444,10 @@
           "id": "11-92",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "蝙蝠杀手|ムルシエラゴ"
         }
       ],
       "isAdult": false,
@@ -14647,7 +15499,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214049-8lsk5vf0XIdu.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 3480,
+      "popularity": 3554,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -14701,6 +15553,10 @@
           "id": "SID0328161",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "伤口与绷带|傷口と包帯"
         }
       ],
       "isAdult": false,
@@ -14752,7 +15608,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214055-TiRmRTuElSJb.jpg",
       "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 3587,
+      "popularity": 3712,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -14806,6 +15662,10 @@
         {
           "site": "tmdb",
           "id": "tv/329093"
+        },
+        {
+          "site": "dmhy",
+          "id": "TSUGUMI"
         }
       ],
       "isAdult": false,
@@ -14887,7 +15747,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214461-CDL87KmAgfe8.png",
       "airDate": "2027-01-10",
       "ratingScore": 0,
-      "popularity": 3466,
+      "popularity": 3587,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -14923,6 +15783,22 @@
         {
           "site": "tmdb",
           "id": "tv/329848"
+        },
+        {
+          "site": "nicovideo",
+          "id": "shinnoseijo-anime",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0328213",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "所以|真の聖女である私は追放されました"
         }
       ],
       "isAdult": false,
@@ -14974,7 +15850,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214537-iwCVAJaviFw2.png",
       "airDate": "2027-01-08",
       "ratingScore": 0,
-      "popularity": 443,
+      "popularity": 453,
       "totalEpisodes": 0,
       "genres": [],
       "tags": [
@@ -14988,6 +15864,10 @@
         {
           "site": "anidb",
           "id": "20003"
+        },
+        {
+          "site": "dmhy",
+          "id": "卡片战斗先导者|カードファイト"
         }
       ],
       "isAdult": false,
@@ -15032,14 +15912,14 @@
       "anilistId": 214593,
       "bgmId": 688204,
       "title": "ゆうさんち！from 遊ハち",
-      "titleCn": null,
+      "titleCn": "欢迎光临游之家！from Yu-hachi",
       "countryOfOrigin": "JP",
       "format": "TV_SHORT",
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
       "airDate": "2026-10-05",
       "ratingScore": 5.4,
-      "popularity": 195,
+      "popularity": 194,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -15109,6 +15989,14 @@
           "id": "155759",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "64717"
+        },
+        {
+          "site": "anidb",
+          "id": "20463"
         }
       ],
       "isAdult": false,
@@ -15144,7 +16032,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png",
       "airDate": "2026-09-04",
       "ratingScore": 5.9,
-      "popularity": 2264,
+      "popularity": 2269,
       "totalEpisodes": 14,
       "genres": [
         "搞笑",
@@ -15193,6 +16081,10 @@
         {
           "site": "anibt",
           "id": "675448"
+        },
+        {
+          "site": "anidb",
+          "id": "20339"
         }
       ],
       "isAdult": false,
@@ -15214,6 +16106,77 @@
       ]
     },
     {
+      "anilistId": 214968,
+      "bgmId": 694622,
+      "title": "ねずみくんのチョッキ (TV) 第2期",
+      "titleCn": null,
+      "countryOfOrigin": "JP",
+      "format": "TV_SHORT",
+      "status": "RELEASING",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214968-rrPSP2nKF40C.jpg",
+      "airDate": "2026-10-03",
+      "ratingScore": 3.2,
+      "popularity": 82,
+      "totalEpisodes": 0,
+      "genres": [
+        "奇幻"
+      ],
+      "tags": [
+        "奇幻"
+      ],
+      "sites": [
+        {
+          "site": "bangumi_moe",
+          "id": "6abdf90f98d9339c5c7431c2"
+        },
+        {
+          "site": "unext",
+          "id": "SID0300822",
+          "begin": "2026-10-03T03:00:00.000Z",
+          "broadcast": "R/2026-10-03T03:00:00.000Z/P7D"
+        },
+        {
+          "site": "danime",
+          "id": "28900",
+          "begin": "2026-10-03T02:00:00.000Z",
+          "broadcast": "R/2026-10-03T02:00:00.000Z/P7D"
+        },
+        {
+          "site": "anibt",
+          "id": "694622"
+        },
+        {
+          "site": "acgnx",
+          "id": "鼠小弟 背心"
+        },
+        {
+          "site": "dmhy",
+          "id": "鼠小弟 背心"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/299962/season/1/episode/14"
+        },
+        {
+          "site": "mal",
+          "id": "64789"
+        }
+      ],
+      "isAdult": false,
+      "startYear": 2026,
+      "startMonth": 10,
+      "episodes": [
+        {
+          "n": 11,
+          "t": 1797035400
+        },
+        {
+          "n": 12,
+          "t": 1797640200
+        }
+      ]
+    },
+    {
       "anilistId": 214969,
       "bgmId": 694505,
       "title": "赤ずきん、旅の途中で死体と出会う。",
@@ -15224,7 +16187,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214969-ODQE9OC4V2G6.jpg",
       "airDate": "2027-01-11",
       "ratingScore": 0,
-      "popularity": 2916,
+      "popularity": 2998,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -15265,6 +16228,24 @@
         {
           "site": "tmdb",
           "id": "tv/345018"
+        },
+        {
+          "site": "ani_one",
+          "id": "PLY3GvISG-uC4",
+          "url": "https://www.youtube.com/show/VLPLY3GvISG-uC4?season=1&sbp=CgExGgBAAUoNUFNRekNGdWlqZ05ZQQ%253D%253D",
+          "begin": "2027-01-03T14:00:00.000Z",
+          "broadcast": "R/2027-01-03T14:00:00.000Z/P7D"
+        },
+        {
+          "site": "ani_one_asia",
+          "id": "PLEo7TyckWf3k",
+          "url": "https://www.youtube.com/show/VLPLEo7TyckWf3k?season=1&sbp=CgExGgBAAUoNUFNaTjVYM1FIX21jRQ%253D%253D",
+          "begin": "2027-01-03T14:00:00.000Z",
+          "broadcast": "R/2027-01-03T14:00:00.000Z/P7D"
+        },
+        {
+          "site": "dmhy",
+          "id": "小红帽在旅途中|赤ずきん"
         }
       ],
       "isAdult": false,
@@ -15316,7 +16297,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215527-OggEWJJVg8pI.png",
       "airDate": "2026-12-01",
       "ratingScore": 9.2,
-      "popularity": 372,
+      "popularity": 371,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -15350,7 +16331,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215695-yMA5eRI5lz9f.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 293,
+      "popularity": 294,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -15402,14 +16383,14 @@
       "anilistId": 215835,
       "bgmId": 697060,
       "title": "うまゆるふるげ〜と!",
-      "titleCn": null,
+      "titleCn": "马娘摇曳 Full Gate！",
       "countryOfOrigin": "JP",
       "format": "ONA",
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215835-B0seSw93V5qM.png",
       "airDate": "2026-09-27",
       "ratingScore": 7.5,
-      "popularity": 3531,
+      "popularity": 3536,
       "totalEpisodes": 26,
       "genres": [
         "搞笑",
@@ -15418,8 +16399,8 @@
       "tags": [
         "搞笑",
         "日常",
-        "女主",
         "兽耳",
+        "女主",
         "偶像",
         "美食料理"
       ],
@@ -15433,6 +16414,14 @@
         {
           "site": "anibt",
           "id": "697060"
+        },
+        {
+          "site": "mal",
+          "id": "64867"
+        },
+        {
+          "site": "anidb",
+          "id": "20425"
         }
       ],
       "isAdult": false,
@@ -15488,7 +16477,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215989-jXzvgQ6QVAhj.png",
       "airDate": "2026-11-01",
       "ratingScore": 6.4,
-      "popularity": 412,
+      "popularity": 418,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -15516,9 +16505,9 @@
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216404-FnJwb9h3Bn0Y.jpg",
-      "airDate": "2027-01-01",
+      "airDate": "2027-01-07",
       "ratingScore": 0,
-      "popularity": 1076,
+      "popularity": 1103,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -15531,7 +16520,24 @@
         "日常",
         "BL"
       ],
-      "sites": [],
+      "sites": [
+        {
+          "site": "gamer",
+          "id": "156296",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer_hk",
+          "id": "156296",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "64906"
+        }
+      ],
       "isAdult": false,
       "startYear": 2027,
       "startMonth": 1,
@@ -15581,7 +16587,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 6.2,
-      "popularity": 2213,
+      "popularity": 2217,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -15664,7 +16670,7 @@
         },
         {
           "site": "dmhy",
-          "id": "Keroro軍曹"
+          "id": "Keroro军曹|KERORO|ケロロ軍曹"
         },
         {
           "site": "anidb",
@@ -15727,8 +16733,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png",
       "airDate": "2026-12-01",
-      "ratingScore": 5.1,
-      "popularity": 333,
+      "ratingScore": 5.3,
+      "popularity": 339,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -15762,7 +16768,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-ZgSowlLTtu3G.png",
       "airDate": "2027-01-06",
       "ratingScore": 0,
-      "popularity": 15591,
+      "popularity": 15909,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -15806,6 +16812,10 @@
         {
           "site": "tmdb",
           "id": "tv/334591"
+        },
+        {
+          "site": "dmhy",
+          "id": "hunter|死して生きるSSS級ハンター"
         }
       ],
       "isAdult": false,
@@ -15850,14 +16860,14 @@
       "anilistId": 216858,
       "bgmId": 701566,
       "title": "ハルとゲン ～70歳、はじめての子育て～",
-      "titleCn": null,
+      "titleCn": "春与源 ～70岁才开始的育儿人生～",
       "countryOfOrigin": "JP",
       "format": "TV_SHORT",
       "status": "NOT_YET_RELEASED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216858-NzPvwHTaYzID.png",
-      "airDate": "2027-01-01",
+      "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 177,
+      "popularity": 180,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -15865,7 +16875,24 @@
       "tags": [
         "日常"
       ],
-      "sites": [],
+      "sites": [
+        {
+          "site": "gamer",
+          "id": "156359",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer_hk",
+          "id": "156359",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "65223"
+        }
+      ],
       "isAdult": false,
       "startYear": 2027,
       "startMonth": 1,
@@ -15918,8 +16945,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216860-ghfSopHbPVNa.png",
       "airDate": "2026-10-04",
-      "ratingScore": 6.8,
-      "popularity": 83,
+      "ratingScore": 6.6,
+      "popularity": 82,
       "totalEpisodes": 0,
       "genres": [
         "日常"
@@ -15949,6 +16976,14 @@
         {
           "site": "anibt",
           "id": "646586"
+        },
+        {
+          "site": "mal",
+          "id": "63823"
+        },
+        {
+          "site": "anidb",
+          "id": "20451"
         }
       ],
       "isAdult": false,
@@ -16016,7 +17051,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg",
       "airDate": "2026-10-02",
       "ratingScore": 6,
-      "popularity": 6689,
+      "popularity": 6771,
       "totalEpisodes": 12,
       "genres": [
         "冒险",
@@ -16085,6 +17120,10 @@
           "id": "54-129",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "anidb",
+          "id": "20379"
         }
       ],
       "isAdult": false,
@@ -16112,7 +17151,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217008-F5nigq5dj2hI.png",
       "airDate": "2027-01-04",
       "ratingScore": 0,
-      "popularity": 674,
+      "popularity": 692,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -16141,6 +17180,16 @@
         {
           "site": "tmdb",
           "id": "tv/337071"
+        },
+        {
+          "site": "unext",
+          "id": "SID0328186",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "dmhy",
+          "id": "新美味大挑战|新美味しんぼ"
         }
       ],
       "isAdult": false,
@@ -16195,8 +17244,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217009-jcuGzZxbNDQo.png",
       "airDate": "2026-12-01",
-      "ratingScore": 5.5,
-      "popularity": 461,
+      "ratingScore": 5.3,
+      "popularity": 468,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -16226,7 +17275,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg",
       "airDate": "2027-01-09",
       "ratingScore": 0,
-      "popularity": 4156,
+      "popularity": 4237,
       "totalEpisodes": 0,
       "genres": [
         "冒险",
@@ -16235,8 +17284,8 @@
       "tags": [
         "冒险",
         "奇幻",
-        "拟似家庭",
-        "治愈"
+        "治愈",
+        "拟似家庭"
       ],
       "sites": [
         {
@@ -16250,6 +17299,24 @@
         {
           "site": "tmdb",
           "id": "tv/284029/season/2"
+        },
+        {
+          "site": "ani_one",
+          "id": "PLDQ6xU2gF79o",
+          "url": "https://www.youtube.com/show/VLPLDQ6xU2gF79o?season=1&sbp=CgExGgBAAUoNUFNjdWNlN1pIbnFQMA%253D%253D",
+          "begin": "2027-01-02T13:30:00.000Z",
+          "broadcast": "R/2027-01-02T13:30:00.000Z/P7D"
+        },
+        {
+          "site": "ani_one_asia",
+          "id": "PLJj3QOznpza8",
+          "url": "https://www.youtube.com/show/VLPLJj3QOznpza8?season=1&sbp=CgExGgBAAUoNUFNKODlGeUlXbUpHcw%253D%253D",
+          "begin": "2027-01-02T13:30:00.000Z",
+          "broadcast": "R/2027-01-02T13:30:00.000Z/P7D"
+        },
+        {
+          "site": "dmhy",
+          "id": "猫与龙|猫と竜"
         }
       ],
       "isAdult": false,
@@ -16305,7 +17372,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217070-Muh7Kjw4RQsi.jpg",
       "airDate": "2026-01-10",
       "ratingScore": 0,
-      "popularity": 15518,
+      "popularity": 15676,
       "totalEpisodes": 0,
       "genres": [
         "剧情",
@@ -16330,6 +17397,10 @@
         {
           "site": "tmdb",
           "id": "tv/286345/season/1/episode/12"
+        },
+        {
+          "site": "dmhy",
+          "id": "虽然我是不完美|我是不才惡女～雛宮蝶鼠互換傳|ふつつかな悪女で"
         }
       ],
       "isAdult": false,
@@ -16381,7 +17452,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217282-fRAAhF2b5eIr.png",
       "airDate": "2026-10-01",
       "ratingScore": 3.3,
-      "popularity": 63,
+      "popularity": 64,
       "totalEpisodes": 10,
       "genres": [
         "搞笑"
@@ -16408,14 +17479,14 @@
       "anilistId": 217433,
       "bgmId": 708167,
       "title": "メラ×デス 死神と僕の異常な恋",
-      "titleCn": null,
+      "titleCn": "至燃×至死 死神与我的异常之恋",
       "countryOfOrigin": "JP",
       "format": "TV",
       "status": "NOT_YET_RELEASED",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217433-VXjZRnGfZLE6.jpg",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 2809,
+      "popularity": 3227,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -16444,6 +17515,30 @@
         {
           "site": "anidb",
           "id": "20421"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/347386"
+        },
+        {
+          "site": "gamer",
+          "id": "156307",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "gamer_hk",
+          "id": "156307",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "anibt",
+          "id": "708167"
+        },
+        {
+          "site": "dmhy",
+          "id": "梅拉×死神|メラ×デス"
         }
       ],
       "isAdult": false,
@@ -16495,7 +17590,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217458-4UzRLv5prn2x.png",
       "airDate": "2026-12-01",
       "ratingScore": 10,
-      "popularity": 237,
+      "popularity": 238,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -16591,6 +17686,10 @@
         {
           "site": "bangumi_moe",
           "id": "6abdf90998d9339c5c743198"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/339181"
         }
       ],
       "isAdult": false,
@@ -16648,6 +17747,14 @@
         {
           "site": "anibt",
           "id": "635258"
+        },
+        {
+          "site": "mal",
+          "id": "65466"
+        },
+        {
+          "site": "anidb",
+          "id": "20452"
         }
       ],
       "isAdult": false,
@@ -16679,7 +17786,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217941-mKLQabW8POTj.png",
       "airDate": "2026-12-01",
       "ratingScore": 5.3,
-      "popularity": 252,
+      "popularity": 253,
       "totalEpisodes": 2,
       "genres": [
         "里番"
@@ -16709,7 +17816,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
       "airDate": "2026-10-03",
       "ratingScore": 4.8,
-      "popularity": 163,
+      "popularity": 164,
       "totalEpisodes": 0,
       "genres": [
         "搞笑"
@@ -16756,11 +17863,19 @@
         },
         {
           "site": "dmhy",
-          "id": "小 狸貓 狐狸"
+          "id": "小狸貓和小狐狸|タヌキとキツネ"
         },
         {
           "site": "tmdb",
           "id": "tv/337290"
+        },
+        {
+          "site": "mal",
+          "id": "64028"
+        },
+        {
+          "site": "anidb",
+          "id": "20450"
         }
       ],
       "isAdult": false,
@@ -16814,41 +17929,6 @@
       ]
     },
     {
-      "anilistId": 218039,
-      "bgmId": 709947,
-      "title": "デヴァンプス",
-      "titleCn": null,
-      "countryOfOrigin": "JP",
-      "format": "ONA",
-      "status": "RELEASING",
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg",
-      "airDate": "2026-12-01",
-      "ratingScore": 7.2,
-      "popularity": 9577,
-      "totalEpisodes": 0,
-      "genres": [
-        "动作",
-        "超自然"
-      ],
-      "tags": [
-        "动作",
-        "超自然",
-        "吸血鬼",
-        "女主",
-        "执事"
-      ],
-      "sites": [],
-      "isAdult": false,
-      "startYear": 2026,
-      "startMonth": 12,
-      "episodes": [
-        {
-          "n": 1,
-          "t": 1796988600
-        }
-      ]
-    },
-    {
       "anilistId": 218532,
       "bgmId": 707667,
       "title": "猫猫のひとりごと 第3期",
@@ -16859,7 +17939,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png",
       "airDate": "2026-10-01",
       "ratingScore": 6.8,
-      "popularity": 872,
+      "popularity": 882,
       "totalEpisodes": 12,
       "genres": [
         "搞笑"
@@ -16893,7 +17973,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218771-E2UxDYr3N8f8.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 281,
+      "popularity": 292,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -16923,7 +18003,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218798-evEmz6NgJ29K.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 401,
+      "popularity": 410,
       "totalEpisodes": 0,
       "genres": [
         "奇幻",
@@ -16955,7 +18035,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218931-m9AdKoWInuM5.png",
       "airDate": "2026-12-01",
       "ratingScore": 6.4,
-      "popularity": 288,
+      "popularity": 291,
       "totalEpisodes": 2,
       "genres": [
         "里番"
@@ -16989,7 +18069,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
       "airDate": "2026-10-09",
       "ratingScore": 6.6,
-      "popularity": 617,
+      "popularity": 624,
       "totalEpisodes": 12,
       "genres": [
         "搞笑",
@@ -17137,7 +18217,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218942-P2vuXzw9knaY.png",
       "airDate": "2026-10-01",
       "ratingScore": 3.1,
-      "popularity": 35,
+      "popularity": 36,
       "totalEpisodes": 12,
       "genres": [
         "奇幻",
@@ -17163,6 +18243,10 @@
         {
           "site": "anibt",
           "id": "704737"
+        },
+        {
+          "site": "anidb",
+          "id": "20437"
         }
       ],
       "isAdult": false,
@@ -17186,7 +18270,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219080-PKzQ2EgMi9c8.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 420,
+      "popularity": 427,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -17220,7 +18304,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219505-HjkAJVkffxS9.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 121,
+      "popularity": 122,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -17279,8 +18363,8 @@
       "status": "RELEASING",
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
       "airDate": "2026-12-27",
-      "ratingScore": 7.9,
-      "popularity": 13203,
+      "ratingScore": 7.8,
+      "popularity": 13778,
       "totalEpisodes": 18,
       "genres": [
         "动作",
@@ -17295,17 +18379,17 @@
         "恋爱",
         "科幻",
         "超自然",
-        "男主",
         "转生",
         "女主",
+        "男主",
         "青年向"
       ],
       "sites": [
         {
           "site": "unext",
           "id": "SID0328188",
-          "begin": "",
-          "broadcast": ""
+          "begin": "2026-12-27T09:00:00.000Z",
+          "broadcast": "R/2026-12-27T09:00:00.000Z/P7D"
         },
         {
           "site": "nicovideo",
@@ -17330,6 +18414,36 @@
         {
           "site": "tmdb",
           "id": "tv/341099"
+        },
+        {
+          "site": "crunchyroll",
+          "id": "GT00384011",
+          "begin": "2026-12-27T09:00:00.000Z",
+          "broadcast": "R/2026-12-27T09:00:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0HL8LL7B9",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "danime",
+          "id": "29446",
+          "begin": "2026-12-27T09:00:00.000Z",
+          "broadcast": "R/2026-12-27T09:00:00.000Z/P7D"
+        },
+        {
+          "site": "mikan",
+          "id": "4136"
+        },
+        {
+          "site": "anibt",
+          "id": "718694"
+        },
+        {
+          "site": "dmhy",
+          "id": "魂环|スピリットサークル"
         }
       ],
       "isAdult": false,
@@ -17409,7 +18523,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219621-1Knelst55abX.jpg",
       "airDate": "2027-01-05",
       "ratingScore": 0,
-      "popularity": 3072,
+      "popularity": 3201,
       "totalEpisodes": 0,
       "genres": [
         "动作"
@@ -17434,6 +18548,10 @@
         {
           "site": "anidb",
           "id": "20528"
+        },
+        {
+          "site": "dmhy",
+          "id": "迷途偶像地狱变|はぐれアイドル地獄変"
         }
       ],
       "isAdult": false,
@@ -17489,7 +18607,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219866-c3SfrQJC1B4c.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 2247,
+      "popularity": 2362,
       "totalEpisodes": 0,
       "genres": [
         "动作",
@@ -17545,6 +18663,51 @@
       ]
     },
     {
+      "anilistId": 219924,
+      "bgmId": 699479,
+      "title": "あたしンちNEXT 3",
+      "titleCn": "我们这一家NEXT 新系列",
+      "countryOfOrigin": "JP",
+      "format": "ONA",
+      "status": "RELEASING",
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219924-QcWVi4SqWsXm.jpg",
+      "airDate": "2027-01-01",
+      "ratingScore": 0,
+      "popularity": 53,
+      "totalEpisodes": 0,
+      "genres": [
+        "搞笑",
+        "日常"
+      ],
+      "tags": [
+        "搞笑",
+        "日常"
+      ],
+      "sites": [
+        {
+          "site": "mal",
+          "id": "65451"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/255083/season/1/episode/11"
+        }
+      ],
+      "isAdult": false,
+      "startYear": 2027,
+      "startMonth": 1,
+      "episodes": [
+        {
+          "n": 1,
+          "t": 1798794000
+        },
+        {
+          "n": 2,
+          "t": 1801818000
+        }
+      ]
+    },
+    {
       "anilistId": 220004,
       "bgmId": 664276,
       "title": "じょせまる",
@@ -17555,7 +18718,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220004-UI3cBUzNxndy.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 56,
+      "popularity": 57,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
@@ -17617,7 +18780,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220266-XySL4gxlSeSI.png",
       "airDate": "2027-02-01",
       "ratingScore": 0,
-      "popularity": 203,
+      "popularity": 209,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -17647,7 +18810,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220267-DCufBYOLtIUP.png",
       "airDate": "2027-02-01",
       "ratingScore": 0,
-      "popularity": 177,
+      "popularity": 182,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -17677,7 +18840,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220346-a7z9jhs0mHrW.png",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 590,
+      "popularity": 606,
       "totalEpisodes": 0,
       "genres": [
         "里番"
@@ -17711,7 +18874,7 @@
       "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220422-82UpI3c4CIPS.jpg",
       "airDate": "2027-01-01",
       "ratingScore": 0,
-      "popularity": 570,
+      "popularity": 592,
       "totalEpisodes": 0,
       "genres": [
         "搞笑",
