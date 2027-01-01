@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2026-12-31T17:43:19.135Z",
+  "generatedAt": "2027-01-01T02:27:32.986Z",
   "total": 132,
   "mappedTotal": 132,
   "items": [
@@ -3861,7 +3861,6 @@
         "奇幻",
         "魔法少女",
         "都市奇幻",
-        "军事",
         "男主",
         "病娇"
       ],
@@ -4491,16 +4490,18 @@
       "genres": [
         "剧情",
         "悬疑",
+        "心理",
         "超自然"
       ],
       "tags": [
         "剧情",
         "悬疑",
+        "心理",
         "超自然",
         "女主",
         "都市奇幻",
-        "青春成长",
-        "吸血鬼"
+        "吸血鬼",
+        "青春成长"
       ],
       "sites": [
         {
@@ -6541,7 +6542,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 432,
+      "popularity": 433,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -6890,7 +6891,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 6.6,
-      "popularity": 300,
+      "popularity": 301,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -7115,29 +7116,6 @@
       "episodes": []
     },
     {
-      "anilistId": 218011,
-      "bgmId": 638081,
-      "title": "タヌキとキツネ",
-      "titleCn": "小狸猫与小狐狸",
-      "countryOfOrigin": "JP",
-      "format": "TV_SHORT",
-      "status": "RELEASING",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
-      "airDate": "2026-10-04",
-      "ratingScore": 4.8,
-      "popularity": 163,
-      "totalEpisodes": 0,
-      "genres": [
-        "搞笑"
-      ],
-      "tags": [
-        "搞笑"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 312309,
       "title": "雪中悍刀行",
@@ -7149,7 +7127,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/7c/dd/312309_V67E7.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6.8,
-      "popularity": 163,
+      "popularity": 164,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -7168,6 +7146,29 @@
         "WEB",
         "TV",
         "四"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 218011,
+      "bgmId": 638081,
+      "title": "タヌキとキツネ",
+      "titleCn": "小狸猫与小狐狸",
+      "countryOfOrigin": "JP",
+      "format": "TV_SHORT",
+      "status": "RELEASING",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
+      "airDate": "2026-10-04",
+      "ratingScore": 4.8,
+      "popularity": 163,
+      "totalEpisodes": 0,
+      "genres": [
+        "搞笑"
+      ],
+      "tags": [
+        "搞笑"
       ],
       "sites": [],
       "episodes": []
@@ -7211,27 +7212,27 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/a5/4a/461585_Wwei9.jpg",
       "airDate": "2026-12-17",
       "ratingScore": 6.1,
-      "popularity": 143,
+      "popularity": 144,
       "totalEpisodes": 26,
       "genres": [
         "国产动画"
       ],
       "tags": [
-        "末世",
-        "奇幻",
-        "国漫",
-        "小说改",
         "2027年1月",
-        "3D",
-        "科幻",
-        "WEB",
+        "国漫",
+        "奇幻",
+        "末世",
         "2026",
+        "科幻",
+        "3D",
+        "小说改",
+        "WEB",
+        "未上映",
         "TV",
-        "异能",
-        "网文改",
         "四",
+        "异能",
         "厕纸",
-        "未上映"
+        "网文改"
       ],
       "sites": [],
       "episodes": []
@@ -7248,7 +7249,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
       "ratingScore": 6.9,
-      "popularity": 120,
+      "popularity": 121,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -7257,28 +7258,28 @@
         "科幻",
         "小说改",
         "WEB",
-        "2027年1月",
         "万维猫动画",
         "2026",
         "短片",
+        "2027年1月",
         "刘慈欣",
         "短片集",
         "原力动画",
         "奇幻",
-        "3D",
-        "国漫",
         "动画剧集",
+        "国漫",
+        "3D",
+        "国创",
+        "2027",
+        "原创",
+        "3dcg",
+        "三体",
+        "2026年12月",
+        "王裕仁",
         "三",
         "Co-authors",
         "剧情",
-        "2026年12月",
-        "王裕仁",
-        "原创",
-        "社会",
-        "三体",
-        "国创",
-        "2027",
-        "3dcg"
+        "社会"
       ],
       "sites": [],
       "episodes": []
@@ -7467,6 +7468,41 @@
     },
     {
       "anilistId": null,
+      "bgmId": 491571,
+      "title": "万相之王",
+      "titleCn": "万相之王",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_PADZ6.jpg",
+      "airDate": "2026-12-27",
+      "ratingScore": 5.8,
+      "popularity": 48,
+      "totalEpisodes": 36,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "战斗",
+        "网文改",
+        "国漫",
+        "WEB",
+        "京阿尼",
+        "小说改",
+        "福利",
+        "中影年年",
+        "玄幻",
+        "3D",
+        "2026",
+        "天蚕土豆",
+        "TV"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
       "bgmId": 390200,
       "title": "列女战纪：女娲石记",
       "titleCn": "列女战纪：女娲石记",
@@ -7495,41 +7531,6 @@
         "国漫",
         "2026",
         "WEBA"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 491571,
-      "title": "万相之王",
-      "titleCn": "万相之王",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/57/96/491571_PADZ6.jpg",
-      "airDate": "2026-12-27",
-      "ratingScore": 5.8,
-      "popularity": 47,
-      "totalEpisodes": 36,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "战斗",
-        "网文改",
-        "国漫",
-        "WEB",
-        "京阿尼",
-        "小说改",
-        "福利",
-        "中影年年",
-        "玄幻",
-        "3D",
-        "2026",
-        "天蚕土豆",
-        "TV"
       ],
       "sites": [],
       "episodes": []
@@ -7571,7 +7572,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/65/9c/389053_Kc3Ox.jpg",
       "airDate": "2026-12-28",
       "ratingScore": 2.5,
-      "popularity": 27,
+      "popularity": 28,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -7665,20 +7666,20 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/5d/87/449352_nlD78.jpg",
       "airDate": "2026-12-31",
       "ratingScore": 0,
-      "popularity": 24,
+      "popularity": 25,
       "totalEpisodes": 15,
       "genres": [
         "国产动画"
       ],
       "tags": [
         "TV",
+        "2026",
         "网文改",
         "启缘映画",
-        "WEB",
-        "2026",
-        "小说改",
+        "国漫",
         "玄幻",
-        "国漫"
+        "小说改",
+        "WEB"
       ],
       "sites": [],
       "episodes": []
