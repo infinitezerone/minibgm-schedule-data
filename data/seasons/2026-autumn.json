@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2026,
   "season": "autumn",
-  "generatedAt": "2027-01-01T12:21:02.546Z",
+  "generatedAt": "2027-01-01T17:53:56.131Z",
   "total": 135,
   "mappedTotal": 135,
   "items": [
@@ -3991,6 +3991,7 @@
         "拟似家庭",
         "少年向",
         "吸血鬼",
+        "百合",
         "赛博朋克",
         "魔物娘",
         "游戏",
@@ -3998,7 +3999,6 @@
         "虚拟世界",
         "大逃杀",
         "生存",
-        "百合",
         "猎奇/血腥",
         "兽耳",
         "同居"
@@ -8162,7 +8162,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/28/7b/507527_8m2wC.jpg",
       "airDate": "2026-12-05",
       "ratingScore": 6.6,
-      "popularity": 436,
+      "popularity": 439,
       "totalEpisodes": 18,
       "genres": [
         "国产动画"
@@ -8171,8 +8171,8 @@
         "网文改",
         "道诡异仙",
         "玄幻",
-        "小说改",
         "国创",
+        "小说改",
         "悬疑",
         "2027年1月",
         "WEB",
@@ -8608,7 +8608,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/15/95/516076_X181q.jpg",
       "airDate": "2026-12-11",
       "ratingScore": 6.6,
-      "popularity": 302,
+      "popularity": 303,
       "totalEpisodes": 30,
       "genres": [
         "国产动画"
@@ -9071,17 +9071,17 @@
         "末世",
         "2027年1月",
         "奇幻",
+        "2026",
+        "科幻",
         "3D",
         "小说改",
-        "科幻",
-        "2026",
         "WEB",
+        "网文改",
+        "厕纸",
+        "未上映",
         "TV",
         "异能",
-        "厕纸",
-        "四",
-        "网文改",
-        "未上映"
+        "四"
       ],
       "sites": [],
       "episodes": []
@@ -9097,8 +9097,8 @@
       "isAdult": false,
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/0e/a1/562144_c2537.jpg",
       "airDate": "2026-12-23",
-      "ratingScore": 6.9,
-      "popularity": 122,
+      "ratingScore": 6.7,
+      "popularity": 124,
       "totalEpisodes": 6,
       "genres": [
         "国产动画"
@@ -9107,28 +9107,28 @@
         "科幻",
         "小说改",
         "WEB",
-        "2027年1月",
-        "万维猫动画",
         "2026",
         "短片",
+        "2027年1月",
+        "万维猫动画",
         "刘慈欣",
         "短片集",
         "原力动画",
+        "奇幻",
+        "动画剧集",
         "国漫",
         "3D",
-        "动画剧集",
-        "奇幻",
-        "剧情",
-        "2026年12月",
-        "社会",
         "三体",
-        "Co-authors",
-        "王裕仁",
         "国创",
         "2027",
         "原创",
+        "社会",
+        "剧情",
         "3dcg",
-        "三"
+        "王裕仁",
+        "三",
+        "Co-authors",
+        "2026年12月"
       ],
       "sites": [],
       "episodes": []
@@ -9596,7 +9596,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/29/94/535065_882Gb.jpg",
       "airDate": "2026-12-31",
       "ratingScore": 5.9,
-      "popularity": 28,
+      "popularity": 29,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -9604,18 +9604,48 @@
       "tags": [
         "剧场版",
         "2026",
-        "小说改",
         "历史",
         "战斗",
+        "小说改",
         "剧情",
         "水浒",
         "动画电影",
         "社会",
         "追光",
-        "高7",
-        "现代国产动画剧场版",
         "电影",
-        "国漫"
+        "高7",
+        "国漫",
+        "现代国产动画剧场版"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": null,
+      "bgmId": 449352,
+      "title": "星门",
+      "titleCn": "星门",
+      "countryOfOrigin": "CN",
+      "format": "WEB",
+      "status": "",
+      "isAdult": false,
+      "coverUrl": "https://lain.bgm.tv/pic/cover/l/5d/87/449352_nlD78.jpg",
+      "airDate": "2026-12-31",
+      "ratingScore": 6,
+      "popularity": 28,
+      "totalEpisodes": 15,
+      "genres": [
+        "国产动画"
+      ],
+      "tags": [
+        "玄幻",
+        "TV",
+        "2026",
+        "启缘映画",
+        "网文改",
+        "小说改",
+        "国漫",
+        "WEB"
       ],
       "sites": [],
       "episodes": []
@@ -9648,36 +9678,6 @@
         "WEB",
         "2026",
         "悬疑"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
-      "anilistId": null,
-      "bgmId": 449352,
-      "title": "星门",
-      "titleCn": "星门",
-      "countryOfOrigin": "CN",
-      "format": "WEB",
-      "status": "",
-      "isAdult": false,
-      "coverUrl": "https://lain.bgm.tv/pic/cover/l/5d/87/449352_nlD78.jpg",
-      "airDate": "2026-12-31",
-      "ratingScore": 0,
-      "popularity": 26,
-      "totalEpisodes": 15,
-      "genres": [
-        "国产动画"
-      ],
-      "tags": [
-        "TV",
-        "2026",
-        "网文改",
-        "启缘映画",
-        "国漫",
-        "玄幻",
-        "小说改",
-        "WEB"
       ],
       "sites": [],
       "episodes": []
