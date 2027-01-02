@@ -2,7 +2,7 @@
   "schema": "minibgm-season-snapshot/1",
   "year": 2025,
   "season": "summer",
-  "generatedAt": "2027-01-02T11:12:31.409Z",
+  "generatedAt": "2027-01-02T16:46:59.146Z",
   "total": 146,
   "mappedTotal": 146,
   "items": [
@@ -7753,7 +7753,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/93/79/440095_HJh7H.jpg",
       "airDate": "2025-08-02",
       "ratingScore": 7.1,
-      "popularity": 3968,
+      "popularity": 3970,
       "totalEpisodes": 1,
       "genres": [
         "国产动画"
@@ -7775,17 +7775,17 @@
         "西游记",
         "电影",
         "2025年",
-        "冒险",
         "国产动画",
+        "冒险",
         "2025年8月",
         "热血",
-        "治愈",
         "上美",
-        "中国动画",
+        "治愈",
         "2020s",
-        "西游",
+        "中国动画",
         "国创",
-        "玄幻"
+        "西游",
+        "2D"
       ],
       "sites": [],
       "episodes": []
@@ -9521,33 +9521,6 @@
       "episodes": []
     },
     {
-      "anilistId": 195882,
-      "bgmId": 516413,
-      "title": "沧元图 元初山番外篇",
-      "titleCn": "沧元图 元初山番外篇",
-      "countryOfOrigin": "CN",
-      "format": "ONA",
-      "status": "FINISHED",
-      "isAdult": false,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195882-NksszaMp2D56.jpg",
-      "airDate": "2025-06-20",
-      "ratingScore": 8,
-      "popularity": 357,
-      "totalEpisodes": 7,
-      "genres": [
-        "动作",
-        "冒险",
-        "奇幻"
-      ],
-      "tags": [
-        "动作",
-        "冒险",
-        "奇幻"
-      ],
-      "sites": [],
-      "episodes": []
-    },
-    {
       "anilistId": null,
       "bgmId": 432776,
       "title": "枕刀歌3：孤城闭雪",
@@ -9559,7 +9532,7 @@
       "coverUrl": "https://lain.bgm.tv/pic/cover/l/df/ac/432776_K1M48.jpg",
       "airDate": "2025-09-19",
       "ratingScore": 7.8,
-      "popularity": 357,
+      "popularity": 358,
       "totalEpisodes": 14,
       "genres": [
         "国产动画"
@@ -9588,6 +9561,33 @@
         "未确定",
         "枕刀歌",
         "好看"
+      ],
+      "sites": [],
+      "episodes": []
+    },
+    {
+      "anilistId": 195882,
+      "bgmId": 516413,
+      "title": "沧元图 元初山番外篇",
+      "titleCn": "沧元图 元初山番外篇",
+      "countryOfOrigin": "CN",
+      "format": "ONA",
+      "status": "FINISHED",
+      "isAdult": false,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195882-NksszaMp2D56.jpg",
+      "airDate": "2025-06-20",
+      "ratingScore": 8,
+      "popularity": 357,
+      "totalEpisodes": 7,
+      "genres": [
+        "动作",
+        "冒险",
+        "奇幻"
+      ],
+      "tags": [
+        "动作",
+        "冒险",
+        "奇幻"
       ],
       "sites": [],
       "episodes": []
